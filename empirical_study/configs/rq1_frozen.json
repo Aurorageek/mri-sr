@@ -1,0 +1,17 @@
+{
+  "config_id": "rq1_6c0e71d80105",
+  "development_results_sha256": "864075cff6514d0cb62d650cb05299ca75b01ea12d59d4f3229191678f14aa80",
+  "source_steps": 3000,
+  "target_steps": 2000,
+  "test_subjects": [
+    "IXI026-Guys-0696-T1",
+    "IXI027-Guys-0710-T1",
+    "IXI028-Guys-1038-T1",
+    "IXI029-Guys-0829-T1",
+    "IXI030-Guys-0708-T1",
+    "IXI031-Guys-0797-T1",
+    "IXI033-HH-1259-T1",
+    "IXI034-HH-1260-T1"
+  ],
+  "frozen_utc": "2026-12-02T10:09:55.991495+00:00"
+}

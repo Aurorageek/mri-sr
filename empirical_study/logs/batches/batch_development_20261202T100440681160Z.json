@@ -1,0 +1,11 @@
+{
+  "run_id": "batch_development_20261202T100440681160Z",
+  "split": "development",
+  "subjects": [
+    "IXI012-HH-1211-T1",
+    "IXI013-HH-1212-T1",
+    "IXI024-Guys-0705-T1"
+  ],
+  "config_id": "rq1_6c0e71d80105",
+  "status": "completed"
+}

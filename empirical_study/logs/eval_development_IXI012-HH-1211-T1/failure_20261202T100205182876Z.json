@@ -1,0 +1,8 @@
+{
+  "run_id": "eval_development_IXI012-HH-1211-T1",
+  "attempt_id": "eval_development_IXI012-HH-1211-T1_20261202T100205182876Z",
+  "role": "evaluation",
+  "subject": "IXI012-HH-1211-T1",
+  "status": "failed",
+  "error": "KeyError: 'mae'"
+}

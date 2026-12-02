@@ -1,0 +1,10 @@
+{
+  "run_id": "batch_development_20261202T095956185699Z",
+  "split": "development",
+  "subjects": [
+    "IXI012-HH-1211-T1"
+  ],
+  "config_id": "rq1_6c0e71d80105",
+  "status": "failed",
+  "error": "KeyError: 'mae'"
+}

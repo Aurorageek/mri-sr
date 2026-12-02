@@ -1,0 +1,392 @@
+{
+  "filter": "paper",
+  "equation": "rect(r*u)*Fermi(u;r)",
+  "r": 2.0,
+  "axis": 0,
+  "subjects": {
+    "IXI002-Guys-0828-T1": {
+      "subject": "IXI002-Guys-0828-T1",
+      "source_hr": "data\\raw\\ixi\\IXI002-Guys-0828-T1.nii.gz",
+      "source_sha256": "71c5d110a352f943c96e08f75f5087066b608da6f8d203eb15d8d596d1f80f47",
+      "g_path": "data\\empirical_study\\IXI002-Guys-0828-T1\\IXI002-Guys-0828-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "690b4900194ffc1dda8d8ad709cb374955a9957ad3b70a6c14ded3d3a67574ed",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_length_axis0": 75,
+      "lr_spacing_mm": [
+        2.399993896484375,
+        0.9375,
+        0.9375
+      ],
+      "spacing_mm": [
+        1.1999969482421875,
+        0.9375,
+        0.9375
+      ],
+      "acquisition_seconds": 1.59728559999985,
+      "sinc_seconds": 1.2072696000000178,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "verified"
+    },
+    "IXI012-HH-1211-T1": {
+      "subject": "IXI012-HH-1211-T1",
+      "source_hr": "data\\raw\\ixi\\IXI012-HH-1211-T1.nii.gz",
+      "source_sha256": "073461dcd7bdec3324c5624bade7f31e75d580c67d22cb24f2de4f1389800c0e",
+      "g_path": "data\\empirical_study\\IXI012-HH-1211-T1\\IXI012-HH-1211-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "f61114a092eb21f50ee2119176d0ce74c9c2fa51d57a3a1dec50858d3f85a808",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_length_axis0": 75,
+      "lr_spacing_mm": [
+        2.4000070095062256,
+        0.9375,
+        0.9375
+      ],
+      "spacing_mm": [
+        1.2000035047531128,
+        0.9375,
+        0.9375
+      ],
+      "acquisition_seconds": 1.5869818000001032,
+      "sinc_seconds": 1.2746916000000965,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "verified"
+    },
+    "IXI013-HH-1212-T1": {
+      "subject": "IXI013-HH-1212-T1",
+      "source_hr": "data\\raw\\ixi\\IXI013-HH-1212-T1.nii.gz",
+      "source_sha256": "eda65d2111c9f3a7e2a766471bb29cc442b668d2101489871ef3f3ecde6e0530",
+      "g_path": "data\\empirical_study\\IXI013-HH-1212-T1\\IXI013-HH-1212-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "241aab44b1ec730236f333174c0d299f1f942a6b3bb67834021c2118ed777679",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_length_axis0": 75,
+      "lr_spacing_mm": [
+        2.399998426437378,
+        0.9375,
+        0.9375
+      ],
+      "spacing_mm": [
+        1.199999213218689,
+        0.9375,
+        0.9375
+      ],
+      "acquisition_seconds": 1.7220150000000558,
+      "sinc_seconds": 1.2805567000000337,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "verified"
+    },
+    "IXI024-Guys-0705-T1": {
+      "subject": "IXI024-Guys-0705-T1",
+      "source_hr": "data\\raw\\ixi\\IXI024-Guys-0705-T1.nii.gz",
+      "source_sha256": "15e27b86352b23cdd42ed44ddfaab670b04d364e5931d7e89ca45da2a491d8f7",
+      "g_path": "data\\empirical_study\\IXI024-Guys-0705-T1\\IXI024-Guys-0705-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "27872b0216c2657a9a4549706cca7fa3013b66c80cfdc15d971c4d49c980fb56",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_length_axis0": 75,
+      "lr_spacing_mm": [
+        2.399998426437378,
+        0.9374998211860657,
+        0.9375002980232239
+      ],
+      "spacing_mm": [
+        1.199999213218689,
+        0.9374998211860657,
+        0.9375002980232239
+      ],
+      "acquisition_seconds": 1.6229780999999548,
+      "sinc_seconds": 1.3436699000001227,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "verified"
+    },
+    "IXI026-Guys-0696-T1": {
+      "subject": "IXI026-Guys-0696-T1",
+      "source_hr": "data\\raw\\ixi\\IXI026-Guys-0696-T1.nii.gz",
+      "source_sha256": "b4db60a034ed1c499e1296a35defec0cedbc48403921b5e195cb91bcad90c100",
+      "g_path": "data\\empirical_study\\IXI026-Guys-0696-T1\\IXI026-Guys-0696-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "09648d1496835235db8eacce158e3f5e4c030690de8aaf4b0e451e7bf4477604",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        130,
+        256,
+        256
+      ],
+      "lr_length_axis0": 65,
+      "lr_spacing_mm": [
+        2.4000093936920166,
+        0.9375000596046448,
+        0.9375000596046448
+      ],
+      "spacing_mm": [
+        1.2000046968460083,
+        0.9375000596046448,
+        0.9375000596046448
+      ],
+      "acquisition_seconds": 1.258420600000136,
+      "sinc_seconds": 1.3565162999998392,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "created"
+    },
+    "IXI027-Guys-0710-T1": {
+      "subject": "IXI027-Guys-0710-T1",
+      "source_hr": "data\\raw\\ixi\\IXI027-Guys-0710-T1.nii.gz",
+      "source_sha256": "2f423d1e80ad0d6facc3252decc3d1079e6765b15a2efa285d355149e6de074d",
+      "g_path": "data\\empirical_study\\IXI027-Guys-0710-T1\\IXI027-Guys-0710-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "c85dd3ffa5d2b1286d31a7961a4bd1ef462332c64787dfb53dfb9de3894aac3e",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_length_axis0": 75,
+      "lr_spacing_mm": [
+        2.3999974727630615,
+        0.9374996423721313,
+        0.9374997615814209
+      ],
+      "spacing_mm": [
+        1.1999987363815308,
+        0.9374996423721313,
+        0.9374997615814209
+      ],
+      "acquisition_seconds": 1.574042899999995,
+      "sinc_seconds": 1.2002526999999645,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "created"
+    },
+    "IXI028-Guys-1038-T1": {
+      "subject": "IXI028-Guys-1038-T1",
+      "source_hr": "data\\raw\\ixi\\IXI028-Guys-1038-T1.nii.gz",
+      "source_sha256": "772c0d61f906b5b36a4db93266330ad5e7c8361219f3d9ecf72b52a884ffc1e5",
+      "g_path": "data\\empirical_study\\IXI028-Guys-1038-T1\\IXI028-Guys-1038-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "595d52a5b53eb0fc0079a7e39c00e6ed9f88f3a7de158a234b625e3d10da80a1",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_length_axis0": 75,
+      "lr_spacing_mm": [
+        2.4000003337860107,
+        0.9375,
+        0.9375
+      ],
+      "spacing_mm": [
+        1.2000001668930054,
+        0.9375,
+        0.9375
+      ],
+      "acquisition_seconds": 1.5967035999999553,
+      "sinc_seconds": 1.3006986000000325,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "created"
+    },
+    "IXI029-Guys-0829-T1": {
+      "subject": "IXI029-Guys-0829-T1",
+      "source_hr": "data\\raw\\ixi\\IXI029-Guys-0829-T1.nii.gz",
+      "source_sha256": "9e18c6fc1b81809e03c5b99667d6e5efb51bbfe92d120f169e7611794ad61025",
+      "g_path": "data\\empirical_study\\IXI029-Guys-0829-T1\\IXI029-Guys-0829-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "d89c555e1ccd7907e537e0f2f7159e33f0abaf1a91d818e75629b04ad6a8a051",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_length_axis0": 75,
+      "lr_spacing_mm": [
+        2.399993658065796,
+        0.9375,
+        0.9375
+      ],
+      "spacing_mm": [
+        1.199996829032898,
+        0.9375,
+        0.9375
+      ],
+      "acquisition_seconds": 1.9244518000000426,
+      "sinc_seconds": 1.2387048999999024,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "created"
+    },
+    "IXI030-Guys-0708-T1": {
+      "subject": "IXI030-Guys-0708-T1",
+      "source_hr": "data\\raw\\ixi\\IXI030-Guys-0708-T1.nii.gz",
+      "source_sha256": "31299be641536a406397ba5a00e1d3c4a70f1abb0b8faf8b83df09ff3be44b7e",
+      "g_path": "data\\empirical_study\\IXI030-Guys-0708-T1\\IXI030-Guys-0708-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "8c409f8fdd0179642e45ec1551072d36935cd8a593f5a7fe30d4a587e25e055c",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_length_axis0": 75,
+      "lr_spacing_mm": [
+        2.4000091552734375,
+        0.9374997019767761,
+        0.9375003576278687
+      ],
+      "spacing_mm": [
+        1.2000045776367188,
+        0.9374997019767761,
+        0.9375003576278687
+      ],
+      "acquisition_seconds": 1.7602924000000257,
+      "sinc_seconds": 1.2939476999999897,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "created"
+    },
+    "IXI031-Guys-0797-T1": {
+      "subject": "IXI031-Guys-0797-T1",
+      "source_hr": "data\\raw\\ixi\\IXI031-Guys-0797-T1.nii.gz",
+      "source_sha256": "17e653067ad5739bf792001a789147f5e9bafd41387ada0d3690da75f70a4921",
+      "g_path": "data\\empirical_study\\IXI031-Guys-0797-T1\\IXI031-Guys-0797-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "968ce5e98f765518b3308c4878a2f162306fc8390228c5e2e2fbcf95d06b2428",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_length_axis0": 75,
+      "lr_spacing_mm": [
+        2.399996280670166,
+        0.9375,
+        0.9375
+      ],
+      "spacing_mm": [
+        1.199998140335083,
+        0.9375,
+        0.9375
+      ],
+      "acquisition_seconds": 1.935133599999972,
+      "sinc_seconds": 1.3219194000000698,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "created"
+    },
+    "IXI033-HH-1259-T1": {
+      "subject": "IXI033-HH-1259-T1",
+      "source_hr": "data\\raw\\ixi\\IXI033-HH-1259-T1.nii.gz",
+      "source_sha256": "1f86b67a843089f8844b0ed66b5d3a50a7a9ba37cb39f47f0aab3504777d2387",
+      "g_path": "data\\empirical_study\\IXI033-HH-1259-T1\\IXI033-HH-1259-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "711b6883e44beef8ff2e9ea3587e86c12dcc63206a9813eb8800455836127ff1",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_length_axis0": 75,
+      "lr_spacing_mm": [
+        2.400002956390381,
+        0.9375,
+        0.9375
+      ],
+      "spacing_mm": [
+        1.2000014781951904,
+        0.9375,
+        0.9375
+      ],
+      "acquisition_seconds": 1.7282508999999209,
+      "sinc_seconds": 1.1768839000001208,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "created"
+    },
+    "IXI034-HH-1260-T1": {
+      "subject": "IXI034-HH-1260-T1",
+      "source_hr": "data\\raw\\ixi\\IXI034-HH-1260-T1.nii.gz",
+      "source_sha256": "87d7ca4b2cb9cb0db880489ecbd157a0bbdd565342ef274fb516fb1eb6c2bd8a",
+      "g_path": "data\\empirical_study\\IXI034-HH-1260-T1\\IXI034-HH-1260-T1_sinc_r2_paper.nii.gz",
+      "g_sha256": "9de065d5011ddcd9d187095644a018cd35d3ea470a0afa0ba8e1fc3c8d4d3670",
+      "filter": "paper",
+      "equation": "rect(r*u) * Fermi(u;r), Fermi=1/(1+exp((|u|-1/(2r))/(10/L)))",
+      "r": 2.0,
+      "axis": 0,
+      "axis_name": "R (canonical RAS+ axis 0)",
+      "hr_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_length_axis0": 75,
+      "lr_spacing_mm": [
+        2.399991273880005,
+        0.9375,
+        0.9375
+      ],
+      "spacing_mm": [
+        1.1999956369400024,
+        0.9375,
+        0.9375
+      ],
+      "acquisition_seconds": 1.6408702000001085,
+      "sinc_seconds": 1.1550856999999723,
+      "note": "g is the ONLY permitted training input; HR is for simulation/evaluation only",
+      "status": "created"
+    }
+  }
+}

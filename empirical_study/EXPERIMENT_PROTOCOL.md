@@ -28,6 +28,9 @@ position. The simplified EDSR preserves patch and plane dimensions and has
 592,065 parameters. Training uses Adam and L1 only. In-plane flips match
 EXP016. The study omits original multi-angle training and fusion, optional
 bias-field correction, and the 2D acquisition anti-aliasing stack.
+The Fermi width follows the operation's axis length, so the training
+blur on A and the simulated acquisition blur on R have different
+discrete transition widths.
 
 The original HR is opened for acquisition simulation and final evaluation.
 Train, validation and inference obtain intensities and the 99.5th percentile
@@ -41,11 +44,12 @@ checkpoint. It does not measure generalization to another volume.
 ## Evaluation
 
 Use one mask per subject from the HR foreground, thresholded at 1% of the
-99.9th intensity percentile and eroded twice with a 3×3×3 footprint.
+99.9th intensity percentile and eroded twice with a six-connected footprint.
 PSNR and SSIM use the same foreground intensity range. SSIM averages the
-3D local SSIM map over the mask with a window of 7 voxels. MAE uses original
-intensity units. Through-plane gradient MAE uses the R-axis derivative in
-intensity units per millimetre with header spacing. HFEN is the mask-restricted
+3D local SSIM map with a window of 7 voxels and one additional mask erosion.
+MAE uses original intensity units. Through-plane gradient MAE uses the
+R-axis Sobel derivative normalized by 32 and by the R spacing from the
+header, in intensity units per millimetre. HFEN is the mask-restricted
 3D LoG error norm divided by the reference LoG norm, with sigma 1.5 voxels.
 
 Report per-subject metrics, means, sample SDs, medians, four prespecified

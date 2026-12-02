@@ -1,0 +1,420 @@
+[
+  {
+    "file": "IXI002-Guys-0828-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI002-Guys-0828-T1.nii.gz",
+    "bytes": 6943524,
+    "sha256": "71c5d110a352f943c96e08f75f5087066b608da6f8d203eb15d8d596d1f80f47",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9375,
+      1.1999969482421875
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI012-HH-1211-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI012-HH-1211-T1.nii.gz",
+    "bytes": 10120330,
+    "sha256": "073461dcd7bdec3324c5624bade7f31e75d580c67d22cb24f2de4f1389800c0e",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9375,
+      1.2000035047531128
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI013-HH-1212-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI013-HH-1212-T1.nii.gz",
+    "bytes": 9885697,
+    "sha256": "eda65d2111c9f3a7e2a766471bb29cc442b668d2101489871ef3f3ecde6e0530",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9375,
+      1.199999213218689
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI014-HH-1236-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI014-HH-1236-T1.nii.gz",
+    "bytes": 8918103,
+    "sha256": "670a2e8b66a6190245a7ac46d10a717f686dd54ad91189b41f26465160af68f7",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9375,
+      1.2000001668930054
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI015-HH-1258-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI015-HH-1258-T1.nii.gz",
+    "bytes": 8273948,
+    "sha256": "8b81b5bae85a26d3ac073c6d5c13a2d0980abcba0cf7fd5cbded4f425cd9fc95",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9375,
+      1.2000032663345337
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI016-Guys-0697-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI016-Guys-0697-T1.nii.gz",
+    "bytes": 8275772,
+    "sha256": "f017dd7473c854e8d079005ca312576daee71d580e142edfab59d0ce978499b0",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9374998211860657,
+      1.1999987363815308
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI017-Guys-0698-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI017-Guys-0698-T1.nii.gz",
+    "bytes": 7583389,
+    "sha256": "ae112398a6689cd3602ac35a01e225b67e69cda6d160882a748fb67193e9f9f0",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9374995827674866,
+      0.9375000596046448,
+      1.2000019550323486
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI019-Guys-0702-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI019-Guys-0702-T1.nii.gz",
+    "bytes": 8728502,
+    "sha256": "4e4c0059e65e211a305b2f3fd2965ef68f1cbc077ce06f360e82ab2a7376aee3",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375003576278687,
+      0.9375003576278687,
+      1.2000027894973755
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI020-Guys-0700-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI020-Guys-0700-T1.nii.gz",
+    "bytes": 7379209,
+    "sha256": "78960a0b46e79b3f47774e7c64da6758a583eac08bc6ae700142d7e113320b57",
+    "shape": [
+      256,
+      256,
+      140
+    ],
+    "voxel_spacing_mm": [
+      0.9374999403953552,
+      0.9375001192092896,
+      1.2000019550323486
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI021-Guys-0703-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI021-Guys-0703-T1.nii.gz",
+    "bytes": 7990210,
+    "sha256": "f98713adb81e0bcf90d7412198c4aecbc3d76ee626597a94a8228ea6e9a3a58e",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9374997019767761,
+      0.9375004172325134,
+      1.1999963521957397
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI022-Guys-0701-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI022-Guys-0701-T1.nii.gz",
+    "bytes": 7872405,
+    "sha256": "c0ff5dbf0614d97af48c23c79f130aa8fbc874c0b39f72e1dd61b898b9c15310",
+    "shape": [
+      256,
+      256,
+      140
+    ],
+    "voxel_spacing_mm": [
+      0.9374995827674866,
+      0.9374997019767761,
+      1.1999988555908203
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI023-Guys-0699-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI023-Guys-0699-T1.nii.gz",
+    "bytes": 6498396,
+    "sha256": "7a328752ea949d48b9b2b7b4ab295d89399e100d7eabaab162ee67522edbe4cc",
+    "shape": [
+      256,
+      256,
+      130
+    ],
+    "voxel_spacing_mm": [
+      0.9375001788139343,
+      0.9375,
+      1.1999987363815308
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI024-Guys-0705-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI024-Guys-0705-T1.nii.gz",
+    "bytes": 7351915,
+    "sha256": "15e27b86352b23cdd42ed44ddfaab670b04d364e5931d7e89ca45da2a491d8f7",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9374998211860657,
+      0.9375002980232239,
+      1.199999213218689
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI025-Guys-0852-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI025-Guys-0852-T1.nii.gz",
+    "bytes": 7334175,
+    "sha256": "1f968a8e6b878ed208296d71aca40fb17dfe8a6f81d28714fcf7762eb3f08352",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9375,
+      1.1999956369400024
+    ],
+    "source": "already present"
+  },
+  {
+    "file": "IXI026-Guys-0696-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI026-Guys-0696-T1.nii.gz",
+    "bytes": 6446002,
+    "sha256": "b4db60a034ed1c499e1296a35defec0cedbc48403921b5e195cb91bcad90c100",
+    "shape": [
+      256,
+      256,
+      130
+    ],
+    "voxel_spacing_mm": [
+      0.9375000596046448,
+      0.9375000596046448,
+      1.2000046968460083
+    ],
+    "source": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+    "tar_member": "IXI026-Guys-0696-T1.nii.gz"
+  },
+  {
+    "file": "IXI027-Guys-0710-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI027-Guys-0710-T1.nii.gz",
+    "bytes": 8130145,
+    "sha256": "2f423d1e80ad0d6facc3252decc3d1079e6765b15a2efa285d355149e6de074d",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9374996423721313,
+      0.9374997615814209,
+      1.1999987363815308
+    ],
+    "source": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+    "tar_member": "IXI027-Guys-0710-T1.nii.gz"
+  },
+  {
+    "file": "IXI028-Guys-1038-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI028-Guys-1038-T1.nii.gz",
+    "bytes": 8030516,
+    "sha256": "772c0d61f906b5b36a4db93266330ad5e7c8361219f3d9ecf72b52a884ffc1e5",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9375,
+      1.2000001668930054
+    ],
+    "source": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+    "tar_member": "IXI028-Guys-1038-T1.nii.gz"
+  },
+  {
+    "file": "IXI029-Guys-0829-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI029-Guys-0829-T1.nii.gz",
+    "bytes": 8168580,
+    "sha256": "9e18c6fc1b81809e03c5b99667d6e5efb51bbfe92d120f169e7611794ad61025",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9375,
+      1.199996829032898
+    ],
+    "source": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+    "tar_member": "IXI029-Guys-0829-T1.nii.gz"
+  },
+  {
+    "file": "IXI030-Guys-0708-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI030-Guys-0708-T1.nii.gz",
+    "bytes": 7371795,
+    "sha256": "31299be641536a406397ba5a00e1d3c4a70f1abb0b8faf8b83df09ff3be44b7e",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9374997019767761,
+      0.9375003576278687,
+      1.2000045776367188
+    ],
+    "source": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+    "tar_member": "IXI030-Guys-0708-T1.nii.gz"
+  },
+  {
+    "file": "IXI031-Guys-0797-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI031-Guys-0797-T1.nii.gz",
+    "bytes": 7342027,
+    "sha256": "17e653067ad5739bf792001a789147f5e9bafd41387ada0d3690da75f70a4921",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9375,
+      1.199998140335083
+    ],
+    "source": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+    "tar_member": "IXI031-Guys-0797-T1.nii.gz"
+  },
+  {
+    "file": "IXI033-HH-1259-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI033-HH-1259-T1.nii.gz",
+    "bytes": 8040977,
+    "sha256": "1f86b67a843089f8844b0ed66b5d3a50a7a9ba37cb39f47f0aab3504777d2387",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9375,
+      1.2000014781951904
+    ],
+    "source": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+    "tar_member": "IXI033-HH-1259-T1.nii.gz"
+  },
+  {
+    "file": "IXI034-HH-1260-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI034-HH-1260-T1.nii.gz",
+    "bytes": 7346408,
+    "sha256": "87d7ca4b2cb9cb0db880489ecbd157a0bbdd565342ef274fb516fb1eb6c2bd8a",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9375,
+      0.9375,
+      1.1999956369400024
+    ],
+    "source": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+    "tar_member": "IXI034-HH-1260-T1.nii.gz"
+  },
+  {
+    "file": "IXI035-IOP-0873-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI035-IOP-0873-T1.nii.gz",
+    "bytes": 11622897,
+    "sha256": "236774b489f34e9fe21c419e44e754a8b708585c5b67d844574b52d633ca52c8",
+    "shape": [
+      256,
+      256,
+      146
+    ],
+    "voxel_spacing_mm": [
+      0.9374991655349731,
+      0.9375101327896118,
+      1.2000006437301636
+    ],
+    "source": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+    "tar_member": "IXI035-IOP-0873-T1.nii.gz"
+  },
+  {
+    "file": "IXI036-Guys-0736-T1.nii.gz",
+    "local_path": "data\\raw\\ixi\\IXI036-Guys-0736-T1.nii.gz",
+    "bytes": 7826868,
+    "sha256": "62878665026606f3ea16940fde51e9c012fc94de4f1874e369f6ef46d93bd884",
+    "shape": [
+      256,
+      256,
+      150
+    ],
+    "voxel_spacing_mm": [
+      0.9374998211860657,
+      0.9375001788139343,
+      1.2000025510787964
+    ],
+    "source": "https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar",
+    "tar_member": "IXI036-Guys-0736-T1.nii.gz"
+  }
+]

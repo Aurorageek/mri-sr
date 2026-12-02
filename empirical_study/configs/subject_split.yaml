@@ -1,0 +1,38 @@
+# Subject roles selected on 2026-12-02, before target training or evaluation.
+source:
+  - id: IXI002-Guys-0828-T1
+
+development:
+  - IXI012-HH-1211-T1
+  - IXI013-HH-1212-T1
+  - IXI024-Guys-0705-T1
+
+test:
+  - IXI026-Guys-0696-T1
+  - IXI027-Guys-0710-T1
+  - IXI028-Guys-1038-T1
+  - IXI029-Guys-0829-T1
+  - IXI030-Guys-0708-T1
+  - IXI031-Guys-0797-T1
+  - IXI033-HH-1259-T1
+  - IXI034-HH-1260-T1
+
+held_out_unused:
+  - IXI035-IOP-0873-T1
+  - IXI036-Guys-0736-T1
+
+provenance:
+  data_source: https://biomedic.doc.ic.ac.uk/brain-development/downloads/IXI/IXI-T1.tar
+  inventory: empirical_study/results/ixi_extended_inventory.json
+  inclusion: "IXI-T1, valid 3D canonical RAS+ grid with an even R-axis length"
+  exclusion: "Historical subjects excluded from test; source and development excluded from test"
+  test_selection: "First eight eligible newly downloaded subjects in ascending IXI ID order"
+  split_seed: null
+  split_seed_note: "Deterministic ID ordering uses no RNG"
+  source_and_development_previously_used: true
+  test_previously_used: false
+  history_check: >-
+    The ten newly downloaded IDs were absent from the pre-study Git tree
+    and pre-study processed data/results. No RQ1 target metrics existed
+    when this split was selected. The original candidate list of historical
+    targets was superseded before any target training or evaluation.

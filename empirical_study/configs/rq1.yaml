@@ -1,0 +1,52 @@
+# RQ1 configuration.
+# This file is the single source of truth for the four-method comparison.
+# The development pilot checks the proposed target budget before the formal run.
+
+data:
+  dataset: IXI-T1
+  r: 2.0
+  through_plane_axis: 0        # canonical RAS+ axis 0 = R
+  degradation: paper           # SMORE Eqs. (1)-(2)
+  lr_suffix: _sinc_r2_paper.nii.gz
+
+model:
+  name: EDSR
+  n_resblocks: 8
+  n_feats: 64
+  res_scale: 0.1
+  n_channels: 1
+  n_params: 592065
+  note: "simplified EDSR; no upsampling, no BatchNorm, global residual"
+
+training:
+  loss: l1
+  optimizer: Adam
+  lr: 1.0e-4
+  weight_decay: 0.0
+  batch_size: 16
+  patch_size: 32
+  patches_per_slice: 32
+  val_interval: 5              # every 5th R slice held out
+  validation_patches: fixed    # materialize once per fit
+  val_every: 200
+  log_interval: 10
+  num_workers: 0
+  precision: fp32
+  augmentation: in_plane_flips
+  seed: 42
+  source_steps: 3000
+  target_steps: 2000           # matched Adapted and Scratch budget
+  checkpoint_rule: "best self-supervised validation L1 on held-out R slices"
+
+evaluation:
+  mask: "HR > 0.01*P99.9(HR), binary erosion x2 (3x3x3)"
+  data_range: "HR foreground max-min, fixed per subject across methods"
+  metrics: [psnr, ssim, mae, through_plane_gradient_mae, gradient_3d_mae, hfen]
+  ssim_win_size: 7
+  hfen_sigma: 1.5
+
+methods:
+  sinc: "g = sinc_interpolate(degrade_paper(HR))"
+  frozen: "source checkpoint theta_A applied to target g; no update"
+  adapted: "theta_A then self-supervised training on target g"
+  scratch: "random init then self-supervised training on target g"

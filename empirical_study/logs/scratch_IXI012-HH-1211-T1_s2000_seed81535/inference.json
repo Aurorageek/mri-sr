@@ -1,0 +1,21 @@
+{
+  "run_id": "scratch_IXI012-HH-1211-T1_s2000_seed81535",
+  "role": "scratch",
+  "subject": "IXI012-HH-1211-T1",
+  "g_path": "data\\empirical_study\\IXI012-HH-1211-T1\\IXI012-HH-1211-T1_sinc_r2_paper.nii.gz",
+  "g_sha256": "f61114a092eb21f50ee2119176d0ce74c9c2fa51d57a3a1dec50858d3f85a808",
+  "checkpoint_best": "empirical_study\\results\\checkpoints\\scratch_IXI012-HH-1211-T1_s2000_seed81535\\best.pt",
+  "checkpoint_best_sha256": "3b9dcf42d63eb2604c6d1258e127ca31dbd34de8e880822c14c62debecd0435f",
+  "checkpoint_step": 2000,
+  "weights_sha256_before": "527d0cbacf3429b0e4d54236466e04faf1b3c1973f8cdc6df091445718539378",
+  "weights_sha256_after": "527d0cbacf3429b0e4d54236466e04faf1b3c1973f8cdc6df091445718539378",
+  "weights_unchanged": true,
+  "scale": 1741.3523138427718,
+  "inference_seconds": 1.418,
+  "peak_gpu_mb": 155.2,
+  "n_params": 592065,
+  "reconstruction": "empirical_study\\results\\reconstructions\\IXI012-HH-1211-T1\\scratch_scratch_IXI012-HH-1211-T1_s2000_seed81535.nii.gz",
+  "reconstruction_sha256": "a08a383a3bd63cb7b67df95e956ed3946eaebbecc5956ee3c7cbbd4da52e8d17",
+  "status": "completed",
+  "config_id": "rq1_6c0e71d80105"
+}

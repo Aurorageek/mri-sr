@@ -219,6 +219,35 @@ def gradient_3d_mae(
     return float(np.mean(np.abs(mag_r[mask] - mag_t[mask])))
 
 
+def hfen(
+    ref: np.ndarray,
+    test: np.ndarray,
+    mask: np.ndarray,
+    *,
+    sigma: float = 1.5,
+    truncate: float = 4.5,
+) -> float:
+    """High-Frequency Error Norm（高频误差范数，越小越好）。
+
+    使用归一化的三维 LoG 误差范数::
+
+        HFEN = || LoG(ref) - LoG(test) ||_2 / || LoG(ref) ||_2
+
+    其中 LoG 为高斯拉普拉斯（sigma=1.5, truncate=4.5）。范数只在评价 mask
+    内统计，与 PSNR/SSIM 的评价区域保持一致。ref 的 LoG 范数为 0 时返回 nan。
+    """
+    _check_alignment(ref, test, mask)
+    r = np.asarray(ref, dtype=np.float64)
+    t = np.asarray(test, dtype=np.float64)
+    lo_r = ndimage.gaussian_laplace(r, sigma=sigma, truncate=truncate)
+    lo_t = ndimage.gaussian_laplace(t, sigma=sigma, truncate=truncate)
+    diff = lo_r[mask] - lo_t[mask]
+    denom = np.sqrt(np.sum(lo_r[mask] ** 2))
+    if denom == 0.0:
+        return float("nan")
+    return float(np.sqrt(np.sum(diff ** 2)) / denom)
+
+
 def gradient_mae(
     ref: np.ndarray,
     test: np.ndarray,
@@ -259,4 +288,5 @@ def evaluate_with_edge(
         ref, test, mask, axis=through_plane_axis, spacing=spacing[through_plane_axis]
     )
     base["gradient_3d_mae"] = gradient_3d_mae(ref, test, mask, spacing=spacing)
+    base["hfen"] = hfen(ref, test, mask)
     return base

@@ -13,8 +13,10 @@ From the repository root, using the existing `mri` Conda environment:
 python -m empirical_study.scripts.prepare_data
 python -m unittest discover -s empirical_study/tests -v
 python -m empirical_study.scripts.run_rq1 --split development
+python -m empirical_study.scripts.freeze_rq1
 python -m empirical_study.scripts.run_rq1 --split test
 python -m empirical_study.scripts.make_figures
+python -m empirical_study.scripts.make_report
 ```
 
 The official [IXI dataset](https://brain-development.org/ixi-dataset/) is
