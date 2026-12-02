@@ -1,0 +1,7 @@
+scales: [4]
+pilot_subjects: [IXI012-HH-1211-T1]
+acquisition:
+  boundary: symmetric_reflect_to_multiple
+  crop: original_reference_grid
+  cutoff: 1/(2*r*R_spacing_mm)
+optional_r6: false

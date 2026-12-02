@@ -1,0 +1,7 @@
+scale: 2
+pilot_subjects: [IXI012-HH-1211-T1, IXI024-Guys-0705-T1]
+weight_candidates:
+  wavelet: [0.05, 0.2]
+  fourier: [0.5, 2.0]
+selection: minimum_development_mean_best_spatial_l1
+optional_r4: false

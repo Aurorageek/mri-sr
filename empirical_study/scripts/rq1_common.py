@@ -56,8 +56,12 @@ def subject_dir(subject: str) -> Path:
     return PROCESSED / subject
 
 
-def g_path_for(subject: str) -> Path:
-    return subject_dir(subject) / f"{subject}{LR_GLOB_SUFFIX}"
+def g_path_for(subject: str, scale: int = 2) -> Path:
+    if scale == 2:
+        return subject_dir(subject) / f"{subject}{LR_GLOB_SUFFIX}"
+    if scale == 4:
+        return PROCESSED / "stage2_r4" / subject / f"{subject}_sinc_r4_paper.nii.gz"
+    raise ValueError(f"Unsupported study scale: {scale}")
 
 
 def hr_path_for(subject: str) -> Path:
@@ -76,7 +80,7 @@ def assert_g_path(path: str | Path) -> Path:
     or of an old Gaussian/Box Sinc image.
     """
     p = Path(path)
-    if not p.name.endswith(LR_GLOB_SUFFIX):
+    if not p.name.endswith((LR_GLOB_SUFFIX, "_sinc_r4_paper.nii.gz")):
         raise ValueError(
             f"Refusing to use non-RQ1 input {p.name!r}; expected *{LR_GLOB_SUFFIX}"
         )
@@ -278,9 +282,9 @@ def infer_volume(model: EDSR, g: np.ndarray, device: torch.device,
     return out
 
 
-def load_and_normalize_g(subject: str) -> tuple[np.ndarray, float, np.ndarray]:
+def load_and_normalize_g(subject: str, scale: int = 2) -> tuple[np.ndarray, float, np.ndarray]:
     """Return (raw g, scale, affine). Uses the LR image only."""
-    p = assert_g_path(g_path_for(subject))
+    p = assert_g_path(g_path_for(subject, scale))
     vol = load_mri(p, canonical=True)
     g = vol.data.astype(np.float64)
     scale = _foreground_scale(g)
@@ -341,6 +345,23 @@ def _plot_run_curves(log_dir: Path, run_id: str) -> None:
     plt.close(fig)
 
 
+def atomic_torch_save(value, path: Path) -> None:
+    temp = path.with_suffix(".pt.tmp")
+    torch.save(value, temp)
+    temp.replace(path)
+
+
+def trim_csv(path: Path, step: int) -> None:
+    with path.open(encoding="utf-8", newline="") as stream:
+        header, *rows = csv.reader(stream)
+    temp = path.with_suffix(".csv.tmp")
+    with temp.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(header)
+        writer.writerows(row for row in rows if int(row[0]) <= step)
+    temp.replace(path)
+
+
 def train_self_supervised(
     *,
     run_id: str,
@@ -351,13 +372,16 @@ def train_self_supervised(
     device: torch.device,
     cfg: dict,
     role: str,
+    auxiliary_loss=None,
+    auxiliary_weight: float = 0.0,
+    resumable: bool = False,
 ) -> dict:
     """Self-supervised training on the target/source g; never reads HR.
 
     ``init_checkpoint=None`` means random initialisation (source / scratch).
     ``init_checkpoint=path`` means fine-tuning from theta_A (adapted).
     """
-    g_path = assert_g_path(g_path_for(subject))
+    g_path = assert_g_path(g_path_for(subject, int(cfg["data"]["r"])))
     splits = split_lists(cfg)
     if max_steps < 1 or role not in ("source", "adapted", "scratch"):
         raise ValueError("A valid training role and a positive step budget are required")
@@ -374,11 +398,24 @@ def train_self_supervised(
     log_dir = STUDY_ROOT / "logs" / run_id
     ckpt_dir.mkdir(parents=True, exist_ok=True)
     log_dir.mkdir(parents=True, exist_ok=True)
+    fingerprint = {
+        "run_id": run_id, "config_id": config_id(cfg), "subject": subject, "role": role,
+        "seed": seed, "max_steps": max_steps, "g_sha256": sha256_file(g_path),
+        "init_checkpoint_sha256": sha256_file(init_checkpoint) if init_checkpoint else None,
+        "auxiliary_weight": auxiliary_weight,
+    }
+    resume_path = ckpt_dir / "resume.pt"
+    previous = None
+    if resumable and resume_path.exists():
+        previous = torch.load(resume_path, map_location="cpu", weights_only=True)
+        if previous["fingerprint"] != fingerprint:
+            raise ValueError(f"Cannot resume with changed experiment inputs: {run_id}")
     write_json(log_dir / "meta_running.json", {
         "run_id": run_id, "role": role, "subject": subject, "status": "running",
         "seed": seed, "max_steps": max_steps, "g_path": str(g_path.relative_to(PROJECT_ROOT)),
         "init_checkpoint": str(Path(init_checkpoint).relative_to(PROJECT_ROOT)) if init_checkpoint else None,
         "config": {"data": cfg["data"], "model": cfg["model"], "training": cfg["training"]},
+        "fingerprint": fingerprint,
     })
 
     train_ds, val_ds, scale = _make_datasets(cfg, g_path, seed)
@@ -417,20 +454,57 @@ def train_self_supervised(
     )
 
     from torch.utils.tensorboard import SummaryWriter
-    writer = SummaryWriter(log_dir=str(log_dir / "tensorboard"))
+    start_step = previous["step"] if previous else 0
+    train_path, val_path = log_dir / "train.csv", log_dir / "val.csv"
+    mode = "a" if previous else "w"
+    if previous:
+        for path in (train_path, val_path):
+            trim_csv(path, start_step)
+        model.load_state_dict(previous["model"])
+        opt.load_state_dict(previous["optimizer"])
+        best_ckpt = ckpt_dir / "best.pt"
+        if not best_ckpt.exists() or sha256_file(best_ckpt) != previous["best_sha256"]:
+            atomic_torch_save(previous["best_checkpoint"], best_ckpt)
+        print(f"Resuming {run_id} from step {start_step}", flush=True)
+    writer = SummaryWriter(log_dir=str(log_dir / "tensorboard"),
+                           purge_step=start_step + 1 if previous else None)
 
-    train_f = (log_dir / "train.csv").open("w", newline="", encoding="utf-8")
-    val_f = (log_dir / "val.csv").open("w", newline="", encoding="utf-8")
+    train_f = train_path.open(mode, newline="", encoding="utf-8")
+    val_f = val_path.open(mode, newline="", encoding="utf-8")
     tw = csv.writer(train_f); vw = csv.writer(val_f)
-    tw.writerow(["global_step", "epoch", "wall_time_s", "train_l1", "learning_rate", "gpu_mem_mb"])
-    vw.writerow(["global_step", "epoch", "wall_time_s", "val_l1", "best_val_l1", "best_step", "gpu_mem_mb"])
+    if not previous:
+        train_header = ["global_step", "epoch", "wall_time_s", "train_l1", "learning_rate", "gpu_mem_mb"]
+        if resumable:
+            train_header += ["aux_loss", "weighted_aux_loss", "total_loss"]
+        tw.writerow(train_header)
+        vw.writerow(["global_step", "epoch", "wall_time_s", "val_l1", "best_val_l1", "best_step", "gpu_mem_mb"])
 
     if device.type == "cuda":
         torch.cuda.reset_peak_memory_stats()
 
     best_val = float("inf"); best_step = 0
-    train_iter = iter(train_loader)
-    t0 = time.perf_counter()
+    best_checkpoint = None
+
+    def training_batches():
+        while True:
+            yield from train_loader
+
+    if not len(train_loader):
+        raise ValueError("No complete training batches")
+    train_iter = training_batches()
+    saved_elapsed = saved_peak = 0.0
+    if previous:
+        for _ in range(start_step):
+            next(train_iter)
+        best_val, best_step = previous["best_val"], previous["best_step"]
+        best_checkpoint = previous["best_checkpoint"]
+        saved_elapsed, saved_peak = previous["elapsed"], previous["peak_mb"]
+        initial_val, vl = previous["initial_val"], previous["val"]
+    t0 = time.perf_counter() - saved_elapsed
+
+    def peak_mb():
+        current = torch.cuda.max_memory_allocated() / 1024 ** 2 if device.type == "cuda" else 0.0
+        return max(saved_peak, current)
 
     @torch.inference_mode()
     def validate():
@@ -444,22 +518,21 @@ def train_self_supervised(
             raise RuntimeError("Non-finite self-supervised validation loss")
         return value
 
-    initial_val = validate()
-    vw.writerow([0, 0, round(time.perf_counter() - t0, 3), round(initial_val, 8), "", "", ""])
-    val_f.flush()
-    writer.add_scalar("val/l1", initial_val, 0)
+    if not previous:
+        initial_val = validate()
+        vw.writerow([0, 0, round(time.perf_counter() - t0, 3), round(initial_val, 8), "", "", ""])
+        val_f.flush()
+        writer.add_scalar("val/l1", initial_val, 0)
 
-    for step in range(1, max_steps + 1):
-        try:
-            x, y = next(train_iter)
-        except StopIteration:
-            train_iter = iter(train_loader)
-            x, y = next(train_iter)
+    for step in range(start_step + 1, max_steps + 1):
+        x, y = next(train_iter)
         x, y = x.to(device), y.to(device)
         model.train()
         opt.zero_grad()
         out = model(x)
-        loss = F.l1_loss(out, y)
+        spatial = F.l1_loss(out, y)
+        auxiliary = auxiliary_loss(out, y) if auxiliary_loss is not None else None
+        loss = spatial + auxiliary_weight * auxiliary if auxiliary is not None and auxiliary_weight else spatial
         loss.backward()
         opt.step()
 
@@ -468,11 +541,18 @@ def train_self_supervised(
             if not np.isfinite(loss_value):
                 raise RuntimeError(f"Non-finite self-supervised training loss at step {step}")
             wall = time.perf_counter() - t0
-            gpu_mb = (torch.cuda.max_memory_allocated() / 1024 ** 2) if device.type == "cuda" else 0.0
-            tw.writerow([step, round(step / steps_per_epoch, 4), round(wall, 3),
-                         loss_value, opt.param_groups[0]["lr"], round(gpu_mb, 1)])
+            spatial_value = spatial.item()
+            record = [step, round(step / steps_per_epoch, 4), round(wall, 3),
+                      spatial_value, opt.param_groups[0]["lr"], round(peak_mb(), 1)]
+            if resumable:
+                aux_value = auxiliary.item() if auxiliary is not None else 0.0
+                record += [aux_value, auxiliary_weight * aux_value, loss_value]
+                writer.add_scalar("train/aux_loss", aux_value, step)
+                writer.add_scalar("train/weighted_aux_loss", auxiliary_weight * aux_value, step)
+                writer.add_scalar("train/total_loss", loss_value, step)
+            tw.writerow(record)
             train_f.flush()
-            writer.add_scalar("train/l1", loss_value, step)
+            writer.add_scalar("train/l1", spatial_value, step)
             writer.add_scalar("train/learning_rate", opt.param_groups[0]["lr"], step)
             writer.add_scalar("train/wall_time_s", wall, step)
 
@@ -480,21 +560,33 @@ def train_self_supervised(
             vl = validate()
             if vl < best_val:
                 best_val = vl; best_step = step
-                torch.save({
+                selected = {
                     "step": step, "model_state_dict": model.state_dict(),
                     "val_l1": vl, "scale": scale, "role": role,
                     "subject": subject, "run_id": run_id, "config": cfg,
-                }, ckpt_dir / "best.pt")
+                }
+                atomic_torch_save(selected, ckpt_dir / "best.pt")
+                if resumable:
+                    best_checkpoint = torch.load(ckpt_dir / "best.pt", map_location="cpu", weights_only=True)
             wall = time.perf_counter() - t0
-            gpu_mb = (torch.cuda.max_memory_allocated() / 1024 ** 2) if device.type == "cuda" else 0.0
+            gpu_mb = peak_mb()
             vw.writerow([step, round(step / steps_per_epoch, 4), round(wall, 3),
                          round(vl, 8), round(best_val, 8), best_step, round(gpu_mb, 1)])
             val_f.flush()
             writer.add_scalar("val/l1", vl, step)
             writer.add_scalar("val/best_l1", best_val, step)
+            if resumable:
+                writer.flush()
+                atomic_torch_save({
+                    "fingerprint": fingerprint, "step": step, "model": model.state_dict(),
+                    "optimizer": opt.state_dict(), "best_val": best_val, "best_step": best_step,
+                    "initial_val": initial_val, "val": vl, "elapsed": time.perf_counter() - t0,
+                    "peak_mb": gpu_mb, "best_checkpoint": best_checkpoint,
+                    "best_sha256": sha256_file(ckpt_dir / "best.pt"),
+                }, resume_path)
 
     elapsed = time.perf_counter() - t0
-    peak_mem = (torch.cuda.max_memory_allocated() / 1024 ** 2) if device.type == "cuda" else 0.0
+    peak_mem = peak_mb()
 
     torch.save({
         "step": max_steps, "model_state_dict": model.state_dict(),
@@ -551,24 +643,25 @@ def reconstruction_path(subject: str, method: str, run_id: str) -> Path:
 
 
 def measured_inference(*, run_id: str, method: str, subject: str, checkpoint: Path,
-                       device: torch.device, cfg: dict) -> dict:
+                       device: torch.device, cfg: dict, checkpoint_role: str | None = None) -> dict:
     """Reconstruct from g alone and record the exact checkpoint and weights."""
     import nibabel as nib
 
-    g_path = assert_g_path(g_path_for(subject))
+    scale_factor = int(cfg["data"]["r"])
+    g_path = assert_g_path(g_path_for(subject, scale_factor))
     model, ck = load_checkpoint(checkpoint, device)
     if method == "frozen":
         if ck["role"] != "source" or ck["subject"] != split_lists(cfg)["source"][0]:
             raise ValueError("Frozen requires the designated source checkpoint")
         model.requires_grad_(False)
-    elif ck["role"] != method or ck["subject"] != subject:
+    elif ck["role"] != (checkpoint_role or method) or ck["subject"] != subject:
         raise ValueError(f"Checkpoint does not belong to {method}/{subject}")
     if any(ck["config"][key] != cfg[key] for key in ("data", "model")):
         raise ValueError(f"Checkpoint configuration mismatch for {method}/{subject}")
     before = model_sha256(model)
     if before != state_dict_sha256(ck["model_state_dict"]):
         raise RuntimeError("Loaded weights differ from checkpoint weights")
-    g, scale, affine = load_and_normalize_g(subject)
+    g, scale, affine = load_and_normalize_g(subject, scale_factor)
     g_norm = (g / scale).astype(np.float32)
     if device.type == "cuda":
         torch.cuda.synchronize(device)

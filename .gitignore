@@ -13,6 +13,7 @@ results/tensorboard/
 /empirical_study/results/checkpoints/
 /empirical_study/results/reconstructions/
 /empirical_study/logs/*/tensorboard/
+/empirical_study/figures/stage2/qualitative/
 
 # 编辑器
 .vscode/
