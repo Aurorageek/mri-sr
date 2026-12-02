@@ -466,135 +466,135 @@ def train_self_supervised(
         if not best_ckpt.exists() or sha256_file(best_ckpt) != previous["best_sha256"]:
             atomic_torch_save(previous["best_checkpoint"], best_ckpt)
         print(f"Resuming {run_id} from step {start_step}", flush=True)
-    writer = SummaryWriter(log_dir=str(log_dir / "tensorboard"),
-                           purge_step=start_step + 1 if previous else None)
-
-    train_f = train_path.open(mode, newline="", encoding="utf-8")
-    val_f = val_path.open(mode, newline="", encoding="utf-8")
-    tw = csv.writer(train_f); vw = csv.writer(val_f)
-    if not previous:
-        train_header = ["global_step", "epoch", "wall_time_s", "train_l1", "learning_rate", "gpu_mem_mb"]
-        if resumable:
-            train_header += ["aux_loss", "weighted_aux_loss", "total_loss"]
-        tw.writerow(train_header)
-        vw.writerow(["global_step", "epoch", "wall_time_s", "val_l1", "best_val_l1", "best_step", "gpu_mem_mb"])
-
-    if device.type == "cuda":
-        torch.cuda.reset_peak_memory_stats()
-
-    best_val = float("inf"); best_step = 0
-    best_checkpoint = None
-
-    def training_batches():
-        while True:
-            yield from train_loader
-
-    if not len(train_loader):
-        raise ValueError("No complete training batches")
-    train_iter = training_batches()
-    saved_elapsed = saved_peak = 0.0
-    if previous:
-        for _ in range(start_step):
-            next(train_iter)
-        best_val, best_step = previous["best_val"], previous["best_step"]
-        best_checkpoint = previous["best_checkpoint"]
-        saved_elapsed, saved_peak = previous["elapsed"], previous["peak_mb"]
-        initial_val, vl = previous["initial_val"], previous["val"]
-    t0 = time.perf_counter() - saved_elapsed
-
-    def peak_mb():
-        current = torch.cuda.max_memory_allocated() / 1024 ** 2 if device.type == "cuda" else 0.0
-        return max(saved_peak, current)
-
-    @torch.inference_mode()
-    def validate():
-        model.eval()
-        total = 0.0
-        for xv, yv in val_loader:
-            xv, yv = xv.to(device), yv.to(device)
-            total += F.l1_loss(model(xv), yv).item() * xv.size(0)
-        value = total / len(fixed_val)
-        if not np.isfinite(value):
-            raise RuntimeError("Non-finite self-supervised validation loss")
-        return value
-
-    if not previous:
-        initial_val = validate()
-        vw.writerow([0, 0, round(time.perf_counter() - t0, 3), round(initial_val, 8), "", "", ""])
-        val_f.flush()
-        writer.add_scalar("val/l1", initial_val, 0)
-
-    for step in range(start_step + 1, max_steps + 1):
-        x, y = next(train_iter)
-        x, y = x.to(device), y.to(device)
-        model.train()
-        opt.zero_grad()
-        out = model(x)
-        spatial = F.l1_loss(out, y)
-        auxiliary = auxiliary_loss(out, y) if auxiliary_loss is not None else None
-        loss = spatial + auxiliary_weight * auxiliary if auxiliary is not None and auxiliary_weight else spatial
-        loss.backward()
-        opt.step()
-
-        if step == 1 or step % int(t["log_interval"]) == 0 or step == max_steps:
-            loss_value = loss.item()
-            if not np.isfinite(loss_value):
-                raise RuntimeError(f"Non-finite self-supervised training loss at step {step}")
-            wall = time.perf_counter() - t0
-            spatial_value = spatial.item()
-            record = [step, round(step / steps_per_epoch, 4), round(wall, 3),
-                      spatial_value, opt.param_groups[0]["lr"], round(peak_mb(), 1)]
+    with (
+        SummaryWriter(log_dir=str(log_dir / "tensorboard"),
+                      purge_step=start_step + 1 if previous else None) as writer,
+        train_path.open(mode, newline="", encoding="utf-8") as train_f,
+        val_path.open(mode, newline="", encoding="utf-8") as val_f,
+    ):
+        tw = csv.writer(train_f); vw = csv.writer(val_f)
+        if not previous:
+            train_header = ["global_step", "epoch", "wall_time_s", "train_l1", "learning_rate", "gpu_mem_mb"]
             if resumable:
-                aux_value = auxiliary.item() if auxiliary is not None else 0.0
-                record += [aux_value, auxiliary_weight * aux_value, loss_value]
-                writer.add_scalar("train/aux_loss", aux_value, step)
-                writer.add_scalar("train/weighted_aux_loss", auxiliary_weight * aux_value, step)
-                writer.add_scalar("train/total_loss", loss_value, step)
-            tw.writerow(record)
-            train_f.flush()
-            writer.add_scalar("train/l1", spatial_value, step)
-            writer.add_scalar("train/learning_rate", opt.param_groups[0]["lr"], step)
-            writer.add_scalar("train/wall_time_s", wall, step)
+                train_header += ["aux_loss", "weighted_aux_loss", "total_loss"]
+            tw.writerow(train_header)
+            vw.writerow(["global_step", "epoch", "wall_time_s", "val_l1", "best_val_l1", "best_step", "gpu_mem_mb"])
 
-        if step % int(t["val_every"]) == 0 or step == max_steps:
-            vl = validate()
-            if vl < best_val:
-                best_val = vl; best_step = step
-                selected = {
-                    "step": step, "model_state_dict": model.state_dict(),
-                    "val_l1": vl, "scale": scale, "role": role,
-                    "subject": subject, "run_id": run_id, "config": cfg,
-                }
-                atomic_torch_save(selected, ckpt_dir / "best.pt")
-                if resumable:
-                    best_checkpoint = torch.load(ckpt_dir / "best.pt", map_location="cpu", weights_only=True)
-            wall = time.perf_counter() - t0
-            gpu_mb = peak_mb()
-            vw.writerow([step, round(step / steps_per_epoch, 4), round(wall, 3),
-                         round(vl, 8), round(best_val, 8), best_step, round(gpu_mb, 1)])
+        if device.type == "cuda":
+            torch.cuda.reset_peak_memory_stats()
+
+        best_val = float("inf"); best_step = 0
+        best_checkpoint = None
+
+        def training_batches():
+            while True:
+                yield from train_loader
+
+        if not len(train_loader):
+            raise ValueError("No complete training batches")
+        train_iter = training_batches()
+        saved_elapsed = saved_peak = 0.0
+        if previous:
+            for _ in range(start_step):
+                next(train_iter)
+            best_val, best_step = previous["best_val"], previous["best_step"]
+            best_checkpoint = previous["best_checkpoint"]
+            saved_elapsed, saved_peak = previous["elapsed"], previous["peak_mb"]
+            initial_val, vl = previous["initial_val"], previous["val"]
+        t0 = time.perf_counter() - saved_elapsed
+
+        def peak_mb():
+            current = torch.cuda.max_memory_allocated() / 1024 ** 2 if device.type == "cuda" else 0.0
+            return max(saved_peak, current)
+
+        @torch.inference_mode()
+        def validate():
+            model.eval()
+            total = 0.0
+            for xv, yv in val_loader:
+                xv, yv = xv.to(device), yv.to(device)
+                total += F.l1_loss(model(xv), yv).item() * xv.size(0)
+            value = total / len(fixed_val)
+            if not np.isfinite(value):
+                raise RuntimeError("Non-finite self-supervised validation loss")
+            return value
+
+        if not previous:
+            initial_val = validate()
+            vw.writerow([0, 0, round(time.perf_counter() - t0, 3), round(initial_val, 8), "", "", ""])
             val_f.flush()
-            writer.add_scalar("val/l1", vl, step)
-            writer.add_scalar("val/best_l1", best_val, step)
-            if resumable:
-                writer.flush()
-                atomic_torch_save({
-                    "fingerprint": fingerprint, "step": step, "model": model.state_dict(),
-                    "optimizer": opt.state_dict(), "best_val": best_val, "best_step": best_step,
-                    "initial_val": initial_val, "val": vl, "elapsed": time.perf_counter() - t0,
-                    "peak_mb": gpu_mb, "best_checkpoint": best_checkpoint,
-                    "best_sha256": sha256_file(ckpt_dir / "best.pt"),
-                }, resume_path)
+            writer.add_scalar("val/l1", initial_val, 0)
 
-    elapsed = time.perf_counter() - t0
-    peak_mem = peak_mb()
+        for step in range(start_step + 1, max_steps + 1):
+            x, y = next(train_iter)
+            x, y = x.to(device), y.to(device)
+            model.train()
+            opt.zero_grad()
+            out = model(x)
+            spatial = F.l1_loss(out, y)
+            auxiliary = auxiliary_loss(out, y) if auxiliary_loss is not None else None
+            loss = spatial + auxiliary_weight * auxiliary if auxiliary is not None and auxiliary_weight else spatial
+            loss.backward()
+            opt.step()
 
-    torch.save({
-        "step": max_steps, "model_state_dict": model.state_dict(),
-        "scale": scale, "role": role, "subject": subject,
-        "run_id": run_id, "config": cfg,
-    }, ckpt_dir / "last.pt")
+            if step == 1 or step % int(t["log_interval"]) == 0 or step == max_steps:
+                loss_value = loss.item()
+                if not np.isfinite(loss_value):
+                    raise RuntimeError(f"Non-finite self-supervised training loss at step {step}")
+                wall = time.perf_counter() - t0
+                spatial_value = spatial.item()
+                record = [step, round(step / steps_per_epoch, 4), round(wall, 3),
+                          spatial_value, opt.param_groups[0]["lr"], round(peak_mb(), 1)]
+                if resumable:
+                    aux_value = auxiliary.item() if auxiliary is not None else 0.0
+                    record += [aux_value, auxiliary_weight * aux_value, loss_value]
+                    writer.add_scalar("train/aux_loss", aux_value, step)
+                    writer.add_scalar("train/weighted_aux_loss", auxiliary_weight * aux_value, step)
+                    writer.add_scalar("train/total_loss", loss_value, step)
+                tw.writerow(record)
+                train_f.flush()
+                writer.add_scalar("train/l1", spatial_value, step)
+                writer.add_scalar("train/learning_rate", opt.param_groups[0]["lr"], step)
+                writer.add_scalar("train/wall_time_s", wall, step)
 
-    writer.close(); train_f.close(); val_f.close()
+            if step % int(t["val_every"]) == 0 or step == max_steps:
+                vl = validate()
+                if vl < best_val:
+                    best_val = vl; best_step = step
+                    selected = {
+                        "step": step, "model_state_dict": model.state_dict(),
+                        "val_l1": vl, "scale": scale, "role": role,
+                        "subject": subject, "run_id": run_id, "config": cfg,
+                    }
+                    atomic_torch_save(selected, ckpt_dir / "best.pt")
+                    if resumable:
+                        best_checkpoint = torch.load(ckpt_dir / "best.pt", map_location="cpu", weights_only=True)
+                wall = time.perf_counter() - t0
+                gpu_mb = peak_mb()
+                vw.writerow([step, round(step / steps_per_epoch, 4), round(wall, 3),
+                             round(vl, 8), round(best_val, 8), best_step, round(gpu_mb, 1)])
+                val_f.flush()
+                writer.add_scalar("val/l1", vl, step)
+                writer.add_scalar("val/best_l1", best_val, step)
+                if resumable:
+                    writer.flush()
+                    atomic_torch_save({
+                        "fingerprint": fingerprint, "step": step, "model": model.state_dict(),
+                        "optimizer": opt.state_dict(), "best_val": best_val, "best_step": best_step,
+                        "initial_val": initial_val, "val": vl, "elapsed": time.perf_counter() - t0,
+                        "peak_mb": gpu_mb, "best_checkpoint": best_checkpoint,
+                        "best_sha256": sha256_file(ckpt_dir / "best.pt"),
+                    }, resume_path)
+
+        elapsed = time.perf_counter() - t0
+        peak_mem = peak_mb()
+
+        torch.save({
+            "step": max_steps, "model_state_dict": model.state_dict(),
+            "scale": scale, "role": role, "subject": subject,
+            "run_id": run_id, "config": cfg,
+        }, ckpt_dir / "last.pt")
+
     _plot_run_curves(log_dir, run_id)
 
     meta = {
