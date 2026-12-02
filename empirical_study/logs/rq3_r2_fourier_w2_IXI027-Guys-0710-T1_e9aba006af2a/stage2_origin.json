@@ -1,0 +1,14 @@
+{
+  "run_id": "rq3_r2_fourier_w2_IXI027-Guys-0710-T1_e9aba006af2a",
+  "max_steps": 2000,
+  "seed": 56998,
+  "config_id": "rq1_e9aba006af2a",
+  "g_sha256": "c85dd3ffa5d2b1286d31a7961a4bd1ef462332c64787dfb53dfb9de3894aac3e",
+  "init_checkpoint_sha256": "4be5fd42c2315ea40c0271d54bdfdf6481b68986ebf794a70f4eb79839cc1105",
+  "subject": "IXI027-Guys-0710-T1",
+  "role": "fourier",
+  "scale": 2,
+  "auxiliary_weight": 2.0,
+  "code_commit": "39267fc007e7a127d1b345322c42d711924482d8",
+  "status": "running"
+}

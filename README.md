@@ -12,6 +12,10 @@ RQ1 已完成 8 例 IXI-T1 的正式比较。Adapted 相对 Frozen 平均提升
 [阶段报告](empirical_study/reports/RQ1_REPORT.md)和
 [逐受试者数据](empirical_study/results/RQ1_per_subject.csv)。
 
+Stage 2 在同一批受试者上补充了 r=4 对照，并在 r=2 下比较空间
+L1、Haar 和 Fourier 损失。结果、频谱指标、训练记录和复现命令见
+[Stage 2 报告](empirical_study/reports/STAGE2_REPORT.md)。
+
 ## 历史实验
 
 本项目为医学大数据与人工智能课程项目，研究方向是 MRI 超分辨率重建，

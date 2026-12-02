@@ -1,0 +1,14 @@
+{
+  "run_id": "rq3_r2_wavelet_w0.05_IXI031-Guys-0797-T1_e9aba006af2a",
+  "max_steps": 2000,
+  "seed": 9152,
+  "config_id": "rq1_e9aba006af2a",
+  "g_sha256": "968ce5e98f765518b3308c4878a2f162306fc8390228c5e2e2fbcf95d06b2428",
+  "init_checkpoint_sha256": "4be5fd42c2315ea40c0271d54bdfdf6481b68986ebf794a70f4eb79839cc1105",
+  "subject": "IXI031-Guys-0797-T1",
+  "role": "wavelet",
+  "scale": 2,
+  "auxiliary_weight": 0.05,
+  "code_commit": "39267fc007e7a127d1b345322c42d711924482d8",
+  "status": "running"
+}

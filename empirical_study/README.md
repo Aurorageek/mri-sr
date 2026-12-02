@@ -1,4 +1,4 @@
-# EXP-RQ1 · Effectiveness of Subject-Specific Self-Supervised Learning
+# MRI-SR empirical study
 
 ## Stage 2
 
@@ -7,8 +7,11 @@ Haar and Fourier loss comparison. The Stage 2 commands reuse local RQ1
 checkpoints, reconstructions, and prepared inputs by their checksums.
 
 - [Stage 2 protocol](reports/STAGE2_PROTOCOL.md)
+- [Stage 2 report](reports/STAGE2_REPORT.md)
 - [Scale experiment](reports/RQ2_REPORT.md)
+- [Frequency-loss experiment](reports/RQ3_REPORT.md)
 - [Frequency-loss implementation audit](reports/RQ3_literature_and_implementation.md)
+- [Run registry](results/stage2_experiment_registry.csv)
 
 ```powershell
 python -m empirical_study.scripts.prepare_stage2

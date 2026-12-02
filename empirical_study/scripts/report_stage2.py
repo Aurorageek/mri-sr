@@ -6,6 +6,7 @@ from statistics import mean, median, stdev
 
 from empirical_study.scripts import rq1_common as rq
 from empirical_study.scripts.eval_rq1 import write_csv
+from empirical_study.scripts.make_figures import axial_case
 from empirical_study.scripts.stage2_common import LABELS, LOGS, RESULTS, read_csv
 
 REPORTS = rq.STUDY_ROOT / "reports"
@@ -89,11 +90,20 @@ def metric_table(rows, keys, methods, scale):
     return "\n".join(lines)
 
 
+def qualitative_roi_error(subject, scale, rows, methods):
+    records = {row["method"]: row for row in rows
+               if row["subject_id"] == subject and int(row["scale"]) == scale}
+    _, errors, crop, _ = axial_case(subject, records, methods)
+    return {method: float(error[crop].mean()) for method, error in zip(methods, errors)}
+
+
 def rq2_report():
     rows = read_csv(RESULTS / "RQ2_per_subject.csv")
     paired = read_csv(RESULTS / "RQ2_paired_comparison.csv")
     individual = read_csv(RESULTS / "RQ2_paired_differences.csv")
     psnr = {(row["scale"], row["contrast"]): row for row in paired if row["metric"] == "psnr"}
+    ssim = {(row["scale"], row["contrast"]): row for row in paired if row["metric"] == "ssim"}
+    hfen = {(row["scale"], row["contrast"]): row for row in paired if row["metric"] == "hfen"}
     key = "adapted - frozen"
     changes = [row for row in individual if row["scale"] == "4-2" and row["contrast"] == key
                and row["metric"] == "psnr"]
@@ -102,6 +112,7 @@ def rq2_report():
     extreme = min(adapt_r4, key=lambda row: float(row["improvement"]))
     middle = median(float(row["improvement"]) for row in adapt_r4)
     typical = min(adapt_r4, key=lambda row: abs(float(row["improvement"]) - middle))
+    local = qualitative_roi_error(extreme["subject_id"], 4, rows, STRATEGIES)
     increase = [row["subject_id"].split("-")[0] for row in changes if float(row["improvement"]) > 0]
     decrease = [row["subject_id"].split("-")[0] for row in changes if float(row["improvement"]) < 0]
     table = ["| Paired PSNR gain (dB) | r=2 | r=4 | r=4 minus r=2 |",
@@ -141,6 +152,8 @@ cropped after Sinc and the original reference affine was restored. The
 r=2 and r=4 comparison includes this documented boundary difference.
 The optimizer, network, regularization, slice validation and evaluation
 region were inherited from RQ1. No target reference guided selection.
+The same eight targets previously participated in RQ1, so the comparison
+is a within-cohort extension.
 
 ## r=4 results
 
@@ -176,11 +189,21 @@ within-cohort result at two scales. It cannot establish a general monotonic
 relationship between missing bandwidth and the value of internal learning.
 Individual gain increased for {', '.join(increase) or 'no subjects'} and
 decreased for {', '.join(decrease) or 'no subjects'}.
+SSIM gives a different picture. Mean incremental SSIM changed from
+{float(ssim['2', key]['mean_improvement']):+.5f} to {float(ssim['4', key]['mean_improvement']):+.5f},
+with a larger SSIM gain in {ssim['4-2', key]['wins']}/8 subjects.
+Mean added HFEN reduction rose from {float(hfen['2', key]['mean_improvement']):+.5f}
+to {float(hfen['4', key]['mean_improvement']):+.5f}, with a larger
+reduction in {hfen['4-2', key]['wins']}/8 subjects. HFEN is a LoG-based
+spatial error. The complex-band analysis separately checks coefficient alignment.
 
 The r=4 case closest to median adaptation benefit is {typical['subject_id']}.
 The lowest-gain case is {extreme['subject_id']} at {worst_gain:+.3f} dB.
 Their axial figures show matched physical coordinates, crops and error
-scales. Use the complex spectral comparison to judge whether added
+scales. In the minimum-gain crop, MAE was {local['frozen']:.2f} for Frozen
+and {local['adapted']:.2f} for Adapted in original intensity units.
+Band-like errors along high-contrast boundaries remain visible.
+Use the complex spectral comparison to judge whether added
 energy in this cohort approaches the reference in phase and magnitude.
 
 Positive paired values denote improvement for all metrics. The CSVs
@@ -238,6 +261,7 @@ def rq3_report():
     mismatch = " ".join(mismatch_sentences)
     worst_value, worst_method, worst_subject = min(
         (gain, m, s) for m in results for s, gain in zip(ids, results[m]["hf_complex_error"]))
+    local = qualitative_roi_error(worst_subject, 2, rows, VARIANTS)
     lock = rq.read_json(rq.STUDY_ROOT / "configs" / "rq3_frozen.json")
     pilot = read_csv(RESULTS / "RQ3_development_loss_scale.csv")
     ratios = defaultdict(list)
@@ -245,6 +269,14 @@ def rq3_report():
         ratios[row["method"], float(row["weight"])].append(float(row["weighted_to_spatial_grad"]))
     weights = ", ".join(f"{LABELS[m]} {w:g} (median output-gradient ratio {median(ratios[m, w]):.3f})"
                         for m, w in lock["weights"].items())
+    curves = {
+        method: [read_csv(LOGS / row_lookup[s, method]["run_id"] / "val.csv") for s in ids]
+        for method in VARIANTS
+    }
+    best_validation = {
+        method: median(float(log[-1]["best_val_l1"]) for log in logs)
+        for method, logs in curves.items()
+    }
 
     report = f"""# RQ3 · Frequency-loss components under a common SMORE baseline
 
@@ -273,6 +305,8 @@ The least favorable missing-band change was {worst_subject} with
 {LABELS[worst_method]}. Its complex error difference (added loss minus L1)
 was **{-worst_value:+.5f}**. The associated local
 axial figure shows the same input region and error scale for all methods.
+Its crop MAE was {local['adapted']:.2f} under L1 and {local[worst_method]:.2f}
+under the selected auxiliary loss, in original intensity units.
 Spatial and spectral data characterize the simulated reconstruction, and
 cannot establish fidelity of any clinically relevant lesion.
 
@@ -283,6 +317,10 @@ Observed-band error, relative energy error and the
 masked residual-energy/alignment decomposition are also recorded.
 The cost figure compares target-fit durations on the same RTX 2080 Ti
 in separate runs. Stage 2 fit time includes periodic resume snapshots.
+Median best spatial validation L1 was {best_validation['adapted']:.6f} for L1,
+{best_validation['wavelet']:.6f} for Haar and {best_validation['fourier']:.6f}
+for Fourier. These are within-volume validation losses at a common
+training budget.
 
 [Literature and implementation](RQ3_literature_and_implementation.md) ·
 [Weight freeze](../configs/rq3_frozen.json) ·
@@ -304,6 +342,8 @@ def stage_report(delta, adapt_r4, rq3, fits, failures):
                       for row in fits if row["status"] == "completed")
     completed = len([row for row in fits if row["status"] == "completed"])
     case_delta = float(min(adapt_r4, key=lambda row: float(row["improvement"]))["improvement"])
+    ssim_gain = {row["scale"]: row for row in read_csv(RESULTS / "RQ2_paired_comparison.csv")
+                 if row["metric"] == "ssim" and row["contrast"] == "adapted - frozen"}
     loss_lines = []
     for name, changes in rq3.items():
         loss_lines.append(f"- **{LABELS[name]}** changed PSNR by {mean(changes['psnr']):+.3f} dB "
@@ -338,7 +378,10 @@ At r=4 Adapted minus Frozen averaged **{paired_r4:+.3f} dB**, positive in
 The least favorable r=4 gain was **{case_delta:+.3f} dB**. The four matched
 contrasts in the RQ2 report quantify the contributions of target-only
 learning, cross-subject transfer, adaptation and pretraining initialization.
-The mean adaptation gain {format_direction} with this scale change.
+The mean PSNR gain {format_direction} with this scale change.
+Mean SSIM gain was {float(ssim_gain['2']['mean_improvement']):+.5f} at r=2
+and {float(ssim_gain['4']['mean_improvement']):+.5f} at r=4, increasing
+in {ssim_gain['4-2']['wins']}/8 scans. Metric choice affects the conclusion.
 The design tests one increment in information loss under the current
 simulator and the same studied cohort.
 
@@ -348,6 +391,13 @@ simulator and the same studied cohort.
 ## RQ3 · Do frequency losses recover the missing coefficients?
 
 {loss_conclusions}
+
+Spatial L1 retained the highest mean PSNR and lowest mean HFEN. The
+mean reductions in complex error from the added losses were small,
+with {sum(d > 0 for d in rq3['wavelet']['hf_complex_error'])}/8 targets improving with Haar and
+{sum(d > 0 for d in rq3['fourier']['hf_complex_error'])}/8 with Fourier. The added losses
+raised mean missing-band energy. Across these metrics, increasing the
+energy and reducing complex coefficient error gave limited spatial benefit.
 
 The reference comparison uses an R-axis FFT on the native physical grid,
 a common Tukey window and an intensity scale obtained from each subject's
@@ -361,6 +411,12 @@ cosine measures alignment to the true HR-minus-Sinc residual inside the
 RQ1 mask. Sinc's own prediction residual is zero.
 
 {spectral_summary}
+
+Each learned strategy reduced missing-band complex error versus Sinc on
+average at both scales. Even Adapted retained only a small fraction of
+reference missing-band energy, and its relative complex error remained
+close to one. The spectra and error maps support partial recovery
+with substantial remaining attenuation and local error.
 
 Remedios et al. found generally limited gains when evaluating individual
 frequency components. This Stage 2 comparison holds source initialization
@@ -388,7 +444,8 @@ beyond the matched 2,000-step target budget.
 
 Completed **{completed} new GPU fits**, using **{fit_seconds / 60:.1f} minutes**
 of measured fit time including internal validation and resume checkpoint
-overhead. The budget counts 33 formal fits and 10 development fits.
+overhead on the RTX 2080 Ti with PyTorch 2.7.1+cu118. The budget counts
+33 formal fits and 10 development fits.
 {failure_text} With the 45-fit ceiling, neither an additional r=4 loss
 matrix nor r=6 was part of the completed runs.
 

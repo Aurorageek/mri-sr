@@ -1,0 +1,21 @@
+{
+  "run_id": "rq3_r2_fourier_w2_IXI029-Guys-0829-T1_e9aba006af2a",
+  "role": "fourier",
+  "subject": "IXI029-Guys-0829-T1",
+  "g_path": "data/empirical_study/IXI029-Guys-0829-T1/IXI029-Guys-0829-T1_sinc_r2_paper.nii.gz",
+  "g_sha256": "d89c555e1ccd7907e537e0f2f7159e33f0abaf1a91d818e75629b04ad6a8a051",
+  "checkpoint_best": "empirical_study/results/checkpoints/rq3_r2_fourier_w2_IXI029-Guys-0829-T1_e9aba006af2a/best.pt",
+  "checkpoint_best_sha256": "da656ca38d9ba2fbc67a06fb104381af148f77a52ea0d402a6e0a8ccc171a96e",
+  "checkpoint_step": 2000,
+  "weights_sha256_before": "0443c3f76de42b3b2607ba378c9a92e836834b35e74a2ddcec50c08bf8a8da3a",
+  "weights_sha256_after": "0443c3f76de42b3b2607ba378c9a92e836834b35e74a2ddcec50c08bf8a8da3a",
+  "weights_unchanged": true,
+  "scale": 494.113971862793,
+  "inference_seconds": 1.338,
+  "peak_gpu_mb": 164.3,
+  "n_params": 592065,
+  "reconstruction": "empirical_study/results/reconstructions/IXI029-Guys-0829-T1/fourier_rq3_r2_fourier_w2_IXI029-Guys-0829-T1_e9aba006af2a.nii.gz",
+  "reconstruction_sha256": "4689fc83dc1e372a78974c60b6dfe2e7169e25a923da4b9ce7d6e26c4cd246de",
+  "status": "completed",
+  "config_id": "rq1_e9aba006af2a"
+}

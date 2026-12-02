@@ -1,0 +1,14 @@
+{
+  "run_id": "rq3_r2_fourier_w2_IXI012-HH-1211-T1_e9aba006af2a",
+  "max_steps": 2000,
+  "seed": 81535,
+  "config_id": "rq1_e9aba006af2a",
+  "g_sha256": "f61114a092eb21f50ee2119176d0ce74c9c2fa51d57a3a1dec50858d3f85a808",
+  "init_checkpoint_sha256": "4be5fd42c2315ea40c0271d54bdfdf6481b68986ebf794a70f4eb79839cc1105",
+  "subject": "IXI012-HH-1211-T1",
+  "role": "fourier",
+  "scale": 2,
+  "auxiliary_weight": 2.0,
+  "code_commit": "39267fc007e7a127d1b345322c42d711924482d8",
+  "status": "running"
+}

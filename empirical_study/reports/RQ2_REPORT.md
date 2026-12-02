@@ -15,6 +15,8 @@ cropped after Sinc and the original reference affine was restored. The
 r=2 and r=4 comparison includes this documented boundary difference.
 The optimizer, network, regularization, slice validation and evaluation
 region were inherited from RQ1. No target reference guided selection.
+The same eight targets previously participated in RQ1, so the comparison
+is a within-cohort extension.
 
 ## r=4 results
 
@@ -75,11 +77,21 @@ within-cohort result at two scales. It cannot establish a general monotonic
 relationship between missing bandwidth and the value of internal learning.
 Individual gain increased for IXI026, IXI029 and
 decreased for IXI027, IXI028, IXI030, IXI031, IXI033, IXI034.
+SSIM gives a different picture. Mean incremental SSIM changed from
++0.00134 to +0.00353,
+with a larger SSIM gain in 8/8 subjects.
+Mean added HFEN reduction rose from +0.00035
+to +0.00884, with a larger
+reduction in 8/8 subjects. HFEN is a LoG-based
+spatial error. The complex-band analysis separately checks coefficient alignment.
 
 The r=4 case closest to median adaptation benefit is IXI029-Guys-0829-T1.
 The lowest-gain case is IXI034-HH-1260-T1 at +0.058 dB.
 Their axial figures show matched physical coordinates, crops and error
-scales. Use the complex spectral comparison to judge whether added
+scales. In the minimum-gain crop, MAE was 158.51 for Frozen
+and 157.28 for Adapted in original intensity units.
+Band-like errors along high-contrast boundaries remain visible.
+Use the complex spectral comparison to judge whether added
 energy in this cohort approaches the reference in phase and magnitude.
 
 Positive paired values denote improvement for all metrics. The CSVs

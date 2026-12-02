@@ -6,6 +6,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.patheffects as mpe
 from matplotlib.patches import Rectangle
 from matplotlib.ticker import MaxNLocator
 import numpy as np
@@ -97,6 +98,9 @@ def loss_comparison(rows, frequency):
     jitter = np.random.default_rng(12).uniform(-0.09, 0.09, len(subjects))
     for ax, metric in zip(axes, metrics):
         source = freq if metric == "hf_complex_error" else data
+        for sid, offset in zip(subjects, jitter):
+            ax.plot(np.arange(3) + offset, [float(source[2, sid, m][metric]) for m in LOSSES],
+                    color="#8b9aa8", lw=0.7, alpha=0.45, zorder=1)
         for i, method in enumerate(LOSSES):
             values = [float(source[2, s, method][metric]) for s in subjects]
             scatter_interval(ax, i, values, COLORS[method], jitter)
@@ -199,8 +203,10 @@ def axial_figure(subject, rows, methods, title, name):
             for spine in axis.spines.values():
                 spine.set_visible(False)
     x, y = roi_extent[0] + 3, roi_extent[2] + 3
-    grid[1, 0].plot([x, x + 10], [y, y], color="white", linewidth=1.6)
-    grid[1, 0].text(x + 5, y + 1.2, "10 mm", ha="center", color="white", fontsize=7)
+    stroke = [mpe.withStroke(linewidth=2.7, foreground="#17232d")]
+    grid[1, 0].plot([x, x + 10], [y, y], color="white", linewidth=1.5, path_effects=stroke)
+    grid[1, 0].text(x + 5, y + 1.2, "10 mm", ha="center", color="white", fontsize=7,
+                    path_effects=stroke)
     for axis, label in zip(grid[:, 0], ("Axial slice", "Shared crop", "Absolute error")):
         axis.set_ylabel(label)
     fig.colorbar(error_img, ax=grid[2, 1:], fraction=0.025, pad=0.02, label="Absolute error (a.u.)")

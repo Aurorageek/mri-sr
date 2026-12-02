@@ -1,0 +1,21 @@
+{
+  "run_id": "rq3_r2_wavelet_w0.05_IXI033-HH-1259-T1_e9aba006af2a",
+  "role": "wavelet",
+  "subject": "IXI033-HH-1259-T1",
+  "g_path": "data/empirical_study/IXI033-HH-1259-T1/IXI033-HH-1259-T1_sinc_r2_paper.nii.gz",
+  "g_sha256": "711b6883e44beef8ff2e9ea3587e86c12dcc63206a9813eb8800455836127ff1",
+  "checkpoint_best": "empirical_study/results/checkpoints/rq3_r2_wavelet_w0.05_IXI033-HH-1259-T1_e9aba006af2a/best.pt",
+  "checkpoint_best_sha256": "464af22044054f1fa7d4d620ddaaea8bc518f75947a49317adf51bf79f3b5b30",
+  "checkpoint_step": 2000,
+  "weights_sha256_before": "93a64313784fdd5ccfeae1da99eb22733ba3c2c146757bd12340d39fd9dbf37e",
+  "weights_sha256_after": "93a64313784fdd5ccfeae1da99eb22733ba3c2c146757bd12340d39fd9dbf37e",
+  "weights_unchanged": true,
+  "scale": 1678.35205078125,
+  "inference_seconds": 1.465,
+  "peak_gpu_mb": 164.3,
+  "n_params": 592065,
+  "reconstruction": "empirical_study/results/reconstructions/IXI033-HH-1259-T1/wavelet_rq3_r2_wavelet_w0.05_IXI033-HH-1259-T1_e9aba006af2a.nii.gz",
+  "reconstruction_sha256": "61ac172db53ca5ecfab1cc289b72fc9145af4128440afb7c5b66daae3d27be81",
+  "status": "completed",
+  "config_id": "rq1_e9aba006af2a"
+}

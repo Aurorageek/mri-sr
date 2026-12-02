@@ -11,6 +11,16 @@ Adapted-minus-Frozen PSNR gain was +0.117 dB at r=4 and +0.146 dB
 at r=2. The within-subject gain fell in six cases and rose in two.
 [RQ2 report](reports/RQ2_REPORT.md)
 
+RQ3 completed the matched r=2 loss comparison on the eight targets.
+The frozen auxiliary weights were 0.05 for Haar and 2.0 for Fourier.
+Relative to spatial L1, mean PSNR changed by −0.003 and −0.015 dB,
+respectively. Stage 2 completed 33 formal and 10 development fits.
+
+- [Stage 2 report](reports/STAGE2_REPORT.md)
+- [RQ3 report](reports/RQ3_REPORT.md)
+- [Figure index](reports/STAGE2_FIGURES.md)
+- [Run registry](results/stage2_experiment_registry.csv)
+
 ## Stage 1
 
 The pre-study code and experiment history are recorded at `5e3f51f`
