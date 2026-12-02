@@ -1,0 +1,496 @@
+{
+  "subjects": {
+    "IXI002-Guys-0828-T1": {
+      "subject": "IXI002-Guys-0828-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 152,
+      "reference_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_shape": [
+        38,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.1999969482421875,
+        0.9375,
+        0.9375
+      ],
+      "lr_spacing_mm": [
+        4.79998779296875,
+        0.9375,
+        0.9375
+      ],
+      "cutoff_cycles_mm": 0.1041669315768727,
+      "source_hr": "data/raw/ixi/IXI002-Guys-0828-T1.nii.gz",
+      "source_sha256": "71c5d110a352f943c96e08f75f5087066b608da6f8d203eb15d8d596d1f80f47",
+      "g_path": "data/empirical_study/stage2_r4/IXI002-Guys-0828-T1/IXI002-Guys-0828-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "e466b1ad84f0e7ba66a9e32359521adca2387a4b46b246021b8f88b18eeb94e4",
+      "lr_path": "data/empirical_study/stage2_r4/IXI002-Guys-0828-T1/IXI002-Guys-0828-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "b5d67e8fa382a1282018f5e8877ce8b52f40718f14459e06524c57b6f7262784",
+      "acquisition_seconds": 1.7020202000003337,
+      "sinc_seconds": 1.1063341000008222
+    },
+    "IXI012-HH-1211-T1": {
+      "subject": "IXI012-HH-1211-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 152,
+      "reference_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_shape": [
+        38,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.2000035047531128,
+        0.9375,
+        0.9375
+      ],
+      "lr_spacing_mm": [
+        4.800014019012451,
+        0.9375,
+        0.9375
+      ],
+      "cutoff_cycles_mm": 0.10416636243551416,
+      "source_hr": "data/raw/ixi/IXI012-HH-1211-T1.nii.gz",
+      "source_sha256": "073461dcd7bdec3324c5624bade7f31e75d580c67d22cb24f2de4f1389800c0e",
+      "g_path": "data/empirical_study/stage2_r4/IXI012-HH-1211-T1/IXI012-HH-1211-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "2359e7071410e1df8037c72d02d5ad98f8c135ea4db603185b6474fe35673fd6",
+      "lr_path": "data/empirical_study/stage2_r4/IXI012-HH-1211-T1/IXI012-HH-1211-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "58c70234947dc70cc98c23e4074cc916ecd534f586a023b9d597b661a3d93450",
+      "acquisition_seconds": 1.7146066000004794,
+      "sinc_seconds": 1.0376902999996673
+    },
+    "IXI013-HH-1212-T1": {
+      "subject": "IXI013-HH-1212-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 152,
+      "reference_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_shape": [
+        38,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.199999213218689,
+        0.9375,
+        0.9375
+      ],
+      "lr_spacing_mm": [
+        4.799996852874756,
+        0.9375,
+        0.9375
+      ],
+      "cutoff_cycles_mm": 0.10416673496370026,
+      "source_hr": "data/raw/ixi/IXI013-HH-1212-T1.nii.gz",
+      "source_sha256": "eda65d2111c9f3a7e2a766471bb29cc442b668d2101489871ef3f3ecde6e0530",
+      "g_path": "data/empirical_study/stage2_r4/IXI013-HH-1212-T1/IXI013-HH-1212-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "29d898bea2b701d3b448016be5209999f427007990d4f758a195a65c0975e581",
+      "lr_path": "data/empirical_study/stage2_r4/IXI013-HH-1212-T1/IXI013-HH-1212-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "2fde9d2e3d877f14ded993bea1d5e2d5ca7c030f3e7de77bbb94c7c57a5f814d",
+      "acquisition_seconds": 1.7938990000002377,
+      "sinc_seconds": 1.0532485000003362
+    },
+    "IXI024-Guys-0705-T1": {
+      "subject": "IXI024-Guys-0705-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 152,
+      "reference_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_shape": [
+        38,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.199999213218689,
+        0.9374998211860657,
+        0.9375002980232239
+      ],
+      "lr_spacing_mm": [
+        4.799996852874756,
+        0.9374998211860657,
+        0.9375002980232239
+      ],
+      "cutoff_cycles_mm": 0.10416673496370026,
+      "source_hr": "data/raw/ixi/IXI024-Guys-0705-T1.nii.gz",
+      "source_sha256": "15e27b86352b23cdd42ed44ddfaab670b04d364e5931d7e89ca45da2a491d8f7",
+      "g_path": "data/empirical_study/stage2_r4/IXI024-Guys-0705-T1/IXI024-Guys-0705-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "e8d69340614aacfbf23ca917069d66b17f41cbb0984c59bc3d1f43d20a29f70c",
+      "lr_path": "data/empirical_study/stage2_r4/IXI024-Guys-0705-T1/IXI024-Guys-0705-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "a30f861567cc2f0e53b271da7032c9df60f6f1d97883ad43a54efeed2ec9af02",
+      "acquisition_seconds": 1.9640578999988065,
+      "sinc_seconds": 1.0240334999998595
+    },
+    "IXI026-Guys-0696-T1": {
+      "subject": "IXI026-Guys-0696-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 132,
+      "reference_shape": [
+        130,
+        256,
+        256
+      ],
+      "lr_shape": [
+        33,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.2000046968460083,
+        0.9375000596046448,
+        0.9375000596046448
+      ],
+      "lr_spacing_mm": [
+        4.800018787384033,
+        0.9375000596046448,
+        0.9375000596046448
+      ],
+      "cutoff_cycles_mm": 0.10416625895593536,
+      "source_hr": "data/raw/ixi/IXI026-Guys-0696-T1.nii.gz",
+      "source_sha256": "b4db60a034ed1c499e1296a35defec0cedbc48403921b5e195cb91bcad90c100",
+      "g_path": "data/empirical_study/stage2_r4/IXI026-Guys-0696-T1/IXI026-Guys-0696-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "73fc08a1cdf45931aef503b8ce66493f986b3d5fe3f36c071d2e688be5d4ac6b",
+      "lr_path": "data/empirical_study/stage2_r4/IXI026-Guys-0696-T1/IXI026-Guys-0696-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "bfc2f934c6016c39f903b704f24cb093facce32b9f1dec68b31d2fc4fce79ee8",
+      "acquisition_seconds": 1.3960681000007753,
+      "sinc_seconds": 0.7791426000003412
+    },
+    "IXI027-Guys-0710-T1": {
+      "subject": "IXI027-Guys-0710-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 152,
+      "reference_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_shape": [
+        38,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.1999987363815308,
+        0.9374996423721313,
+        0.9374997615814209
+      ],
+      "lr_spacing_mm": [
+        4.799994945526123,
+        0.9374996423721313,
+        0.9374997615814209
+      ],
+      "cutoff_cycles_mm": 0.10416677635588541,
+      "source_hr": "data/raw/ixi/IXI027-Guys-0710-T1.nii.gz",
+      "source_sha256": "2f423d1e80ad0d6facc3252decc3d1079e6765b15a2efa285d355149e6de074d",
+      "g_path": "data/empirical_study/stage2_r4/IXI027-Guys-0710-T1/IXI027-Guys-0710-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "9760b9ea3c8c01991d0d0f74e66bf7f565bd236c923ce6594eb8d55110262bb3",
+      "lr_path": "data/empirical_study/stage2_r4/IXI027-Guys-0710-T1/IXI027-Guys-0710-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "5a1f47df9f2a9a761e892aed6ffafc875469f789c0aee58b9ab761489887b037",
+      "acquisition_seconds": 1.8293444999999338,
+      "sinc_seconds": 0.9961473000003025
+    },
+    "IXI028-Guys-1038-T1": {
+      "subject": "IXI028-Guys-1038-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 152,
+      "reference_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_shape": [
+        38,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.2000001668930054,
+        0.9375,
+        0.9375
+      ],
+      "lr_spacing_mm": [
+        4.8000006675720215,
+        0.9375,
+        0.9375
+      ],
+      "cutoff_cycles_mm": 0.10416665217942864,
+      "source_hr": "data/raw/ixi/IXI028-Guys-1038-T1.nii.gz",
+      "source_sha256": "772c0d61f906b5b36a4db93266330ad5e7c8361219f3d9ecf72b52a884ffc1e5",
+      "g_path": "data/empirical_study/stage2_r4/IXI028-Guys-1038-T1/IXI028-Guys-1038-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "ae9630336c197c57da6ad7b326b0cffe3480bcbea8bfec916f378b17d3756bda",
+      "lr_path": "data/empirical_study/stage2_r4/IXI028-Guys-1038-T1/IXI028-Guys-1038-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "31b23efd8a4e038191badf6f9bf4d7658b55ebb8a458e77d815bbefec22313eb",
+      "acquisition_seconds": 1.820945000001302,
+      "sinc_seconds": 1.1155188000011549
+    },
+    "IXI029-Guys-0829-T1": {
+      "subject": "IXI029-Guys-0829-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 152,
+      "reference_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_shape": [
+        38,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.199996829032898,
+        0.9375,
+        0.9375
+      ],
+      "lr_spacing_mm": [
+        4.799987316131592,
+        0.9375,
+        0.9375
+      ],
+      "cutoff_cycles_mm": 0.10416694192495497,
+      "source_hr": "data/raw/ixi/IXI029-Guys-0829-T1.nii.gz",
+      "source_sha256": "9e18c6fc1b81809e03c5b99667d6e5efb51bbfe92d120f169e7611794ad61025",
+      "g_path": "data/empirical_study/stage2_r4/IXI029-Guys-0829-T1/IXI029-Guys-0829-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "7b8c98450fd73a7cbfc4dd7f557bd1f3da31c9bb61ec7d990d541b33ba8c6c2c",
+      "lr_path": "data/empirical_study/stage2_r4/IXI029-Guys-0829-T1/IXI029-Guys-0829-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "8675cd05aefa56b77ee95319ca5a889ea65a9ce5860e75e89a02a172aa7f5642",
+      "acquisition_seconds": 2.1698928999994678,
+      "sinc_seconds": 0.982797999999093
+    },
+    "IXI030-Guys-0708-T1": {
+      "subject": "IXI030-Guys-0708-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 152,
+      "reference_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_shape": [
+        38,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.2000045776367188,
+        0.9374997019767761,
+        0.9375003576278687
+      ],
+      "lr_spacing_mm": [
+        4.800018310546875,
+        0.9374997019767761,
+        0.9375003576278687
+      ],
+      "cutoff_cycles_mm": 0.10416626930388398,
+      "source_hr": "data/raw/ixi/IXI030-Guys-0708-T1.nii.gz",
+      "source_sha256": "31299be641536a406397ba5a00e1d3c4a70f1abb0b8faf8b83df09ff3be44b7e",
+      "g_path": "data/empirical_study/stage2_r4/IXI030-Guys-0708-T1/IXI030-Guys-0708-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "3870848450068db405646ffafaf1e6421d62478c941ff101673538b344f3d906",
+      "lr_path": "data/empirical_study/stage2_r4/IXI030-Guys-0708-T1/IXI030-Guys-0708-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "5e74fce0fff5a1c5f78b7274f70d4380739706b52f7b9e7910356aebc97af6b4",
+      "acquisition_seconds": 1.8112889999993058,
+      "sinc_seconds": 1.0245646000003035
+    },
+    "IXI031-Guys-0797-T1": {
+      "subject": "IXI031-Guys-0797-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 152,
+      "reference_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_shape": [
+        38,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.199998140335083,
+        0.9375,
+        0.9375
+      ],
+      "lr_spacing_mm": [
+        4.799992561340332,
+        0.9375,
+        0.9375
+      ],
+      "cutoff_cycles_mm": 0.10416682809616311,
+      "source_hr": "data/raw/ixi/IXI031-Guys-0797-T1.nii.gz",
+      "source_sha256": "17e653067ad5739bf792001a789147f5e9bafd41387ada0d3690da75f70a4921",
+      "g_path": "data/empirical_study/stage2_r4/IXI031-Guys-0797-T1/IXI031-Guys-0797-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "1826ef98b57008cf4228723f54a25753e935f44c958f41db537985ded41a075e",
+      "lr_path": "data/empirical_study/stage2_r4/IXI031-Guys-0797-T1/IXI031-Guys-0797-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "61f58d88a519995b0b8e9164d2d8fdf6b6f809963861fbd74cd6f7f771f396aa",
+      "acquisition_seconds": 1.7367560999991838,
+      "sinc_seconds": 1.1460501000001386
+    },
+    "IXI033-HH-1259-T1": {
+      "subject": "IXI033-HH-1259-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 152,
+      "reference_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_shape": [
+        38,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.2000014781951904,
+        0.9375,
+        0.9375
+      ],
+      "lr_spacing_mm": [
+        4.800005912780762,
+        0.9375,
+        0.9375
+      ],
+      "cutoff_cycles_mm": 0.10416653835127,
+      "source_hr": "data/raw/ixi/IXI033-HH-1259-T1.nii.gz",
+      "source_sha256": "1f86b67a843089f8844b0ed66b5d3a50a7a9ba37cb39f47f0aab3504777d2387",
+      "g_path": "data/empirical_study/stage2_r4/IXI033-HH-1259-T1/IXI033-HH-1259-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "0e237f854e583faa5922a1fd054f95bdf3157b02fcb5ef54dc9b6c590bd69285",
+      "lr_path": "data/empirical_study/stage2_r4/IXI033-HH-1259-T1/IXI033-HH-1259-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "e3313a443c03bf0285569fb6feff42f8d696f28d2d09d07a864f6468275c13a9",
+      "acquisition_seconds": 1.7376264999984414,
+      "sinc_seconds": 1.1015216999985569
+    },
+    "IXI034-HH-1260-T1": {
+      "subject": "IXI034-HH-1260-T1",
+      "r": 4,
+      "axis": 0,
+      "filter": "paper",
+      "boundary": "symmetric_reflect_to_multiple",
+      "padding_r": [
+        1,
+        1
+      ],
+      "fft_length": 152,
+      "reference_shape": [
+        150,
+        256,
+        256
+      ],
+      "lr_shape": [
+        38,
+        256,
+        256
+      ],
+      "reference_spacing_mm": [
+        1.1999956369400024,
+        0.9375,
+        0.9375
+      ],
+      "lr_spacing_mm": [
+        4.79998254776001,
+        0.9375,
+        0.9375
+      ],
+      "cutoff_cycles_mm": 0.10416704540589072,
+      "source_hr": "data/raw/ixi/IXI034-HH-1260-T1.nii.gz",
+      "source_sha256": "87d7ca4b2cb9cb0db880489ecbd157a0bbdd565342ef274fb516fb1eb6c2bd8a",
+      "g_path": "data/empirical_study/stage2_r4/IXI034-HH-1260-T1/IXI034-HH-1260-T1_sinc_r4_paper.nii.gz",
+      "g_sha256": "861069fa6362670a99f65e6373966546af9d333ba32dd1721bfd394fa9dd085f",
+      "lr_path": "data/empirical_study/stage2_r4/IXI034-HH-1260-T1/IXI034-HH-1260-T1_lr_r4_paper.nii.gz",
+      "lr_sha256": "54646382ed408556e00b6b69395fef6f9c0786f4a6c853c8b25514dbe54048d1",
+      "acquisition_seconds": 1.7740586999989318,
+      "sinc_seconds": 1.0711090999993758
+    }
+  }
+}

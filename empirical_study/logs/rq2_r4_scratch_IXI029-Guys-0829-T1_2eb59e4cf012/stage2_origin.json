@@ -1,0 +1,14 @@
+{
+  "run_id": "rq2_r4_scratch_IXI029-Guys-0829-T1_2eb59e4cf012",
+  "max_steps": 2000,
+  "seed": 19143,
+  "config_id": "rq1_2eb59e4cf012",
+  "g_sha256": "7b8c98450fd73a7cbfc4dd7f557bd1f3da31c9bb61ec7d990d541b33ba8c6c2c",
+  "init_checkpoint_sha256": null,
+  "subject": "IXI029-Guys-0829-T1",
+  "role": "scratch",
+  "scale": 4,
+  "auxiliary_weight": null,
+  "code_commit": "74faf6da8cb791a4a6b41f44e6756fd451105af8",
+  "status": "running"
+}

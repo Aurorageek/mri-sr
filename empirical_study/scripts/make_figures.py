@@ -162,14 +162,14 @@ def convergence_figure(subject, values, *, representative=False):
     save(fig, name)
 
 
-def axial_case(subject, rows):
+def axial_case(subject, rows, methods=METHODS):
     hr = load_mri(hr_path_for(subject), canonical=True)
     r_spacing, a_spacing, _ = hr.voxel_spacing
     # Display the central axial plane, with the degraded R axis vertical.
     s = hr.data.shape[2] // 2
     ref = hr.data[:, :, s]
     ims = [ref, *(load_mri(project_path(rows[m]["reconstruction_path"]),
-                          canonical=True).data[:, :, s] for m in METHODS)]
+                          canonical=True).data[:, :, s] for m in methods)]
     errors = [np.abs(im - ref) for im in ims[1:]]
     height, width = ref.shape
     # Anatomical ROI is determined by the local HR edge density in the central brain region.

@@ -3,7 +3,6 @@
 import tempfile
 import unittest
 from pathlib import Path
-from types import SimpleNamespace
 from unittest.mock import patch
 
 import numpy as np
@@ -11,6 +10,7 @@ import torch
 from torch.nn import functional as F
 
 from empirical_study.scripts import rq1_common as rq
+from empirical_study.scripts.analyze_frequency import band_measures, residual_terms, spectrum
 from empirical_study.scripts.frequency_losses import fourier_loss, haar_subbands, wavelet_loss
 from empirical_study.scripts.prepare_stage2 import simulate_r4
 from src.degradation import _lowpass_mask, sinc_interpolate
@@ -89,6 +89,20 @@ class TestLosses(unittest.TestCase):
         for criterion in (wavelet_loss, fourier_loss):
             torch.testing.assert_close(criterion(x, y), criterion(x.cuda(), y.cuda()).cpu(),
                                        rtol=1e-5, atol=1e-7)
+
+
+class TestSpectrum(unittest.TestCase):
+    def test_equal_energy_with_wrong_phase(self):
+        x = np.arange(32)
+        sig = np.cos(2 * np.pi * 7 * x / 32)[:, None, None]
+        ref = spectrum(sig, np.ones(32), 1.0)
+        rev = spectrum(-sig, np.ones(32), 1.0)
+        measures = band_measures(ref, rev, np.fft.rfftfreq(32), 0.15, 32)
+        self.assertAlmostEqual(measures["hf_energy_ratio"], 1.0)
+        self.assertAlmostEqual(measures["hf_complex_error"], 2.0)
+        self.assertAlmostEqual(measures["hf_real_coherence"], -1.0)
+        terms = residual_terms(sig, np.zeros_like(sig), -sig, np.ones_like(sig, dtype=bool))
+        self.assertAlmostEqual(terms["mse_delta_vs_sinc"], 1.5)
 
 
 class TestResume(unittest.TestCase):

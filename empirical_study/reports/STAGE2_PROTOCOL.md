@@ -24,6 +24,10 @@ restoring the original affine. The coarse R spacing is about 4.8 mm.
 The response includes the cutoff bin where present, with the real Sinc
 Nyquist reconstruction inherited from RQ1. Reflected margins are an r=4
 boundary convention and potential secondary influence on the comparison.
+The pseudo-pairs filter the A direction within A–S planes using the same
+dimensionless factor r. A and R have different native spacings and FFT
+lengths, so simulated acquisition and internal training filters have
+different physical transition widths.
 
 The same RQ1 reference, foreground mask and metric functions are reused.
 Only interpolated LR feeds fits, internal validation and inference. HR
@@ -37,3 +41,25 @@ output tables. Batch reruns verify configuration, LR and checkpoint hashes.
 Each new fit saves progress at validation boundaries. A resume restores
 optimizer and weights and replays the seeded patch stream up to the
 durable step. RQ1 artifacts remain the original versions.
+
+## Spectral and qualitative analyses
+
+Compute the one-sided FFT along R on the native grid, with a 0.25 Tukey
+window along R and no binary spatial mask. Within each subject, the
+same positive foreground percentile scale from r=2 Sinc is used at
+both scales and for reference and reconstruction. Plot the pooled-line
+RMS amplitude on a common physical frequency axis interpolated from
+each subject's native grid. The error and energy metrics use the actual
+native coefficients and their one-sided multiplicities. Frequencies
+above the physical Rect cutoff define the missing band. Report complex
+error normalized by reference energy, magnitude-only error, energy ratio,
+absolute energy-ratio deviation from one and real complex coherence.
+The window and native crop induce leakage near the nominal cutoff.
+
+Compute the residual MSE decomposition in the original RQ1 mask and
+original intensities separately from the spectral analysis. Use the r=4
+case nearest the median and the case with minimum incremental PSNR gain.
+For the frequency losses, use the r=2 case with the largest added-loss
+increase in missing-band complex error versus L1. Crop the same physical
+axial location and ROI for every method. The vertical axis is the degraded
+R direction. Evidence about apparent structure is exploratory.

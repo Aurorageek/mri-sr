@@ -1,5 +1,8 @@
 # EXP-RQ1 protocol
 
+Stage 2 extends this frozen baseline with the
+[RQ2/RQ3 protocol](reports/STAGE2_PROTOCOL.md) on the same study cohort.
+
 ## Design
 
 RQ1 asks how much target-image learning improves simulated through-plane MRI

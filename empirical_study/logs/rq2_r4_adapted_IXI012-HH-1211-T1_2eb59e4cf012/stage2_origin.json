@@ -1,0 +1,14 @@
+{
+  "run_id": "rq2_r4_adapted_IXI012-HH-1211-T1_2eb59e4cf012",
+  "max_steps": 2000,
+  "seed": 81535,
+  "config_id": "rq1_2eb59e4cf012",
+  "g_sha256": "2359e7071410e1df8037c72d02d5ad98f8c135ea4db603185b6474fe35673fd6",
+  "init_checkpoint_sha256": "860fd4a75b03a7893e4dabe95d16f5e8701a42681eabd49cddab79f47ad630c4",
+  "subject": "IXI012-HH-1211-T1",
+  "role": "adapted",
+  "scale": 4,
+  "auxiliary_weight": null,
+  "code_commit": "74faf6da8cb791a4a6b41f44e6756fd451105af8",
+  "status": "running"
+}

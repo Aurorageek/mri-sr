@@ -1,5 +1,31 @@
 # EXP-RQ1 · Effectiveness of Subject-Specific Self-Supervised Learning
 
+## Stage 2
+
+The same IXI-T1 cohort is used for RQ2's r=2/r=4 comparison and RQ3's
+Haar and Fourier loss comparison. The Stage 2 commands reuse local RQ1
+checkpoints, reconstructions, and prepared inputs by their checksums.
+
+- [Stage 2 protocol](reports/STAGE2_PROTOCOL.md)
+- [Scale experiment](reports/RQ2_REPORT.md)
+- [Frequency-loss implementation audit](reports/RQ3_literature_and_implementation.md)
+
+```powershell
+python -m empirical_study.scripts.prepare_stage2
+python -m unittest discover -s empirical_study/tests -v
+python -m empirical_study.scripts.run_rq2_scale
+python -m empirical_study.scripts.run_rq3_loss
+python -m empirical_study.scripts.analyze_frequency
+python -m empirical_study.scripts.generate_stage2_figures
+python -m empirical_study.scripts.report_stage2
+```
+
+Rerun the relevant command to resume from the durable validation-step
+checkpoint. Figure 5 uses local IXI slices and is generated locally by
+the figure command. The quantitative figures and reports are versioned.
+
+## Stage 1
+
 We test the value of learning from a target IXI-T1 MRI at simulated r = 2.
 The four methods are Sinc, SMORE-Frozen, SMORE-Adapted and SMORE-Scratch.
 

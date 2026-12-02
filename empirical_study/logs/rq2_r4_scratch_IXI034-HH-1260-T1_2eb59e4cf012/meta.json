@@ -1,0 +1,73 @@
+{
+  "run_id": "rq2_r4_scratch_IXI034-HH-1260-T1_2eb59e4cf012",
+  "role": "scratch",
+  "subject": "IXI034-HH-1260-T1",
+  "g_path": "data/empirical_study/stage2_r4/IXI034-HH-1260-T1/IXI034-HH-1260-T1_sinc_r4_paper.nii.gz",
+  "g_sha256": "861069fa6362670a99f65e6373966546af9d333ba32dd1721bfd394fa9dd085f",
+  "init_checkpoint": null,
+  "init_checkpoint_sha256": null,
+  "init_weights_sha256": "343746980d918d94da0b5334da196ec77b3953238e644d28ad5224ef570b558d",
+  "init_step": -1,
+  "final_weights_sha256": "759bb8fff27173a97f9b22dcc3d523e0c5e63cb349bf50711c4e44f9fd040114",
+  "seed": 4514,
+  "max_steps": 2000,
+  "best_step": 2000,
+  "best_val_l1": 0.01148856816580519,
+  "initial_val_l1": 0.07719349997738997,
+  "last_val_l1": 0.01148856816580519,
+  "scale": 1546.4176995849607,
+  "n_train_slices": 120,
+  "n_val_slices": 30,
+  "n_params": 592065,
+  "train_seconds": 30.26,
+  "peak_gpu_mb": 119.8,
+  "checkpoint_best": "empirical_study/results/checkpoints/rq2_r4_scratch_IXI034-HH-1260-T1_2eb59e4cf012/best.pt",
+  "checkpoint_last": "empirical_study/results/checkpoints/rq2_r4_scratch_IXI034-HH-1260-T1_2eb59e4cf012/last.pt",
+  "log_dir": "empirical_study/logs/rq2_r4_scratch_IXI034-HH-1260-T1_2eb59e4cf012",
+  "status": "completed",
+  "config_id": "rq1_2eb59e4cf012",
+  "config": {
+    "data": {
+      "dataset": "IXI-T1",
+      "r": 4.0,
+      "through_plane_axis": 0,
+      "degradation": "paper",
+      "lr_suffix": "_sinc_r4_paper.nii.gz",
+      "acquisition": {
+        "boundary": "symmetric_reflect_to_multiple",
+        "crop": "original_reference_grid",
+        "cutoff": "1/(2*r*R_spacing_mm)"
+      }
+    },
+    "model": {
+      "name": "EDSR",
+      "n_resblocks": 8,
+      "n_feats": 64,
+      "res_scale": 0.1,
+      "n_channels": 1,
+      "n_params": 592065,
+      "note": "simplified EDSR; no upsampling, no BatchNorm, global residual"
+    },
+    "training": {
+      "loss": "l1",
+      "optimizer": "Adam",
+      "lr": 0.0001,
+      "weight_decay": 0.0,
+      "batch_size": 16,
+      "patch_size": 32,
+      "patches_per_slice": 32,
+      "val_interval": 5,
+      "validation_patches": "fixed",
+      "val_every": 200,
+      "log_interval": 10,
+      "num_workers": 0,
+      "precision": "fp32",
+      "augmentation": "in_plane_flips",
+      "seed": 42,
+      "source_steps": 3000,
+      "target_steps": 2000,
+      "checkpoint_rule": "best self-supervised validation L1 on held-out R slices"
+    }
+  },
+  "checkpoint_best_sha256": "93d2db979fa659e3ed9331ec2f8304695350b6070b0c1bc2b3df5b031ed0e68a"
+}

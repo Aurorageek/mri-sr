@@ -1,0 +1,21 @@
+{
+  "run_id": "rq2_r4_scratch_IXI027-Guys-0710-T1_2eb59e4cf012",
+  "role": "scratch",
+  "subject": "IXI027-Guys-0710-T1",
+  "g_path": "data/empirical_study/stage2_r4/IXI027-Guys-0710-T1/IXI027-Guys-0710-T1_sinc_r4_paper.nii.gz",
+  "g_sha256": "9760b9ea3c8c01991d0d0f74e66bf7f565bd236c923ce6594eb8d55110262bb3",
+  "checkpoint_best": "empirical_study/results/checkpoints/rq2_r4_scratch_IXI027-Guys-0710-T1_2eb59e4cf012/best.pt",
+  "checkpoint_best_sha256": "4fed7046366693596e607b7ead2fed026cfec19b2d6c5a9bc6b0ac295e89b9e8",
+  "checkpoint_step": 1600,
+  "weights_sha256_before": "516ebd06a1cc8b07bbf870c6a2ac36c679607eb81dd261710a77e2f0ec4670b6",
+  "weights_sha256_after": "516ebd06a1cc8b07bbf870c6a2ac36c679607eb81dd261710a77e2f0ec4670b6",
+  "weights_unchanged": true,
+  "scale": 1493.757788085937,
+  "inference_seconds": 1.393,
+  "peak_gpu_mb": 162.0,
+  "n_params": 592065,
+  "reconstruction": "empirical_study/results/reconstructions/IXI027-Guys-0710-T1/scratch_rq2_r4_scratch_IXI027-Guys-0710-T1_2eb59e4cf012.nii.gz",
+  "reconstruction_sha256": "6d51487f12416643c6dde147958da7691689e88ca1f02b5656ad9629295674e3",
+  "status": "completed",
+  "config_id": "rq1_2eb59e4cf012"
+}

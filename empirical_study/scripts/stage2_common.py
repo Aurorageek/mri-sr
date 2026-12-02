@@ -2,7 +2,6 @@
 
 import csv
 import subprocess
-from pathlib import Path
 
 import numpy as np
 import torch
@@ -215,6 +214,15 @@ def history(split="test"):
             fit = rq.read_json(log_dir / "meta.json") if method in ("adapted", "scratch") else {}
             if rq.sha256_file(rq.project_path(row["checkpoint_path"])) != row["checkpoint_sha256"]:
                 raise ValueError(f"Historic checkpoint hash mismatch for {row['run_id']}")
+            if not path.exists():
+                restored = rq.measured_inference(
+                    run_id=f"stage2_restore_{row['run_id']}", method=method, subject=subject,
+                    checkpoint=rq.project_path(row["checkpoint_path"]), device=gpu(), cfg=base,
+                )
+                if restored["reconstruction_sha256"] != info["reconstruction_sha256"]:
+                    raise ValueError(f"Replayed reconstruction differs from archived RQ1 run {row['run_id']}")
+                row["reconstruction_path"] = restored["reconstruction"]
+                path = rq.project_path(restored["reconstruction"])
         if (row["config_id"] != rq.config_id(base) or info.get("g_sha256", g["g_sha256"]) != g["g_sha256"]
                 or rq.sha256_file(path) != info.get("reconstruction_sha256", g["g_sha256"])):
             raise ValueError(f"Historic RQ1 lineage mismatch for {row['run_id']}")

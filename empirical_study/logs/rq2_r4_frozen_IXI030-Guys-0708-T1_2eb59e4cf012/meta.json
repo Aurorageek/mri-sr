@@ -1,0 +1,21 @@
+{
+  "run_id": "rq2_r4_frozen_IXI030-Guys-0708-T1_2eb59e4cf012",
+  "role": "frozen",
+  "subject": "IXI030-Guys-0708-T1",
+  "g_path": "data/empirical_study/stage2_r4/IXI030-Guys-0708-T1/IXI030-Guys-0708-T1_sinc_r4_paper.nii.gz",
+  "g_sha256": "3870848450068db405646ffafaf1e6421d62478c941ff101673538b344f3d906",
+  "checkpoint_best": "empirical_study/results/checkpoints/rq2_r4_source_IXI002-Guys-0828-T1_2eb59e4cf012/best.pt",
+  "checkpoint_best_sha256": "860fd4a75b03a7893e4dabe95d16f5e8701a42681eabd49cddab79f47ad630c4",
+  "checkpoint_step": 2400,
+  "weights_sha256_before": "541d09ab0e7eb5e9a8d1c178cb3fbfd0f3738c8c9e2da5b6d42702578ab080fe",
+  "weights_sha256_after": "541d09ab0e7eb5e9a8d1c178cb3fbfd0f3738c8c9e2da5b6d42702578ab080fe",
+  "weights_unchanged": true,
+  "scale": 1390.6006201171867,
+  "inference_seconds": 1.411,
+  "peak_gpu_mb": 162.0,
+  "n_params": 592065,
+  "reconstruction": "empirical_study/results/reconstructions/IXI030-Guys-0708-T1/frozen_rq2_r4_frozen_IXI030-Guys-0708-T1_2eb59e4cf012.nii.gz",
+  "reconstruction_sha256": "949032a39ff2b1c134ff30127b7be54bfcaa20968c8391fa323f5458e7e0c38d",
+  "status": "completed",
+  "config_id": "rq1_2eb59e4cf012"
+}

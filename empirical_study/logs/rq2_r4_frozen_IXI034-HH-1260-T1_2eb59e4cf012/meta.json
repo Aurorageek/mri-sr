@@ -1,0 +1,21 @@
+{
+  "run_id": "rq2_r4_frozen_IXI034-HH-1260-T1_2eb59e4cf012",
+  "role": "frozen",
+  "subject": "IXI034-HH-1260-T1",
+  "g_path": "data/empirical_study/stage2_r4/IXI034-HH-1260-T1/IXI034-HH-1260-T1_sinc_r4_paper.nii.gz",
+  "g_sha256": "861069fa6362670a99f65e6373966546af9d333ba32dd1721bfd394fa9dd085f",
+  "checkpoint_best": "empirical_study/results/checkpoints/rq2_r4_source_IXI002-Guys-0828-T1_2eb59e4cf012/best.pt",
+  "checkpoint_best_sha256": "860fd4a75b03a7893e4dabe95d16f5e8701a42681eabd49cddab79f47ad630c4",
+  "checkpoint_step": 2400,
+  "weights_sha256_before": "541d09ab0e7eb5e9a8d1c178cb3fbfd0f3738c8c9e2da5b6d42702578ab080fe",
+  "weights_sha256_after": "541d09ab0e7eb5e9a8d1c178cb3fbfd0f3738c8c9e2da5b6d42702578ab080fe",
+  "weights_unchanged": true,
+  "scale": 1546.4176995849607,
+  "inference_seconds": 1.429,
+  "peak_gpu_mb": 162.0,
+  "n_params": 592065,
+  "reconstruction": "empirical_study/results/reconstructions/IXI034-HH-1260-T1/frozen_rq2_r4_frozen_IXI034-HH-1260-T1_2eb59e4cf012.nii.gz",
+  "reconstruction_sha256": "2869d7276df9a2942643f8b3ce96290a6656010aac58a49d824d6b2d02a58a99",
+  "status": "completed",
+  "config_id": "rq1_2eb59e4cf012"
+}

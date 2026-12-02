@@ -1,4 +1,17 @@
-# EXP-RQ1 status
+# Empirical study status
+
+## Stage 2
+
+Stage 2 extends the original cohort across scales and compares
+frequency-domain training objectives under the same r=2 initialization.
+See the [Stage 2 protocol](reports/STAGE2_PROTOCOL.md).
+
+RQ2 completed all four methods on the eight targets at r=4. The mean
+Adapted-minus-Frozen PSNR gain was +0.117 dB at r=4 and +0.146 dB
+at r=2. The within-subject gain fell in six cases and rose in two.
+[RQ2 report](reports/RQ2_REPORT.md)
+
+## Stage 1
 
 The pre-study code and experiment history are recorded at `5e3f51f`
 on the backup branch. The EXP016 baseline and data acquisition path have

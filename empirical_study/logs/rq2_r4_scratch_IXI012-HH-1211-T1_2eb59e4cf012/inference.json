@@ -1,0 +1,21 @@
+{
+  "run_id": "rq2_r4_scratch_IXI012-HH-1211-T1_2eb59e4cf012",
+  "role": "scratch",
+  "subject": "IXI012-HH-1211-T1",
+  "g_path": "data/empirical_study/stage2_r4/IXI012-HH-1211-T1/IXI012-HH-1211-T1_sinc_r4_paper.nii.gz",
+  "g_sha256": "2359e7071410e1df8037c72d02d5ad98f8c135ea4db603185b6474fe35673fd6",
+  "checkpoint_best": "empirical_study/results/checkpoints/rq2_r4_scratch_IXI012-HH-1211-T1_2eb59e4cf012/best.pt",
+  "checkpoint_best_sha256": "7795d7806ca6a20f13b3c06dda9c2aab1700b3ad7d57932d081c5d07e459ad25",
+  "checkpoint_step": 2000,
+  "weights_sha256_before": "08df8a7d55cbf2db965f94361ce80be80c9098de77a31a6719b4baa91b232a23",
+  "weights_sha256_after": "08df8a7d55cbf2db965f94361ce80be80c9098de77a31a6719b4baa91b232a23",
+  "weights_unchanged": true,
+  "scale": 1505.9189721679688,
+  "inference_seconds": 1.395,
+  "peak_gpu_mb": 155.2,
+  "n_params": 592065,
+  "reconstruction": "empirical_study/results/reconstructions/IXI012-HH-1211-T1/scratch_rq2_r4_scratch_IXI012-HH-1211-T1_2eb59e4cf012.nii.gz",
+  "reconstruction_sha256": "8217fd5143038bd63fb0e93910c5ad06ffe452d1dc9be3c45a7679f87c0ab5b1",
+  "status": "completed",
+  "config_id": "rq1_2eb59e4cf012"
+}

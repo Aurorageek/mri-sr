@@ -1,0 +1,20 @@
+{
+  "config_id": "rq1_2eb59e4cf012",
+  "scale": 4,
+  "test_subjects": [
+    "IXI026-Guys-0696-T1",
+    "IXI027-Guys-0710-T1",
+    "IXI028-Guys-1038-T1",
+    "IXI029-Guys-0829-T1",
+    "IXI030-Guys-0708-T1",
+    "IXI031-Guys-0797-T1",
+    "IXI033-HH-1259-T1",
+    "IXI034-HH-1260-T1"
+  ],
+  "pilot_subjects": [
+    "IXI012-HH-1211-T1"
+  ],
+  "source_checkpoint_sha256": "860fd4a75b03a7893e4dabe95d16f5e8701a42681eabd49cddab79f47ad630c4",
+  "pilot_results_sha256": "7debf06b8322b7427c21995421eba215ce8218358b683e93911403a8c048ec50",
+  "frozen_utc": "2026-12-02T13:55:16.230823+00:00"
+}
