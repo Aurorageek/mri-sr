@@ -48,7 +48,7 @@ def strategy_figure():
             linewidth=0, facecolor=color,
         ))
         ax.text(x + width / 2, y + 0.285, text, ha="center", va="center",
-                color=text_color, fontsize=9, weight="medium")
+                color=text_color, fontsize=9)
 
     def arrow(x, y, to_x, to_y):
         ax.annotate("", (to_x, to_y), xytext=(x, y),
@@ -162,7 +162,7 @@ def convergence_figure(subject, values, *, representative=False):
     save(fig, name)
 
 
-def qualitative_figure(subject, rows, name, title, gain):
+def axial_case(subject, rows):
     hr = load_mri(hr_path_for(subject), canonical=True)
     r_spacing, a_spacing, _ = hr.voxel_spacing
     # Display the central axial plane, with the degraded R axis vertical.
@@ -179,7 +179,14 @@ def qualitative_figure(subject, rows, name, title, gain):
     a0, a1 = int(0.30 * width), int(0.70 * width)
     r_in, a_in = np.unravel_index(np.argmax(edge_density[r0:r1, a0:a1]), (r1 - r0, a1 - a0))
     r_center, a_center = r0 + r_in, a0 + a_in
-    roi_r, roi_a = slice(r_center - 19, r_center + 19), slice(a_center - 25, a_center + 25)
+    crop = (slice(r_center - 19, r_center + 19), slice(a_center - 25, a_center + 25))
+    return ims, errors, crop, (r_spacing, a_spacing)
+
+
+def qualitative_figure(subject, rows, name, title, gain):
+    ims, errors, (roi_r, roi_a), (r_spacing, a_spacing) = axial_case(subject, rows)
+    ref = ims[0]
+    height, width = ref.shape
     extent = (0, width * a_spacing, 0, height * r_spacing)
     crop_extent = (roi_a.start * a_spacing, roi_a.stop * a_spacing,
                    roi_r.start * r_spacing, roi_r.stop * r_spacing)
@@ -194,7 +201,7 @@ def qualitative_figure(subject, rows, name, title, gain):
             (crop_extent[0], crop_extent[2]), crop_extent[1] - crop_extent[0],
             crop_extent[3] - crop_extent[2], fill=False, edgecolor="#f9a950", linewidth=0.9,
         ))
-        full.set_title(title_text, fontsize=10, weight="medium")
+        full.set_title(title_text, fontsize=10)
         crop.imshow(im[roi_r, roi_a], cmap="gray", origin="lower", extent=crop_extent,
                     vmin=0, vmax=vmax)
         if index:

@@ -5,6 +5,9 @@ The four methods are Sinc, SMORE-Frozen, SMORE-Adapted and SMORE-Scratch.
 
 - [Experiment protocol](EXPERIMENT_PROTOCOL.md)
 - [Current status](CURRENT_STATUS.md)
+- [Formal report](reports/RQ1_REPORT.md)
+- [Per-subject measurements](results/RQ1_per_subject.csv)
+- [Paper figures](figures/)
 - [Historical EXP016 baseline](../improvements/experiments/EXP016/analysis.md)
 
 From the repository root, using the existing `mri` Conda environment:

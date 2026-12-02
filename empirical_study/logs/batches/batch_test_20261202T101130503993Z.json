@@ -1,0 +1,16 @@
+{
+  "run_id": "batch_test_20261202T101130503993Z",
+  "split": "test",
+  "subjects": [
+    "IXI026-Guys-0696-T1",
+    "IXI027-Guys-0710-T1",
+    "IXI028-Guys-1038-T1",
+    "IXI029-Guys-0829-T1",
+    "IXI030-Guys-0708-T1",
+    "IXI031-Guys-0797-T1",
+    "IXI033-HH-1259-T1",
+    "IXI034-HH-1260-T1"
+  ],
+  "config_id": "rq1_6c0e71d80105",
+  "status": "completed"
+}

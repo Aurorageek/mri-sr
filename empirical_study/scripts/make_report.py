@@ -4,7 +4,7 @@ from collections import Counter
 from statistics import mean, median
 
 from empirical_study.scripts.eval_rq1 import LABELS, METHODS, table_path
-from empirical_study.scripts.make_figures import read_csv, read_curves, short_id
+from empirical_study.scripts.make_figures import axial_case, read_csv, read_curves, short_id
 from empirical_study.scripts.rq1_common import STUDY_ROOT, load_config, read_json, split_lists
 
 REPORTS = STUDY_ROOT / "reports"
@@ -103,6 +103,11 @@ def describe(values):
     return f"{verb} mean PSNR by {abs(gain):.3f} dB and improved {psnr['wins']}/{psnr['n']} targets"
 
 
+def roi_errors(subject, records):
+    _, errors, crop, _ = axial_case(subject, records)
+    return {method: float(error[crop].mean()) for method, error in zip(METHODS, errors)}
+
+
 def main():
     cfg = load_config()
     lists = split_lists(cfg)
@@ -128,6 +133,10 @@ def main():
     best = max(gains, key=gains.get)
     mean_gain = float(gain["mean_diff"])
     gain_ssim = float(contrasts["Adapted - Frozen"]["ssim"]["mean_diff"])
+    gain_hfen = contrasts["Adapted - Frozen"]["hfen"]
+    fit_mean = float(summary["adapted", "target_training_time"]["mean"])
+    frozen_share = (float(contrasts["Frozen - Sinc"]["psnr"]["mean_diff"])
+                    / float(contrasts["Adapted - Sinc"]["psnr"]["mean_diff"]))
     weak = sum(g <= 0 for g in gains.values())
     top_method = max(METHODS, key=lambda m: float(summary[m, "psnr"]["mean"]))
     contrast_sentence = (
@@ -138,6 +147,8 @@ def main():
     failure_hfen = float(failure_values["adapted"]["hfen"]) - float(failure_values["frozen"]["hfen"])
     failure_ssim = float(failure_values["adapted"]["ssim"]) - float(failure_values["frozen"]["ssim"])
     peak_source = next(float(row["source_peak_gpu_memory"]) for row in rows if row["method"] == "frozen")
+    typical_roi = roi_errors(typical, by_subject[typical])
+    failure_roi = roi_errors(worst, failure_values)
 
     report = f"""# EXP-RQ1 · Effectiveness of Subject-Specific Self-Supervised Learning
 
@@ -211,6 +222,8 @@ range, and raw MAE and gradient MAE reflect the original intensity scales.
 The primary contrast, Adapted minus Frozen, had a mean PSNR difference of
 **{mean_gain:+.3f} dB** and mean SSIM difference of **{gain_ssim:+.5f}**.
 The PSNR differences spanned **{min(gains.values()):+.3f} to {max(gains.values()):+.3f} dB**.
+HFEN changed by **{float(gain_hfen['mean_diff']):+.5f}** on average.
+It improved in {gain_hfen['wins']}/8 subjects and worsened in {gain_hfen['losses']}/8.
 Wilcoxon p-values are descriptive and unadjusted.
 
 [Figure 2 · Quantitative comparison](../figures/fig02_quantitative_comparison.pdf) ·
@@ -224,6 +237,9 @@ Wilcoxon p-values are descriptive and unadjusted.
 Figure 5 shows {typical}, the case nearest the median adaptation gain. Each
 column uses the same physical axial location, displayed voxel proportions,
 grayscale window and ROI. Error maps use one shared scale within the case.
+In this crop, MAE was {typical_roi['sinc']:.2f} for Sinc,
+{typical_roi['frozen']:.2f} for Frozen, {typical_roi['adapted']:.2f} for Adapted,
+and {typical_roi['scratch']:.2f} for Scratch, in original intensity units.
 
 [Figure 5 · Qualitative MRI reconstruction](../figures/fig05_qualitative_reconstruction.pdf)
 
@@ -245,6 +261,9 @@ and reached {peak_source:.1f} MiB peak allocated GPU memory. The table
 amortizes it over eight targets. The per-subject CSV also includes a total
 that charges the full source fit to one target and the two GPU memory peaks
 for fitting and inference.
+Times exclude input loading, patch-bank construction, reconstruction-file
+writes, and artificial degradation. Fit timing includes in-loop logging
+and writes of improved validation checkpoints.
 
 [Figure 6 · Accuracy and efficiency](../figures/fig06_accuracy_efficiency.pdf)
 
@@ -253,7 +272,10 @@ for fitting and inference.
 The minimum incremental benefit occurred on **{worst}**.
 Relative to Frozen, Adapted changed PSNR by **{gains[worst]:+.3f} dB**,
 SSIM by **{failure_ssim:+.5f}**, and HFEN by **{failure_hfen:+.5f}**.
-Figure 7 shows the corresponding local anatomy and aligned error maps.
+Figure 7 shows the axial crop and aligned error maps. Residuals in
+both Frozen and Adapted are concentrated near high-contrast boundaries.
+The whole-crop MAE was {failure_roi['frozen']:.2f} for Frozen and
+{failure_roi['adapted']:.2f} for Adapted in original intensity units.
 The largest incremental PSNR gain was on **{best}**, at **{gains[best]:+.3f} dB**.
 Adapted had nonpositive PSNR gain on {weak}/8 subjects.
 
@@ -269,7 +291,14 @@ Adapted had nonpositive PSNR gain on {weak}/8 subjects.
    The spread and win count characterize how consistent the added target
    fit was across subjects.
 4. {contrast_sentence} The internal curves characterize its early
-   advantage, and the compute table indicates the cost of obtaining it.
+   advantage. The matched-budget experiment measures gains from source
+   initialization without establishing an eventual convergence advantage.
+
+Frozen captured {frozen_share:.0%} of the measured mean Adapted-versus-Sinc
+PSNR gain. Adaptation added {fit_mean:.1f} seconds of target training on
+average. This is the measured trade-off for recovering the remaining
+{mean_gain:.3f} dB, with weaker agreement on HFEN. The study uses no
+prespecified practical threshold for that marginal gain.
 
 ## 13. Limitations
 

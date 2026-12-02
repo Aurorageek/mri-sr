@@ -7,6 +7,11 @@ SMORE-Adapted 和 SMORE-Scratch。实验协议和运行状态见
 [EXPERIMENT_PROTOCOL.md](empirical_study/EXPERIMENT_PROTOCOL.md) 与
 [CURRENT_STATUS.md](empirical_study/CURRENT_STATUS.md)。
 
+RQ1 已完成 8 例 IXI-T1 的正式比较。Adapted 相对 Frozen 平均提升
+0.146 dB PSNR，8 例均有改善。详见
+[阶段报告](empirical_study/reports/RQ1_REPORT.md)和
+[逐受试者数据](empirical_study/results/RQ1_per_subject.csv)。
+
 ## 历史实验
 
 本项目为医学大数据与人工智能课程项目，研究方向是 MRI 超分辨率重建，
