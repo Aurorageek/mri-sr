@@ -1,4 +1,13 @@
-# MRI-SR：SMORE 自监督 MRI 超分辨率（Day 1–5）
+# MRI-SR：自监督 MRI 超分辨率实证研究
+
+课程论文题目为 **Learning from the Image Itself: An Empirical Study of
+Self-Supervised MRI Super-Resolution**。当前研究入口是
+[RQ1 实验](empirical_study/README.md)，比较 Sinc、SMORE-Frozen、
+SMORE-Adapted 和 SMORE-Scratch。实验协议和运行状态见
+[EXPERIMENT_PROTOCOL.md](empirical_study/EXPERIMENT_PROTOCOL.md) 与
+[CURRENT_STATUS.md](empirical_study/CURRENT_STATUS.md)。
+
+## 历史实验
 
 本项目为医学大数据与人工智能课程项目，研究方向是 MRI 超分辨率重建，
 参考 **SMORE: A Self-Supervised Anti-Aliasing and Super-Resolution Algorithm

@@ -10,6 +10,9 @@ data/
 # 模型权重与 TensorBoard 事件（体积大、可再生成）
 results/checkpoints/
 results/tensorboard/
+/empirical_study/results/checkpoints/
+/empirical_study/results/reconstructions/
+/empirical_study/logs/*/tensorboard/
 
 # 编辑器
 .vscode/
