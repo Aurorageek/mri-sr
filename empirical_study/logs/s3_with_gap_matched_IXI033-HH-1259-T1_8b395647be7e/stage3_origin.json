@@ -1,0 +1,14 @@
+{
+  "run_id": "s3_with_gap_matched_IXI033-HH-1259-T1_8b395647be7e",
+  "subject_id": "IXI033-HH-1259-T1",
+  "condition": "with_gap",
+  "method": "matched",
+  "config_id": "rq1_8b395647be7e",
+  "g_sha256": "aacf71e3101d0e0bdad29cea1b1932a6a6a8e763278bbab12005c74b5702113c",
+  "lr_sha256": "52236dad34be6dd326b8311cab8228259b64f3d7df94d21802ea652f5d106281",
+  "seed": 57518,
+  "steps": 2000,
+  "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+  "parameter_count": 592065,
+  "conv_macs_per_pixel": 590976
+}

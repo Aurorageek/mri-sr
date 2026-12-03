@@ -1,0 +1,14 @@
+{
+  "run_id": "s3_with_gap_legacy_IXI034-HH-1260-T1_8061f850b5c1",
+  "subject_id": "IXI034-HH-1260-T1",
+  "condition": "with_gap",
+  "method": "legacy",
+  "config_id": "rq1_8061f850b5c1",
+  "g_sha256": "5dbefad1bdd67144eb88627fadeea9bbca1cbfdfd8bdd501c4a29fc04022cdfa",
+  "lr_sha256": "81363df1b994e0ca3b7bbe534e811599ba4282891d0a1db3c635bdd1be8684d7",
+  "seed": 4514,
+  "steps": 2000,
+  "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+  "parameter_count": 592065,
+  "conv_macs_per_pixel": 590976
+}

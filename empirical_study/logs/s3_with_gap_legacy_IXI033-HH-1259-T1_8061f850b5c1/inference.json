@@ -1,0 +1,21 @@
+{
+  "run_id": "s3_with_gap_legacy_IXI033-HH-1259-T1_8061f850b5c1",
+  "role": "legacy",
+  "subject": "IXI033-HH-1259-T1",
+  "g_path": "data/empirical_study/stage3/with_gap/IXI033-HH-1259-T1/IXI033-HH-1259-T1_sinc_psf.nii.gz",
+  "g_sha256": "aacf71e3101d0e0bdad29cea1b1932a6a6a8e763278bbab12005c74b5702113c",
+  "checkpoint_best": "empirical_study/results/checkpoints/s3_with_gap_legacy_IXI033-HH-1259-T1_8061f850b5c1/best.pt",
+  "checkpoint_best_sha256": "8d1d436c6297742fe5a32c22409d3fb2a69ca7bfce0f5094734b6821e12d5ad2",
+  "checkpoint_step": 2000,
+  "weights_sha256_before": "dd441fd32279f95d8a87c4a0b6b9ea6a6d46865212de1e80ada2e20c819c5c78",
+  "weights_sha256_after": "dd441fd32279f95d8a87c4a0b6b9ea6a6d46865212de1e80ada2e20c819c5c78",
+  "weights_unchanged": true,
+  "scale": 1698.1503314208983,
+  "inference_seconds": 1.366,
+  "peak_gpu_mb": 155.2,
+  "n_params": 592065,
+  "reconstruction": "empirical_study/results/reconstructions/IXI033-HH-1259-T1/legacy_s3_with_gap_legacy_IXI033-HH-1259-T1_8061f850b5c1.nii.gz",
+  "reconstruction_sha256": "be7ced1536139c35291a2f787cc2b9b340906627589467cc5be2ee25fe359623",
+  "status": "completed",
+  "config_id": "rq1_8061f850b5c1"
+}

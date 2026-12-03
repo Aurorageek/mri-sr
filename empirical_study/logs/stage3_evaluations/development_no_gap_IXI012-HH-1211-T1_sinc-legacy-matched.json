@@ -1,0 +1,2610 @@
+{
+  "fingerprint": {
+    "observation": "53cff7352f4f97feb362a31804bd681c2bf74e515fdf32dd1611bc57cdd52a55",
+    "input": "e96a0ff8c0da018ca380467a06dda3cd422763b6a6475902ada570e319910a02",
+    "ref": "073461dcd7bdec3324c5624bade7f31e75d580c67d22cb24f2de4f1389800c0e",
+    "reconstructions": {
+      "sinc": "e96a0ff8c0da018ca380467a06dda3cd422763b6a6475902ada570e319910a02",
+      "legacy": "ffe2a2166a809ea78e8bcbba7cea05912077444ba3549e59f39f8d49b41dd332",
+      "matched": "012cb8da403b166c2ff829a389ac643d5c8783424f1fd0f87548f57e7ad8863e"
+    },
+    "configs": {
+      "sinc": "rq1_2450dfadb5a3",
+      "legacy": "rq1_fd08ddcf8039",
+      "matched": "rq1_e1443c376dcf"
+    },
+    "checkpoints": {
+      "legacy": "0d1af221cc4b38a04668b6491600ac406fce6b0ab09e37ad380a9f8bd35acadb",
+      "matched": "f5b4d8c93793e4c1566f5aa8142b0047c3faedf29c044491ed23ea33204f48e3"
+    }
+  },
+  "rows": [
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "split": "development",
+      "method": "sinc",
+      "scale": 4,
+      "thickness_mm": 4.800014019012451,
+      "slice_spacing_mm": 4.800014019012451,
+      "gap_mm": 0.0,
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "seed": "",
+      "target_training_steps": 0,
+      "best_step": "",
+      "best_val_l1": "",
+      "psnr": 27.7930318180342,
+      "ssim": 0.8135583242186873,
+      "mae": 109.5575721611152,
+      "gradient_mae": 59.82952598384833,
+      "gradient_3d_mae": 1894.3703783389826,
+      "hfen": 0.5292892549251726,
+      "hf_complex_error": 0.9915483248476292,
+      "hf_magnitude_error": 0.9763575326796924,
+      "hf_energy_ratio": 0.0038343427247272284,
+      "hf_energy_relative_error": 0.9961656572752727,
+      "hf_real_coherence": 0.1668731543778194,
+      "observed_complex_error": 0.07597870828448904,
+      "residual_energy": 0.0,
+      "residual_alignment": 0.0,
+      "mse_delta_vs_sinc": 0.0,
+      "residual_cosine": 0.0,
+      "parameter_count": 0,
+      "conv_macs_per_pixel": 0,
+      "target_training_time": 0.0,
+      "model_inference_time": 0.0,
+      "sinc_time": 0.010583500014035963,
+      "inference_time": 0.010583500014035963,
+      "training_peak_gpu_memory": 0.0,
+      "inference_peak_gpu_memory": 0.0,
+      "peak_gpu_memory": 0.0,
+      "run_id": "s3_no_gap_sinc_IXI012-HH-1211-T1",
+      "config_id": "rq1_2450dfadb5a3",
+      "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+      "observation_sha256": "53cff7352f4f97feb362a31804bd681c2bf74e515fdf32dd1611bc57cdd52a55",
+      "input_sha256": "e96a0ff8c0da018ca380467a06dda3cd422763b6a6475902ada570e319910a02",
+      "init_weights_sha256": "",
+      "checkpoint_sha256": "",
+      "checkpoint_path": "",
+      "reconstruction_sha256": "e96a0ff8c0da018ca380467a06dda3cd422763b6a6475902ada570e319910a02",
+      "reconstruction_path": "data/empirical_study/stage3/no_gap/IXI012-HH-1211-T1/IXI012-HH-1211-T1_sinc_psf.nii.gz",
+      "status": "completed"
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "split": "development",
+      "method": "legacy",
+      "scale": 4,
+      "thickness_mm": 4.800014019012451,
+      "slice_spacing_mm": 4.800014019012451,
+      "gap_mm": 0.0,
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "seed": 81535,
+      "target_training_steps": 2000,
+      "best_step": 1800,
+      "best_val_l1": 0.014377217043268805,
+      "psnr": 28.063097861020395,
+      "ssim": 0.8372588165593747,
+      "mae": 109.66225702079394,
+      "gradient_mae": 58.45325391743984,
+      "gradient_3d_mae": 1666.576064361578,
+      "hfen": 0.4876177878194328,
+      "hf_complex_error": 0.9756377150212859,
+      "hf_magnitude_error": 0.9373582902148603,
+      "hf_energy_ratio": 0.01373662043412415,
+      "hf_energy_relative_error": 0.9862633795658758,
+      "hf_real_coherence": 0.2639330714945859,
+      "observed_complex_error": 0.06546767734741844,
+      "residual_energy": 3637.6685607303266,
+      "residual_alignment": 2609.7505536003837,
+      "mse_delta_vs_sinc": -1581.832546470443,
+      "residual_cosine": 0.2671365740372322,
+      "parameter_count": 592065,
+      "conv_macs_per_pixel": 590976,
+      "target_training_time": 33.04,
+      "model_inference_time": 1.41,
+      "sinc_time": 0.010583500014035963,
+      "inference_time": 1.4205835000140359,
+      "training_peak_gpu_memory": 113.0,
+      "inference_peak_gpu_memory": 155.2,
+      "peak_gpu_memory": 155.2,
+      "run_id": "s3_no_gap_legacy_IXI012-HH-1211-T1_fd08ddcf8039",
+      "config_id": "rq1_fd08ddcf8039",
+      "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+      "observation_sha256": "53cff7352f4f97feb362a31804bd681c2bf74e515fdf32dd1611bc57cdd52a55",
+      "input_sha256": "e96a0ff8c0da018ca380467a06dda3cd422763b6a6475902ada570e319910a02",
+      "init_weights_sha256": "5345f1706515a22efff6adeb84f66a60df5f49e6ea39224fa9a726fac8c1172e",
+      "checkpoint_sha256": "0d1af221cc4b38a04668b6491600ac406fce6b0ab09e37ad380a9f8bd35acadb",
+      "checkpoint_path": "empirical_study/results/checkpoints/s3_no_gap_legacy_IXI012-HH-1211-T1_fd08ddcf8039/best.pt",
+      "reconstruction_sha256": "ffe2a2166a809ea78e8bcbba7cea05912077444ba3549e59f39f8d49b41dd332",
+      "reconstruction_path": "empirical_study/results/reconstructions/IXI012-HH-1211-T1/legacy_s3_no_gap_legacy_IXI012-HH-1211-T1_fd08ddcf8039.nii.gz",
+      "status": "completed"
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "split": "development",
+      "method": "matched",
+      "scale": 4,
+      "thickness_mm": 4.800014019012451,
+      "slice_spacing_mm": 4.800014019012451,
+      "gap_mm": 0.0,
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "seed": 81535,
+      "target_training_steps": 2000,
+      "best_step": 2000,
+      "best_val_l1": 0.02048185971022273,
+      "psnr": 28.207574520092397,
+      "ssim": 0.8413759903805873,
+      "mae": 104.93602604215839,
+      "gradient_mae": 59.0241307637094,
+      "gradient_3d_mae": 1618.8741822363374,
+      "hfen": 0.4911922514450774,
+      "hf_complex_error": 0.9662160698448083,
+      "hf_magnitude_error": 0.9179677096589447,
+      "hf_energy_ratio": 0.026792843664560577,
+      "hf_energy_relative_error": 0.9732071563354394,
+      "hf_real_coherence": 0.2847519257630684,
+      "observed_complex_error": 0.056567019065997655,
+      "residual_energy": 5338.2723405468505,
+      "residual_alignment": 3863.401586410109,
+      "mse_delta_vs_sinc": -2388.530832273369,
+      "residual_cosine": 0.32644904883862286,
+      "parameter_count": 592065,
+      "conv_macs_per_pixel": 590976,
+      "target_training_time": 29.38,
+      "model_inference_time": 1.241,
+      "sinc_time": 0.010583500014035963,
+      "inference_time": 1.251583500014036,
+      "training_peak_gpu_memory": 113.0,
+      "inference_peak_gpu_memory": 155.2,
+      "peak_gpu_memory": 155.2,
+      "run_id": "s3_no_gap_matched_IXI012-HH-1211-T1_e1443c376dcf",
+      "config_id": "rq1_e1443c376dcf",
+      "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+      "observation_sha256": "53cff7352f4f97feb362a31804bd681c2bf74e515fdf32dd1611bc57cdd52a55",
+      "input_sha256": "e96a0ff8c0da018ca380467a06dda3cd422763b6a6475902ada570e319910a02",
+      "init_weights_sha256": "5345f1706515a22efff6adeb84f66a60df5f49e6ea39224fa9a726fac8c1172e",
+      "checkpoint_sha256": "f5b4d8c93793e4c1566f5aa8142b0047c3faedf29c044491ed23ea33204f48e3",
+      "checkpoint_path": "empirical_study/results/checkpoints/s3_no_gap_matched_IXI012-HH-1211-T1_e1443c376dcf/best.pt",
+      "reconstruction_sha256": "012cb8da403b166c2ff829a389ac643d5c8783424f1fd0f87548f57e7ad8863e",
+      "reconstruction_path": "empirical_study/results/reconstructions/IXI012-HH-1211-T1/matched_s3_no_gap_matched_IXI012-HH-1211-T1_e1443c376dcf.nii.gz",
+      "status": "completed"
+    }
+  ],
+  "spectra": [
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.0,
+      "rms_amplitude": 0.2938926965192595
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.0055555393298940894,
+      "rms_amplitude": 0.11499564076635037
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.011111078659788179,
+      "rms_amplitude": 0.059332745931454864
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.01666661798968227,
+      "rms_amplitude": 0.034153029044125496
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.022222157319576358,
+      "rms_amplitude": 0.030152981800442437
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.027777696649470447,
+      "rms_amplitude": 0.026066570175812518
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.03333323597936454,
+      "rms_amplitude": 0.024680583190172297
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.038888775309258626,
+      "rms_amplitude": 0.023747371708195884
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.044444314639152716,
+      "rms_amplitude": 0.02176537338548258
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.049999853969046805,
+      "rms_amplitude": 0.02076969605691187
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.055555393298940894,
+      "rms_amplitude": 0.018749664317158483
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.061110932628834984,
+      "rms_amplitude": 0.01744622741707361
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.06666647195872907,
+      "rms_amplitude": 0.016758725920821754
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.07222201128862316,
+      "rms_amplitude": 0.01567756917511293
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.07777755061851725,
+      "rms_amplitude": 0.014491913673495305
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.08333308994841135,
+      "rms_amplitude": 0.013476587507120536
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.08888862927830543,
+      "rms_amplitude": 0.01274882226053182
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.09444416860819951,
+      "rms_amplitude": 0.012019796928619151
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.09999970793809361,
+      "rms_amplitude": 0.011469020143644808
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1055552472679877,
+      "rms_amplitude": 0.011099029087096
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.11111078659788179,
+      "rms_amplitude": 0.010539554796322131
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.11666632592777587,
+      "rms_amplitude": 0.010168222690328523
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.12222186525766997,
+      "rms_amplitude": 0.00978785567491781
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.12777740458756406,
+      "rms_amplitude": 0.009261464448723215
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.13333294391745815,
+      "rms_amplitude": 0.009080033912792758
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.13888848324735223,
+      "rms_amplitude": 0.008716888950977277
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1444440225772463,
+      "rms_amplitude": 0.008401470598597305
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.14999956190714042,
+      "rms_amplitude": 0.008118165531742983
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1555551012370345,
+      "rms_amplitude": 0.0078025630662204686
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1611106405669286,
+      "rms_amplitude": 0.007521104727229193
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1666661798968227,
+      "rms_amplitude": 0.007294550920541302
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.17222171922671678,
+      "rms_amplitude": 0.00708482789576186
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.17777725855661086,
+      "rms_amplitude": 0.006921638177737079
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.18333279788650494,
+      "rms_amplitude": 0.006679169235226461
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.18888833721639903,
+      "rms_amplitude": 0.006417046194696862
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.19444387654629314,
+      "rms_amplitude": 0.006278029315001455
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.19999941587618722,
+      "rms_amplitude": 0.00602580166435882
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2055549552060813,
+      "rms_amplitude": 0.005832215174420566
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2111104945359754,
+      "rms_amplitude": 0.005654428521308787
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2166660338658695,
+      "rms_amplitude": 0.005435504528262978
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.22222157319576358,
+      "rms_amplitude": 0.005245076654494455
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.22777711252565766,
+      "rms_amplitude": 0.005065401214008783
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.23333265185555174,
+      "rms_amplitude": 0.004864588374240047
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.23888819118544585,
+      "rms_amplitude": 0.0047037947907554185
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.24444373051533994,
+      "rms_amplitude": 0.004581321372795606
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.24999926984523402,
+      "rms_amplitude": 0.004350401581036606
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.25555480917512813,
+      "rms_amplitude": 0.004254995092669213
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2611103485050222,
+      "rms_amplitude": 0.0041002314540564844
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2666658878349163,
+      "rms_amplitude": 0.00393950033928944
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2722214271648104,
+      "rms_amplitude": 0.003815061567960571
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.27777696649470446,
+      "rms_amplitude": 0.0037057600049710117
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.28333250582459857,
+      "rms_amplitude": 0.003523111733064967
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2888880451544926,
+      "rms_amplitude": 0.00338182307835617
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.29444358448438673,
+      "rms_amplitude": 0.0032761490111402032
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.29999912381428084,
+      "rms_amplitude": 0.003139701391830612
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3055546631441749,
+      "rms_amplitude": 0.002998033695230195
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.311110202474069,
+      "rms_amplitude": 0.0028546081290968008
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3166657418039631,
+      "rms_amplitude": 0.0027321206868850616
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3222212811338572,
+      "rms_amplitude": 0.0026147594098379317
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3277768204637513,
+      "rms_amplitude": 0.002487492564251283
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3333323597936454,
+      "rms_amplitude": 0.0023661217511299153
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.33888789912353945,
+      "rms_amplitude": 0.0022493763638312785
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.34444343845343356,
+      "rms_amplitude": 0.002140227963138076
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3499989777833276,
+      "rms_amplitude": 0.002060538826389244
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3555545171132217,
+      "rms_amplitude": 0.0019570832400495667
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.36111005644311583,
+      "rms_amplitude": 0.0018789858987393166
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3666655957730099,
+      "rms_amplitude": 0.0018160595241460541
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.372221135102904,
+      "rms_amplitude": 0.0017344289514445712
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.37777667443279805,
+      "rms_amplitude": 0.0016554837475247026
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.38333221376269216,
+      "rms_amplitude": 0.0016053771006808576
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3888877530925863,
+      "rms_amplitude": 0.0015574562053419845
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.39444329242248033,
+      "rms_amplitude": 0.0014987920711047602
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.39999883175237444,
+      "rms_amplitude": 0.001476973661474773
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.40555437108226855,
+      "rms_amplitude": 0.0014528155278448467
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.4111099104121626,
+      "rms_amplitude": 0.0014226745221300827
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.4166654497420567,
+      "rms_amplitude": 0.0014321934216144105
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.0,
+      "rms_amplitude": 0.29370774552617035
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.0055555393298940894,
+      "rms_amplitude": 0.11484566227407927
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.011111078659788179,
+      "rms_amplitude": 0.058874402857547525
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.01666661798968227,
+      "rms_amplitude": 0.03341229688271435
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.022222157319576358,
+      "rms_amplitude": 0.028978445368775373
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.027777696649470447,
+      "rms_amplitude": 0.024437024059411266
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.03333323597936454,
+      "rms_amplitude": 0.02253205816889048
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.038888775309258626,
+      "rms_amplitude": 0.020993180131291433
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.044444314639152716,
+      "rms_amplitude": 0.018541910075433092
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.049999853969046805,
+      "rms_amplitude": 0.017018176460266616
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.055555393298940894,
+      "rms_amplitude": 0.014655306096555812
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.061110932628834984,
+      "rms_amplitude": 0.013031897640718895
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.06666647195872907,
+      "rms_amplitude": 0.011840210251154452
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.07222201128862316,
+      "rms_amplitude": 0.010463204223923642
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.07777755061851725,
+      "rms_amplitude": 0.009167251671407917
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.08333308994841135,
+      "rms_amplitude": 0.008083333345496426
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.08888862927830543,
+      "rms_amplitude": 0.007460402187657936
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.09444416860819951,
+      "rms_amplitude": 0.006763138724537467
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.09999970793809361,
+      "rms_amplitude": 0.006222123506764794
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1055552472679877,
+      "rms_amplitude": 0.0021714480936202325
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.11111078659788179,
+      "rms_amplitude": 0.0010572046231680841
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.11666632592777587,
+      "rms_amplitude": 0.000632518193529177
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.12222186525766997,
+      "rms_amplitude": 0.000380385233578394
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.12777740458756406,
+      "rms_amplitude": 0.00022673561228771165
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.13333294391745815,
+      "rms_amplitude": 0.00014943638450787833
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.13888848324735223,
+      "rms_amplitude": 0.00011526154794683078
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1444440225772463,
+      "rms_amplitude": 8.757665500142e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.14999956190714042,
+      "rms_amplitude": 5.8386757002083915e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1555551012370345,
+      "rms_amplitude": 3.779349471076516e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1611106405669286,
+      "rms_amplitude": 2.922989783707725e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1666661798968227,
+      "rms_amplitude": 2.1677888113906516e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.17222171922671678,
+      "rms_amplitude": 1.4345334612340139e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.17777725855661086,
+      "rms_amplitude": 1.6454801405385892e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.18333279788650494,
+      "rms_amplitude": 1.9223537144426278e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.18888833721639903,
+      "rms_amplitude": 1.5754154180996927e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.19444387654629314,
+      "rms_amplitude": 9.840278040633459e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.19999941587618722,
+      "rms_amplitude": 9.93831134742375e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2055549552060813,
+      "rms_amplitude": 1.1445774935907749e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2111104945359754,
+      "rms_amplitude": 8.698254048032804e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2166660338658695,
+      "rms_amplitude": 4.885060471507066e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.22222157319576358,
+      "rms_amplitude": 7.1555889108653114e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.22777711252565766,
+      "rms_amplitude": 8.904696225484042e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.23333265185555174,
+      "rms_amplitude": 6.8935943413422835e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.23888819118544585,
+      "rms_amplitude": 3.7603923407584936e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.24444373051533994,
+      "rms_amplitude": 5.012701534073598e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.24999926984523402,
+      "rms_amplitude": 6.162300697853364e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.25555480917512813,
+      "rms_amplitude": 4.500268467343727e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2611103485050222,
+      "rms_amplitude": 2.3729160479385863e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2666658878349163,
+      "rms_amplitude": 4.1646178224883445e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2722214271648104,
+      "rms_amplitude": 5.168509224082978e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.27777696649470446,
+      "rms_amplitude": 3.816291656508171e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.28333250582459857,
+      "rms_amplitude": 1.932625310589538e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2888880451544926,
+      "rms_amplitude": 3.1289311419697613e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.29444358448438673,
+      "rms_amplitude": 3.872388976961794e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.29999912381428084,
+      "rms_amplitude": 2.738050742204907e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3055546631441749,
+      "rms_amplitude": 1.4160426598505946e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.311110202474069,
+      "rms_amplitude": 2.7778366165971673e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3166657418039631,
+      "rms_amplitude": 3.431142656898627e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3222212811338572,
+      "rms_amplitude": 2.4664611307068785e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3277768204637513,
+      "rms_amplitude": 1.2061435639267234e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3333323597936454,
+      "rms_amplitude": 2.2258607978083605e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.33888789912353945,
+      "rms_amplitude": 2.7772189018142648e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.34444343845343356,
+      "rms_amplitude": 1.954801343593132e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3499989777833276,
+      "rms_amplitude": 9.819910613663512e-07
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3555545171132217,
+      "rms_amplitude": 2.0573872696300336e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.36111005644311583,
+      "rms_amplitude": 2.5828513475763213e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3666655957730099,
+      "rms_amplitude": 1.863727853060169e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.372221135102904,
+      "rms_amplitude": 8.94643893355458e-07
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.37777667443279805,
+      "rms_amplitude": 1.7933706247164059e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.38333221376269216,
+      "rms_amplitude": 2.303319035670233e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3888877530925863,
+      "rms_amplitude": 1.6701744775202298e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.39444329242248033,
+      "rms_amplitude": 7.964082051883015e-07
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.39999883175237444,
+      "rms_amplitude": 1.715855900501656e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.40555437108226855,
+      "rms_amplitude": 2.2470943534002673e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.4111099104121626,
+      "rms_amplitude": 1.6760155030501072e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.4166654497420567,
+      "rms_amplitude": 8.045514849468074e-07
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.0,
+      "rms_amplitude": 0.3057712834801856
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.0055555393298940894,
+      "rms_amplitude": 0.11969096949126695
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.011111078659788179,
+      "rms_amplitude": 0.0616877923654067
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.01666661798968227,
+      "rms_amplitude": 0.035406963389426366
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.022222157319576358,
+      "rms_amplitude": 0.031099228573867762
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.027777696649470447,
+      "rms_amplitude": 0.026693263657618392
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.03333323597936454,
+      "rms_amplitude": 0.025099118215758578
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.038888775309258626,
+      "rms_amplitude": 0.023901530046589306
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.044444314639152716,
+      "rms_amplitude": 0.021639040036523262
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.049999853969046805,
+      "rms_amplitude": 0.02035229876610283
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.055555393298940894,
+      "rms_amplitude": 0.018061249495850452
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.061110932628834984,
+      "rms_amplitude": 0.01651874413128009
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.06666647195872907,
+      "rms_amplitude": 0.015479228381603987
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.07222201128862316,
+      "rms_amplitude": 0.014088582551990504
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.07777755061851725,
+      "rms_amplitude": 0.012704224362921767
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.08333308994841135,
+      "rms_amplitude": 0.011489881738936255
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.08888862927830543,
+      "rms_amplitude": 0.010841506084704284
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.09444416860819951,
+      "rms_amplitude": 0.010008713151487093
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.09999970793809361,
+      "rms_amplitude": 0.009326290729143748
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1055552472679877,
+      "rms_amplitude": 0.003731196675430315
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.11111078659788179,
+      "rms_amplitude": 0.001835739725858038
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.11666632592777587,
+      "rms_amplitude": 0.0011678186830269774
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.12222186525766997,
+      "rms_amplitude": 0.0008520833242948718
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.12777740458756406,
+      "rms_amplitude": 0.0007263989585926569
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.13333294391745815,
+      "rms_amplitude": 0.0006840019825546166
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.13888848324735223,
+      "rms_amplitude": 0.000648546316421466
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1444440225772463,
+      "rms_amplitude": 0.00058994081354484
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.14999956190714042,
+      "rms_amplitude": 0.0005632004281830837
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1555551012370345,
+      "rms_amplitude": 0.0005209737935744945
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1611106405669286,
+      "rms_amplitude": 0.0004915100934657531
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1666661798968227,
+      "rms_amplitude": 0.0004588022808468052
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.17222171922671678,
+      "rms_amplitude": 0.00042896959976356267
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.17777725855661086,
+      "rms_amplitude": 0.0003972066483512003
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.18333279788650494,
+      "rms_amplitude": 0.0003699022904700349
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.18888833721639903,
+      "rms_amplitude": 0.0003386575227144947
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.19444387654629314,
+      "rms_amplitude": 0.0003122395089067517
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.19999941587618722,
+      "rms_amplitude": 0.00027704959105309283
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2055549552060813,
+      "rms_amplitude": 0.0002513440359909203
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2111104945359754,
+      "rms_amplitude": 0.00023731684832382314
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2166660338658695,
+      "rms_amplitude": 0.00020141154925823015
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.22222157319576358,
+      "rms_amplitude": 0.00016678645925120874
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.22777711252565766,
+      "rms_amplitude": 0.0001448297933262203
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.23333265185555174,
+      "rms_amplitude": 0.00012331493010336755
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.23888819118544585,
+      "rms_amplitude": 0.00010087686368506525
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.24444373051533994,
+      "rms_amplitude": 8.770508094758117e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.24999926984523402,
+      "rms_amplitude": 7.266443914019316e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.25555480917512813,
+      "rms_amplitude": 6.078396387138167e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2611103485050222,
+      "rms_amplitude": 5.1170501922587375e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2666658878349163,
+      "rms_amplitude": 4.343216937612735e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2722214271648104,
+      "rms_amplitude": 3.7688755380917236e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.27777696649470446,
+      "rms_amplitude": 3.20609524248805e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.28333250582459857,
+      "rms_amplitude": 2.827733712588037e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2888880451544926,
+      "rms_amplitude": 2.4753884504015544e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.29444358448438673,
+      "rms_amplitude": 2.211738115211948e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.29999912381428084,
+      "rms_amplitude": 1.972708456642938e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3055546631441749,
+      "rms_amplitude": 1.7301696486366914e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.311110202474069,
+      "rms_amplitude": 1.568321952504358e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3166657418039631,
+      "rms_amplitude": 1.453907897743414e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3222212811338572,
+      "rms_amplitude": 1.2881370161067026e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3277768204637513,
+      "rms_amplitude": 1.1532511075283823e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3333323597936454,
+      "rms_amplitude": 1.0809435603579743e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.33888789912353945,
+      "rms_amplitude": 1.027018421747673e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.34444343845343356,
+      "rms_amplitude": 9.532794799385299e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3499989777833276,
+      "rms_amplitude": 9.016717538039464e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3555545171132217,
+      "rms_amplitude": 8.971770169942474e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.36111005644311583,
+      "rms_amplitude": 8.934224739120667e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3666655957730099,
+      "rms_amplitude": 8.672180679442363e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.372221135102904,
+      "rms_amplitude": 8.40570393020201e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.37777667443279805,
+      "rms_amplitude": 8.471456140910827e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.38333221376269216,
+      "rms_amplitude": 8.617069582383825e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3888877530925863,
+      "rms_amplitude": 8.465448679248353e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.39444329242248033,
+      "rms_amplitude": 8.295231415222467e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.39999883175237444,
+      "rms_amplitude": 8.437136689499896e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.40555437108226855,
+      "rms_amplitude": 8.660137845189607e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.4111099104121626,
+      "rms_amplitude": 8.5493725725701e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.4166654497420567,
+      "rms_amplitude": 8.534843362299525e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.0,
+      "rms_amplitude": 0.29390960101035124
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.0055555393298940894,
+      "rms_amplitude": 0.11491274874969838
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.011111078659788179,
+      "rms_amplitude": 0.05962645959689183
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.01666661798968227,
+      "rms_amplitude": 0.034679498611065465
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.022222157319576358,
+      "rms_amplitude": 0.030918849463934146
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.027777696649470447,
+      "rms_amplitude": 0.02706607021844722
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.03333323597936454,
+      "rms_amplitude": 0.02598330874637678
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.038888775309258626,
+      "rms_amplitude": 0.02525526034775289
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.044444314639152716,
+      "rms_amplitude": 0.02338537157764834
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.049999853969046805,
+      "rms_amplitude": 0.022436872022055254
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.055555393298940894,
+      "rms_amplitude": 0.020368908250766413
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.061110932628834984,
+      "rms_amplitude": 0.01898767908916001
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.06666647195872907,
+      "rms_amplitude": 0.018145955134564795
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.07222201128862316,
+      "rms_amplitude": 0.01676325666749719
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.07777755061851725,
+      "rms_amplitude": 0.01526481557994325
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.08333308994841135,
+      "rms_amplitude": 0.013894767071343595
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.08888862927830543,
+      "rms_amplitude": 0.013092526746232012
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.09444416860819951,
+      "rms_amplitude": 0.012065885045522268
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.09999970793809361,
+      "rms_amplitude": 0.011112621548788202
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1055552472679877,
+      "rms_amplitude": 0.005118617987896095
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.11111078659788179,
+      "rms_amplitude": 0.002661501669197505
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.11666632592777587,
+      "rms_amplitude": 0.0018133552162675893
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.12222186525766997,
+      "rms_amplitude": 0.0014191299079338068
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.12777740458756406,
+      "rms_amplitude": 0.0012070301929205582
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.13333294391745815,
+      "rms_amplitude": 0.001081704404970229
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.13888848324735223,
+      "rms_amplitude": 0.0009642095685181724
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1444440225772463,
+      "rms_amplitude": 0.0008127823884649304
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.14999956190714042,
+      "rms_amplitude": 0.0007407468709469196
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1555551012370345,
+      "rms_amplitude": 0.0006566177916275578
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1611106405669286,
+      "rms_amplitude": 0.000590367362724984
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.1666661798968227,
+      "rms_amplitude": 0.0005179612945511101
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.17222171922671678,
+      "rms_amplitude": 0.00046824711362816057
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.17777725855661086,
+      "rms_amplitude": 0.0004089277259447244
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.18333279788650494,
+      "rms_amplitude": 0.0003595989509482743
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.18888833721639903,
+      "rms_amplitude": 0.00031546849012003495
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.19444387654629314,
+      "rms_amplitude": 0.00027324367453144556
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.19999941587618722,
+      "rms_amplitude": 0.00023140606048358125
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2055549552060813,
+      "rms_amplitude": 0.00019966892122752725
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2111104945359754,
+      "rms_amplitude": 0.00017882765415072098
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2166660338658695,
+      "rms_amplitude": 0.00014251914923712702
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.22222157319576358,
+      "rms_amplitude": 0.00011298917026577502
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.22777711252565766,
+      "rms_amplitude": 9.353529876368474e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.23333265185555174,
+      "rms_amplitude": 7.797749957528835e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.23888819118544585,
+      "rms_amplitude": 6.46733819963298e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.24444373051533994,
+      "rms_amplitude": 5.611522646665366e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.24999926984523402,
+      "rms_amplitude": 4.860144058715861e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.25555480917512813,
+      "rms_amplitude": 4.2507940375281155e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2611103485050222,
+      "rms_amplitude": 3.654511447729946e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2666658878349163,
+      "rms_amplitude": 3.1718151219878914e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2722214271648104,
+      "rms_amplitude": 2.830489864120973e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.27777696649470446,
+      "rms_amplitude": 2.4928338112134955e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.28333250582459857,
+      "rms_amplitude": 2.2167316998183396e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.2888880451544926,
+      "rms_amplitude": 1.9988517706827544e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.29444358448438673,
+      "rms_amplitude": 1.869873609529791e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.29999912381428084,
+      "rms_amplitude": 1.7296665386202803e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3055546631441749,
+      "rms_amplitude": 1.6063857024554895e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.311110202474069,
+      "rms_amplitude": 1.556328857915004e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3166657418039631,
+      "rms_amplitude": 1.4919845904214412e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3222212811338572,
+      "rms_amplitude": 1.4241775699758996e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3277768204637513,
+      "rms_amplitude": 1.3578505012571007e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3333323597936454,
+      "rms_amplitude": 1.323583139434981e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.33888789912353945,
+      "rms_amplitude": 1.3115431923287954e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.34444343845343356,
+      "rms_amplitude": 1.2529320278160248e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3499989777833276,
+      "rms_amplitude": 1.1927514044117852e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3555545171132217,
+      "rms_amplitude": 1.1667953346826342e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.36111005644311583,
+      "rms_amplitude": 1.1279914684439491e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3666655957730099,
+      "rms_amplitude": 1.0817684417630034e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.372221135102904,
+      "rms_amplitude": 1.0218520105896808e-05
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.37777667443279805,
+      "rms_amplitude": 9.965569145482813e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.38333221376269216,
+      "rms_amplitude": 9.614595831755853e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.3888877530925863,
+      "rms_amplitude": 9.276058268741451e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.39444329242248033,
+      "rms_amplitude": 9.08662104985632e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.39999883175237444,
+      "rms_amplitude": 8.98098050070932e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.40555437108226855,
+      "rms_amplitude": 8.930064142774331e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.4111099104121626,
+      "rms_amplitude": 8.744294476660729e-06
+    },
+    {
+      "subject_id": "IXI012-HH-1211-T1",
+      "condition": "no_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416636243551416,
+      "frequency_cycles_mm": 0.4166654497420567,
+      "rms_amplitude": 8.613686651802151e-06
+    }
+  ]
+}

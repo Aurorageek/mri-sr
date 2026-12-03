@@ -1,5 +1,55 @@
 # MRI-SR empirical study
 
+## Stage 3
+
+Stage 3 tests acquisition-model matching (RQ4) and a same-grid
+WDSR-B-inspired backbone (RQ5) using the same IXI-T1 subjects.
+
+- [Literature audit](reports/STAGE3_LITERATURE.md)
+- [Stage 3 protocol](reports/STAGE3_PROTOCOL.md)
+- [Stage 3 report](reports/STAGE3_REPORT.md)
+- [Final RQ1–RQ5 report](reports/EMPIRICAL_STUDY_FINAL_REPORT.md)
+- [Figure index](reports/STAGE3_FIGURES.md)
+- [Registry](results/stage3_experiment_registry.csv)
+
+Use the existing Windows `mri` Conda environment from the repo root:
+
+```powershell
+python -m empirical_study.scripts.prepare_stage3
+python -m unittest discover -s empirical_study/tests -v
+python -m empirical_study.scripts.run_stage3 --phase all
+python -m empirical_study.scripts.analyze_stage3
+python -m empirical_study.scripts.figures_stage3
+python -m empirical_study.scripts.report_stage3
+```
+
+The pipeline runs a development pilot before each question. Use
+`--phase rq4` for the acquisition comparison alone and `--phase rq5`
+to continue from completed RQ4. Re-running the same phase checks
+the frozen input and source digests before reusing a completed fit or
+resuming from its last durable validation boundary. Coarse and
+reconstructed NIfTI volumes, fit checkpoints and slice-bearing figures
+are local outputs.
+
+For a clean rerun on a second machine, start an isolated worktree at
+protocol commit `fcb9ae1`. Overlay only the reporting and figure
+entry points from the completed branch. This creates fresh observation
+and run files alongside the historical RQ1/RQ2/RQ3 tables used by the
+final report.
+
+```powershell
+git worktree add --detach ../MRI_SR_stage3_rerun fcb9ae1
+git -C ../MRI_SR_stage3_rerun restore --source research/empirical-study --worktree -- empirical_study/scripts/analyze_stage3.py empirical_study/scripts/figures_stage3.py empirical_study/scripts/report_stage3.py empirical_study/scripts/generate_stage2_figures.py
+Set-Location ../MRI_SR_stage3_rerun
+```
+
+Supply the IXI-T1 files listed in `configs/subject_split.yaml` under
+`data/raw/ixi/`. To run the full test suite in the fresh worktree,
+first build the RQ1 test input with
+`python -m empirical_study.scripts.prepare_data`. Then run the Stage 3
+commands above. The reporting and figure scripts may also be called
+directly in the delivered workspace to rebuild their artifacts.
+
 ## Stage 2
 
 The same IXI-T1 cohort is used for RQ2's r=2/r=4 comparison and RQ3's

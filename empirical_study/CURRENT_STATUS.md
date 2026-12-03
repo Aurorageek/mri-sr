@@ -1,5 +1,19 @@
 # Empirical study status
 
+## Stage 3
+
+Stage 3 completed 54 GPU fits (six development, 48 formal) and 64
+unique formal reconstructions on the original eight targets.
+Matched-minus-Legacy mean paired PSNR was +0.131 dB in No Gap
+and +0.397 dB in With Gap. WDSR-minus-matched-EDSR mean paired
+PSNR was +0.030 and −0.011 dB, respectively. WDSR used more fit time
+and GPU memory in both conditions.
+
+- [Stage 3 report](reports/STAGE3_REPORT.md)
+- [Final five-question report](reports/EMPIRICAL_STUDY_FINAL_REPORT.md)
+- [Figure index](reports/STAGE3_FIGURES.md)
+- [Run registry](results/stage3_experiment_registry.csv)
+
 ## Stage 2
 
 Stage 2 extends the original cohort across scales and compares

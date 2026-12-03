@@ -1,0 +1,21 @@
+{
+  "run_id": "s3_no_gap_matched_IXI033-HH-1259-T1_e1443c376dcf",
+  "role": "matched",
+  "subject": "IXI033-HH-1259-T1",
+  "g_path": "data/empirical_study/stage3/no_gap/IXI033-HH-1259-T1/IXI033-HH-1259-T1_sinc_psf.nii.gz",
+  "g_sha256": "159d335c1492b115772c773370b2ed8f5086f58c7e9390e14a8bb5e1bd9681d3",
+  "checkpoint_best": "empirical_study/results/checkpoints/s3_no_gap_matched_IXI033-HH-1259-T1_e1443c376dcf/best.pt",
+  "checkpoint_best_sha256": "db526adb699a0fb95e00b5ac9958f0321d637a33486439291782ace870cd7c82",
+  "checkpoint_step": 2000,
+  "weights_sha256_before": "4e29332acfa4d9f399a2b95ba112e3d948e99430d503807d85a1e06c05412b7f",
+  "weights_sha256_after": "4e29332acfa4d9f399a2b95ba112e3d948e99430d503807d85a1e06c05412b7f",
+  "weights_unchanged": true,
+  "scale": 1678.326809692383,
+  "inference_seconds": 1.411,
+  "peak_gpu_mb": 155.2,
+  "n_params": 592065,
+  "reconstruction": "empirical_study/results/reconstructions/IXI033-HH-1259-T1/matched_s3_no_gap_matched_IXI033-HH-1259-T1_e1443c376dcf.nii.gz",
+  "reconstruction_sha256": "d3358d70dc28e6cf2e74fa92f3be3c7d575a712ceddecabbb67f2218c71e2c56",
+  "status": "completed",
+  "config_id": "rq1_e1443c376dcf"
+}

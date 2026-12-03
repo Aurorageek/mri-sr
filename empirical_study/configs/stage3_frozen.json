@@ -1,0 +1,87 @@
+{
+  "spec": {
+    "spacing_factor": 4,
+    "conditions": {
+      "no_gap": 1.0,
+      "with_gap": 0.75
+    },
+    "acquisition": {
+      "psf": "gaussian",
+      "filtering_boundary": "reflect",
+      "sampling": "centered_natural_cubic",
+      "interpolation": "mirror_extended_coordinate_sinc"
+    },
+    "networks": {
+      "wdsr": {
+        "name": "WDSR-B-inspired",
+        "n_resblocks": 8,
+        "n_feats": 64,
+        "expansion": 6,
+        "bottleneck": 51,
+        "res_scale": 0.1,
+        "n_channels": 1
+      }
+    },
+    "pilot_subjects": [
+      "IXI012-HH-1211-T1"
+    ],
+    "max_gpu_fits": 60,
+    "spectral": {
+      "axis": 0,
+      "reference_band": "frequencies_above_observation_nyquist",
+      "tukey_alpha": 0.25
+    }
+  },
+  "development": [
+    "IXI012-HH-1211-T1"
+  ],
+  "test": [
+    "IXI026-Guys-0696-T1",
+    "IXI027-Guys-0710-T1",
+    "IXI028-Guys-1038-T1",
+    "IXI029-Guys-0829-T1",
+    "IXI030-Guys-0708-T1",
+    "IXI031-Guys-0797-T1",
+    "IXI033-HH-1259-T1",
+    "IXI034-HH-1260-T1"
+  ],
+  "code_sha256": {
+    "src/acquisition.py": "77a51a888e0441b861c663d0ba52e28a90525cd246bf3e346ab78fe40d02d315",
+    "src/wdsr.py": "a7916c7759d84136e4319988d12609997dce1d5c218dcea283051f3a34c53cc4",
+    "src/edsr.py": "b4ccc05b183ab9786a94047d730d2ac3d4974406de08317b13ee62388a1ed7f4",
+    "src/self_supervised_dataset.py": "4d3c7dbeff34f8927020ab97c96f1cc78c2b6e5bb64ed7630167ad790bfae067",
+    "src/degradation.py": "1d380735dd110f4414b08596a871cc6b4be679271a39400c3abe9948a3af1ce1",
+    "src/metrics.py": "7e17560b4ba1b5dad672335117cf95b0afa6c654cbdd4bc6d7038ce9bf8cc84f",
+    "src/dataset.py": "78f8cfe478feffb20cc83a59237fa4759851aee6569d90cfa03b3842f73b8210",
+    "empirical_study/scripts/rq1_common.py": "789e3307c21bf03f787f2945d77de436f4eca83e7d7a5d8ddbadae4fdf8041ba",
+    "empirical_study/scripts/run_stage3.py": "c93d64100bf9654a2323eb433e9ace6e0a2b7f265531f912efc48a9e68b35a8b",
+    "empirical_study/scripts/prepare_stage3.py": "0dda082296a308235ade8466cb8f93881a4b223f0ce8a571b15054ba2ddb0cb4",
+    "empirical_study/scripts/analyze_frequency.py": "08eadc0ba5c82e5d5b57f15e0bbe3d76ca84fb1cf89bd2e901d1b816891142bb",
+    "empirical_study/scripts/eval_rq1.py": "5a511c19296436e04cd71ecf0d743df3be135feee87369889f8074500219f905"
+  },
+  "config_ids": {
+    "no_gap": {
+      "sinc": "rq1_2450dfadb5a3",
+      "legacy": "rq1_fd08ddcf8039",
+      "matched": "rq1_e1443c376dcf",
+      "wdsr": "rq1_04ec0247aa8e"
+    },
+    "with_gap": {
+      "sinc": "rq1_e4b83f0e1e73",
+      "legacy": "rq1_8061f850b5c1",
+      "matched": "rq1_8b395647be7e",
+      "wdsr": "rq1_673282bcca85"
+    }
+  },
+  "acquisition_manifest_sha256": "13c1c1a1c50f9647a485e2b04bc460ac8cb19802d5f97cbd3e97311263e870d0",
+  "pilots": {
+    "rq4": {
+      "sha256": "9a0f8b73cf94088507118e31b8be97ee60d369c4e17d078e2cfceaaf26151106",
+      "frozen_utc": "2026-12-03T03:56:07.331924+00:00"
+    },
+    "rq5": {
+      "sha256": "29ccb47750910a9e6b64225295302a5f364772768718908445e234e8dcec5a87",
+      "frozen_utc": "2026-12-03T04:29:24.593175+00:00"
+    }
+  }
+}

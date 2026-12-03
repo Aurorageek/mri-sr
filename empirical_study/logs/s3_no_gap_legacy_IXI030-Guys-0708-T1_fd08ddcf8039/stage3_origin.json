@@ -1,0 +1,14 @@
+{
+  "run_id": "s3_no_gap_legacy_IXI030-Guys-0708-T1_fd08ddcf8039",
+  "subject_id": "IXI030-Guys-0708-T1",
+  "condition": "no_gap",
+  "method": "legacy",
+  "config_id": "rq1_fd08ddcf8039",
+  "g_sha256": "578a1c86d96a4ed7f1ebb3078613c30c13ba6a3bced69de12a03b1cded2a8b2a",
+  "lr_sha256": "a31d573e535fa0bdd617a0d7e65d5a0e7bc2b07772d8cecab2ae8a3f12671776",
+  "seed": 95515,
+  "steps": 2000,
+  "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+  "parameter_count": 592065,
+  "conv_macs_per_pixel": 590976
+}

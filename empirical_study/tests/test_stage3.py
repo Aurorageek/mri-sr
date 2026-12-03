@@ -8,6 +8,7 @@ import numpy as np
 import torch
 
 from empirical_study.scripts import rq1_common as rq
+from empirical_study.scripts.analyze_stage3 import METRICS, compare
 from empirical_study.scripts.run_stage3 import config_for, model_complexity
 from empirical_study.scripts.prepare_stage3 import spec
 from src.acquisition import SliceGrid, gaussian_slice_profile, sampled_fwhm_mm
@@ -93,6 +94,24 @@ class TestStage3Controls(unittest.TestCase):
         self.assertEqual(p1, 592065)
         self.assertLess(abs(p1 - p2) / p1, 0.01)
         self.assertLess(abs(c1 - c2) / c1, 0.01)
+
+    def test_paired_gap_interaction_and_error_direction(self):
+        data = []
+        for condition, changes in (("no_gap", (0.1, 0.3)), ("with_gap", (0.3, 0.2))):
+            for subject, change in zip(("a", "b"), changes):
+                baseline = dict.fromkeys(METRICS, 1.0)
+                data.extend([
+                    {"condition": condition, "subject_id": subject, "method": "legacy", **baseline},
+                    {"condition": condition, "subject_id": subject, "method": "matched",
+                     **baseline, "psnr": 1 + change, "hfen": 1 - change},
+                ])
+        combined, individual = compare(data, [("matched", "legacy")])
+        result = {(row["condition"], row["metric"]): row for row in combined}
+        for metric in ("psnr", "hfen"):
+            self.assertAlmostEqual(result["with_gap_minus_no_gap", metric]["mean_change"], 0.05)
+            self.assertEqual(result["with_gap_minus_no_gap", metric]["positive"], 1)
+        self.assertTrue(any(row["subject_id"] == "b" and row["signed_change"] < 0
+                            for row in individual if row["condition"] == "with_gap_minus_no_gap"))
 
 
 if __name__ == "__main__":

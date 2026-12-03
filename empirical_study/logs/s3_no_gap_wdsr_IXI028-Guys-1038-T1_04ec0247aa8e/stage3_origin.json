@@ -1,0 +1,14 @@
+{
+  "run_id": "s3_no_gap_wdsr_IXI028-Guys-1038-T1_04ec0247aa8e",
+  "subject_id": "IXI028-Guys-1038-T1",
+  "condition": "no_gap",
+  "method": "wdsr",
+  "config_id": "rq1_04ec0247aa8e",
+  "g_sha256": "d6e0cb5df19ad0ee10d348ec8a1beb0ac54d6ad5f4cb7fe0287d2d40403500d4",
+  "lr_sha256": "0495060afc59404d329c1541f88ab408e725e1f04f778e2436cb232322ce5b48",
+  "seed": 82494,
+  "steps": 2000,
+  "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+  "parameter_count": 593497,
+  "conv_macs_per_pixel": 589440
+}

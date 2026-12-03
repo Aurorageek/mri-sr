@@ -2,6 +2,8 @@
 
 Stage 2 extends this frozen baseline with the
 [RQ2/RQ3 protocol](reports/STAGE2_PROTOCOL.md) on the same study cohort.
+Stage 3 evaluates [model matching and backbone controls](reports/STAGE3_PROTOCOL.md)
+with new Gaussian multislice acquisitions and the original split.
 
 ## Design
 

@@ -1,0 +1,14 @@
+{
+  "run_id": "s3_no_gap_matched_IXI034-HH-1260-T1_e1443c376dcf",
+  "subject_id": "IXI034-HH-1260-T1",
+  "condition": "no_gap",
+  "method": "matched",
+  "config_id": "rq1_e1443c376dcf",
+  "g_sha256": "5f34eaf68c4537702c0e6a39bfc489f37ce232f07775091dc1d871bbc0631aeb",
+  "lr_sha256": "2efa0e2cc0178cf47ecf0764f17d16ea2621c08ce55ef763a7dc2aae5215e7dc",
+  "seed": 4514,
+  "steps": 2000,
+  "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+  "parameter_count": 592065,
+  "conv_macs_per_pixel": 590976
+}

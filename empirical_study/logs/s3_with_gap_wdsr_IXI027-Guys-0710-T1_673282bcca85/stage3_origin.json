@@ -1,0 +1,14 @@
+{
+  "run_id": "s3_with_gap_wdsr_IXI027-Guys-0710-T1_673282bcca85",
+  "subject_id": "IXI027-Guys-0710-T1",
+  "condition": "with_gap",
+  "method": "wdsr",
+  "config_id": "rq1_673282bcca85",
+  "g_sha256": "aeaedf7278384a19b479906dcaaffa6ed981bb86f299ac79739781db062bed88",
+  "lr_sha256": "dbac3ac2bd9e7e9efc4bfd33660762cbb9026f679f62466ebcfe84dd581f9bbb",
+  "seed": 56998,
+  "steps": 2000,
+  "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+  "parameter_count": 593497,
+  "conv_macs_per_pixel": 589440
+}

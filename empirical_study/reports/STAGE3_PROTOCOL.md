@@ -9,6 +9,8 @@ and four reconstructions per acquisition. Nominal LR spacing is four
 times the native R pitch. No Gap and With Gap use thickness equal to
 100% and 75% of that spacing, respectively. The spacing, affine and
 sample positions are identical across the two conditions.
+The nominal gap uses the FWHM convention. Gaussian tails extend across
+that interval.
 
 RQ4 compares Sinc, EDSR-Legacy and EDSR-Matched. RQ5 adds WDSR-Matched
 and reuses the exact Sinc and EDSR-Matched measurements. The six

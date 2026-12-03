@@ -1,0 +1,14 @@
+{
+  "run_id": "s3_with_gap_matched_IXI029-Guys-0829-T1_8b395647be7e",
+  "subject_id": "IXI029-Guys-0829-T1",
+  "condition": "with_gap",
+  "method": "matched",
+  "config_id": "rq1_8b395647be7e",
+  "g_sha256": "dc40be455773a0486e01e061dc2b46fcd69b22c599a9ba068c9682b86ebdb143",
+  "lr_sha256": "e96f9bda7092586330ce82f1e47b43c2bf3fa788e84298e900ed83b1f3665adf",
+  "seed": 19143,
+  "steps": 2000,
+  "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+  "parameter_count": 592065,
+  "conv_macs_per_pixel": 590976
+}

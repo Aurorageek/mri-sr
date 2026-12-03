@@ -24,8 +24,8 @@ AXIS = {"psnr": "PSNR (dB)", "ssim": "SSIM", "hfen": "HFEN",
         "hf_complex_error": "Missing-band complex error"}
 
 
-def save(fig, name):
-    path = ROOT / name
+def save(fig, name, root=ROOT):
+    path = root / name
     path.parent.mkdir(parents=True, exist_ok=True)
     for ext in ("png", "pdf"):
         fig.savefig(path.with_suffix("." + ext), dpi=300, bbox_inches="tight", pad_inches=0.14)
@@ -178,7 +178,7 @@ def qualitative(rows, frequency=None):
                      f"r = 2 · least favorable missing-band change ({LABELS[method]})", "r2_frequency_loss_case")
 
 
-def axial_figure(subject, rows, methods, title, name):
+def axial_figure(subject, rows, methods, title, name, *, root=ROOT, labels=LABELS):
     images, errors, crop, (r_mm, a_mm) = axial_case(subject, rows, methods)
     rr, aa = crop
     shape = images[0].shape
@@ -187,7 +187,7 @@ def axial_figure(subject, rows, methods, title, name):
     vmax = np.percentile(images[0][images[0] > 0], 99.5)
     emax = max(np.percentile(err[crop], 99) for err in errors)
     fig, grid = plt.subplots(3, len(images), figsize=(2.05 * len(images), 5.95), layout="constrained")
-    for i, (image, label) in enumerate(zip(images, ("HR reference", *(LABELS[m] for m in methods)))):
+    for i, (image, label) in enumerate(zip(images, ("HR reference", *(labels[m] for m in methods)))):
         full, zoom, err = grid[:, i]
         full.imshow(image, origin="lower", extent=extent, cmap="gray", vmin=0, vmax=vmax)
         full.set_title(label)
@@ -211,7 +211,7 @@ def axial_figure(subject, rows, methods, title, name):
         axis.set_ylabel(label)
     fig.colorbar(error_img, ax=grid[2, 1:], fraction=0.025, pad=0.02, label="Absolute error (a.u.)")
     fig.suptitle(f"{title} · {subject.split('-')[0]}", weight="bold")
-    save(fig, f"qualitative/fig05_{name}")
+    save(fig, f"qualitative/fig05_{name}", root)
 
 
 def convergence_cost(rows):

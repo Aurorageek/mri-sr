@@ -1,0 +1,2610 @@
+{
+  "fingerprint": {
+    "observation": "0ca28036e918db435f3882d91f0eef68fe6b156243bbf6e14d6f53762d8dbae8",
+    "input": "5e739729b5f69794bff1e8f3d6a76ca7525be2f95ccce701096c6b9dcf965fb2",
+    "ref": "31299be641536a406397ba5a00e1d3c4a70f1abb0b8faf8b83df09ff3be44b7e",
+    "reconstructions": {
+      "sinc": "5e739729b5f69794bff1e8f3d6a76ca7525be2f95ccce701096c6b9dcf965fb2",
+      "legacy": "022ab3b12108bedb70eb69b185cef6593cffeb48fd69c7bd90306c8f749be7fa",
+      "matched": "ac411c48adfd74b81389fc0c6bb34b7bee0ba6cf103933266251e3dec52e5830"
+    },
+    "configs": {
+      "sinc": "rq1_e4b83f0e1e73",
+      "legacy": "rq1_8061f850b5c1",
+      "matched": "rq1_8b395647be7e"
+    },
+    "checkpoints": {
+      "legacy": "59fcafee87a8fd85f2e1a1a7df0e5c9a3187e252c6c75036a24f96bc69f06a9c",
+      "matched": "bdb5b66d8c2505c2499117ef403d8469dcd6aae36392d54bfb4ee43b46350fb4"
+    }
+  },
+  "rows": [
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "split": "test",
+      "method": "sinc",
+      "scale": 4,
+      "thickness_mm": 3.6000137329101562,
+      "slice_spacing_mm": 4.800018310546875,
+      "gap_mm": 1.2000045776367188,
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "seed": "",
+      "target_training_steps": 0,
+      "best_step": "",
+      "best_val_l1": "",
+      "psnr": 24.389539959403322,
+      "ssim": 0.7706190602206737,
+      "mae": 125.81645839496547,
+      "gradient_mae": 67.25198124326963,
+      "gradient_3d_mae": 2069.0789822284873,
+      "hfen": 0.5223753903048878,
+      "hf_complex_error": 0.989383839969575,
+      "hf_magnitude_error": 0.9696154814350866,
+      "hf_energy_ratio": 0.0070714963323876565,
+      "hf_energy_relative_error": 0.9929285036676123,
+      "hf_real_coherence": 0.16762028502338996,
+      "observed_complex_error": 0.07896284359376911,
+      "residual_energy": 0.0,
+      "residual_alignment": 0.0,
+      "mse_delta_vs_sinc": 0.0,
+      "residual_cosine": 0.0,
+      "parameter_count": 0,
+      "conv_macs_per_pixel": 0,
+      "target_training_time": 0.0,
+      "model_inference_time": 0.0,
+      "sinc_time": 0.016057299988460727,
+      "inference_time": 0.016057299988460727,
+      "training_peak_gpu_memory": 0.0,
+      "inference_peak_gpu_memory": 0.0,
+      "peak_gpu_memory": 0.0,
+      "run_id": "s3_with_gap_sinc_IXI030-Guys-0708-T1",
+      "config_id": "rq1_e4b83f0e1e73",
+      "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+      "observation_sha256": "0ca28036e918db435f3882d91f0eef68fe6b156243bbf6e14d6f53762d8dbae8",
+      "input_sha256": "5e739729b5f69794bff1e8f3d6a76ca7525be2f95ccce701096c6b9dcf965fb2",
+      "init_weights_sha256": "",
+      "checkpoint_sha256": "",
+      "checkpoint_path": "",
+      "reconstruction_sha256": "5e739729b5f69794bff1e8f3d6a76ca7525be2f95ccce701096c6b9dcf965fb2",
+      "reconstruction_path": "data/empirical_study/stage3/with_gap/IXI030-Guys-0708-T1/IXI030-Guys-0708-T1_sinc_psf.nii.gz",
+      "status": "completed"
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "split": "test",
+      "method": "legacy",
+      "scale": 4,
+      "thickness_mm": 3.6000137329101562,
+      "slice_spacing_mm": 4.800018310546875,
+      "gap_mm": 1.2000045776367188,
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "seed": 95515,
+      "target_training_steps": 2000,
+      "best_step": 2000,
+      "best_val_l1": 0.016991025622701272,
+      "psnr": 24.149880062395454,
+      "ssim": 0.7827474737985274,
+      "mae": 134.19628245733196,
+      "gradient_mae": 67.98358363183252,
+      "gradient_3d_mae": 1944.0064415664312,
+      "hfen": 0.5305530008480166,
+      "hf_complex_error": 0.964332830568857,
+      "hf_magnitude_error": 0.9020323521072758,
+      "hf_energy_ratio": 0.034530483911028045,
+      "hf_energy_relative_error": 0.9654695160889719,
+      "hf_real_coherence": 0.28142971167273484,
+      "observed_complex_error": 0.09581677564834457,
+      "residual_energy": 6633.314296559036,
+      "residual_alignment": 2317.119039870351,
+      "mse_delta_vs_sinc": 1999.0762168183282,
+      "residual_cosine": 0.1515629186920379,
+      "parameter_count": 592065,
+      "conv_macs_per_pixel": 590976,
+      "target_training_time": 31.73,
+      "model_inference_time": 1.405,
+      "sinc_time": 0.016057299988460727,
+      "inference_time": 1.4210572999884608,
+      "training_peak_gpu_memory": 113.0,
+      "inference_peak_gpu_memory": 155.2,
+      "peak_gpu_memory": 155.2,
+      "run_id": "s3_with_gap_legacy_IXI030-Guys-0708-T1_8061f850b5c1",
+      "config_id": "rq1_8061f850b5c1",
+      "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+      "observation_sha256": "0ca28036e918db435f3882d91f0eef68fe6b156243bbf6e14d6f53762d8dbae8",
+      "input_sha256": "5e739729b5f69794bff1e8f3d6a76ca7525be2f95ccce701096c6b9dcf965fb2",
+      "init_weights_sha256": "73508cf1bed7b60f8e6bc1a2859c151f1e311900c0433763e6fa5db1992e44fa",
+      "checkpoint_sha256": "59fcafee87a8fd85f2e1a1a7df0e5c9a3187e252c6c75036a24f96bc69f06a9c",
+      "checkpoint_path": "empirical_study/results/checkpoints/s3_with_gap_legacy_IXI030-Guys-0708-T1_8061f850b5c1/best.pt",
+      "reconstruction_sha256": "022ab3b12108bedb70eb69b185cef6593cffeb48fd69c7bd90306c8f749be7fa",
+      "reconstruction_path": "empirical_study/results/reconstructions/IXI030-Guys-0708-T1/legacy_s3_with_gap_legacy_IXI030-Guys-0708-T1_8061f850b5c1.nii.gz",
+      "status": "completed"
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "split": "test",
+      "method": "matched",
+      "scale": 4,
+      "thickness_mm": 3.6000137329101562,
+      "slice_spacing_mm": 4.800018310546875,
+      "gap_mm": 1.2000045776367188,
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "seed": 95515,
+      "target_training_steps": 2000,
+      "best_step": 1800,
+      "best_val_l1": 0.02392516036828359,
+      "psnr": 24.492446872517153,
+      "ssim": 0.7843229358762046,
+      "mae": 124.79117447321752,
+      "gradient_mae": 66.75203025131101,
+      "gradient_3d_mae": 1930.8025788770317,
+      "hfen": 0.5119741792446612,
+      "hf_complex_error": 0.9569951962958331,
+      "hf_magnitude_error": 0.893956330482868,
+      "hf_energy_ratio": 0.042539260866153804,
+      "hf_energy_relative_error": 0.9574607391338462,
+      "hf_real_coherence": 0.3071494781198043,
+      "observed_complex_error": 0.07524159795503094,
+      "residual_energy": 2356.724989098105,
+      "residual_alignment": 1590.9112246071595,
+      "mse_delta_vs_sinc": -825.0974601162161,
+      "residual_cosine": 0.17458277584172735,
+      "parameter_count": 592065,
+      "conv_macs_per_pixel": 590976,
+      "target_training_time": 33.08,
+      "model_inference_time": 1.465,
+      "sinc_time": 0.016057299988460727,
+      "inference_time": 1.4810572999884608,
+      "training_peak_gpu_memory": 113.0,
+      "inference_peak_gpu_memory": 155.2,
+      "peak_gpu_memory": 155.2,
+      "run_id": "s3_with_gap_matched_IXI030-Guys-0708-T1_8b395647be7e",
+      "config_id": "rq1_8b395647be7e",
+      "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+      "observation_sha256": "0ca28036e918db435f3882d91f0eef68fe6b156243bbf6e14d6f53762d8dbae8",
+      "input_sha256": "5e739729b5f69794bff1e8f3d6a76ca7525be2f95ccce701096c6b9dcf965fb2",
+      "init_weights_sha256": "73508cf1bed7b60f8e6bc1a2859c151f1e311900c0433763e6fa5db1992e44fa",
+      "checkpoint_sha256": "bdb5b66d8c2505c2499117ef403d8469dcd6aae36392d54bfb4ee43b46350fb4",
+      "checkpoint_path": "empirical_study/results/checkpoints/s3_with_gap_matched_IXI030-Guys-0708-T1_8b395647be7e/best.pt",
+      "reconstruction_sha256": "ac411c48adfd74b81389fc0c6bb34b7bee0ba6cf103933266251e3dec52e5830",
+      "reconstruction_path": "empirical_study/results/reconstructions/IXI030-Guys-0708-T1/matched_s3_with_gap_matched_IXI030-Guys-0708-T1_8b395647be7e.nii.gz",
+      "status": "completed"
+    }
+  ],
+  "spectra": [
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.0,
+      "rms_amplitude": 0.2881801590075015
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.005555534362873813,
+      "rms_amplitude": 0.12094861303103986
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.011111068725747625,
+      "rms_amplitude": 0.06347418087051122
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.01666660308862144,
+      "rms_amplitude": 0.03749112815651691
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.02222213745149525,
+      "rms_amplitude": 0.03656067869040667
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.027777671814369062,
+      "rms_amplitude": 0.030945560846531855
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.03333320617724288,
+      "rms_amplitude": 0.029286349405904702
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.038888740540116686,
+      "rms_amplitude": 0.025753534779636784
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.0444442749029905,
+      "rms_amplitude": 0.025421353189204618
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.049999809265864316,
+      "rms_amplitude": 0.02390346389698466
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.055555343628738124,
+      "rms_amplitude": 0.021624453194587348
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.06111087799161194,
+      "rms_amplitude": 0.020171408106434825
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.06666641235448575,
+      "rms_amplitude": 0.019051291273772704
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.07222194671735957,
+      "rms_amplitude": 0.017948703290216438
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.07777748108023337,
+      "rms_amplitude": 0.017474252098845247
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.08333301544310719,
+      "rms_amplitude": 0.016154460693387676
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.088888549805981,
+      "rms_amplitude": 0.014922586175868243
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.09444408416885482,
+      "rms_amplitude": 0.013968469282958671
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.09999961853172863,
+      "rms_amplitude": 0.013616878117950468
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.10555515289460243,
+      "rms_amplitude": 0.012920685864063811
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.11111068725747625,
+      "rms_amplitude": 0.012067037056508566
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.11666622162035006,
+      "rms_amplitude": 0.011303573392133141
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.12222175598322388,
+      "rms_amplitude": 0.010838184761353712
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1277772903460977,
+      "rms_amplitude": 0.010440026565751909
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1333328247089715,
+      "rms_amplitude": 0.010112626807409793
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.13888835907184532,
+      "rms_amplitude": 0.009692796790274629
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.14444389343471914,
+      "rms_amplitude": 0.009380395118486215
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.14999942779759293,
+      "rms_amplitude": 0.008994150226903027
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.15555496216046674,
+      "rms_amplitude": 0.008733772261927189
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.16111049652334056,
+      "rms_amplitude": 0.008405425023654576
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.16666603088621437,
+      "rms_amplitude": 0.008241733703125314
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1722215652490882,
+      "rms_amplitude": 0.007856465525453719
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.177777099611962,
+      "rms_amplitude": 0.007717811073032077
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.18333263397483582,
+      "rms_amplitude": 0.007505966890130834
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.18888816833770963,
+      "rms_amplitude": 0.007314086256323419
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.19444370270058345,
+      "rms_amplitude": 0.007135433000707105
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.19999923706345726,
+      "rms_amplitude": 0.006892293080427619
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.20555477142633108,
+      "rms_amplitude": 0.006695754688580011
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.21111030578920487,
+      "rms_amplitude": 0.0065262340001512095
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.21666584015207868,
+      "rms_amplitude": 0.006412317569279637
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2222213745149525,
+      "rms_amplitude": 0.0062025217707555634
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2277769088778263,
+      "rms_amplitude": 0.006054670750691743
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.23333244324070013,
+      "rms_amplitude": 0.005960043242295787
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.23888797760357394,
+      "rms_amplitude": 0.005687303951985245
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.24444351196644776,
+      "rms_amplitude": 0.005622910117965367
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.24999904632932157,
+      "rms_amplitude": 0.005536922744887932
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2555545806921954,
+      "rms_amplitude": 0.005435423699451343
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2611101150550692,
+      "rms_amplitude": 0.005353450309036338
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.266665649417943,
+      "rms_amplitude": 0.005180934957348929
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.27222118378081683,
+      "rms_amplitude": 0.005115329489824348
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.27777671814369065,
+      "rms_amplitude": 0.005005303659834036
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.28333225250656446,
+      "rms_amplitude": 0.00488237876596748
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2888877868694383,
+      "rms_amplitude": 0.004830735178897506
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2944433212323121,
+      "rms_amplitude": 0.004724989130656382
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.29999885559518585,
+      "rms_amplitude": 0.004622759558351557
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.30555438995805967,
+      "rms_amplitude": 0.0045921655116674814
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3111099243209335,
+      "rms_amplitude": 0.0044557833407542664
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3166654586838073,
+      "rms_amplitude": 0.004362977173818336
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3222209930466811,
+      "rms_amplitude": 0.004238243609265364
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.32777652740955493,
+      "rms_amplitude": 0.0041772860448698575
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.33333206177242874,
+      "rms_amplitude": 0.0040730041073300405
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.33888759613530256,
+      "rms_amplitude": 0.003954997383695196
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3444431304981764,
+      "rms_amplitude": 0.003864026971993379
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3499986648610502,
+      "rms_amplitude": 0.003733499389896183
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.355554199223924,
+      "rms_amplitude": 0.0035725756602306533
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3611097335867978,
+      "rms_amplitude": 0.0034064965267593126
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.36666526794967164,
+      "rms_amplitude": 0.0032264105396668254
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.37222080231254545,
+      "rms_amplitude": 0.0030049268944925037
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.37777633667541927,
+      "rms_amplitude": 0.002830877468450627
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3833318710382931,
+      "rms_amplitude": 0.0026017341186371037
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3888874054011669,
+      "rms_amplitude": 0.0023855618568055614
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3944429397640407,
+      "rms_amplitude": 0.0021545707558335626
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3999984741269145,
+      "rms_amplitude": 0.0019541816010644436
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.40555400848978834,
+      "rms_amplitude": 0.0018140970809501346
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.41110954285266216,
+      "rms_amplitude": 0.0016685076887420678
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "hr",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.4166650772155359,
+      "rms_amplitude": 0.0015944555402937054
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.0,
+      "rms_amplitude": 0.28813030352368224
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.005555534362873813,
+      "rms_amplitude": 0.12085306035044108
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.011111068725747625,
+      "rms_amplitude": 0.06318027507721502
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.01666660308862144,
+      "rms_amplitude": 0.03704996515321539
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.02222213745149525,
+      "rms_amplitude": 0.0357087969478784
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.027777671814369062,
+      "rms_amplitude": 0.0298871505111902
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.03333320617724288,
+      "rms_amplitude": 0.027920150800024204
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.038888740540116686,
+      "rms_amplitude": 0.02407825414290851
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.0444442749029905,
+      "rms_amplitude": 0.023357554353741875
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.049999809265864316,
+      "rms_amplitude": 0.021447373707294982
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.055555343628738124,
+      "rms_amplitude": 0.01910384961761189
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.06111087799161194,
+      "rms_amplitude": 0.01736135874967158
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.06666641235448575,
+      "rms_amplitude": 0.015921051767262676
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.07222194671735957,
+      "rms_amplitude": 0.014753883103887396
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.07777748108023337,
+      "rms_amplitude": 0.014379904572580947
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.08333301544310719,
+      "rms_amplitude": 0.01268893537378364
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.088888549805981,
+      "rms_amplitude": 0.011576506286316375
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.09444408416885482,
+      "rms_amplitude": 0.011175551571328253
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.09999961853172863,
+      "rms_amplitude": 0.010441819694983869
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.10555515289460243,
+      "rms_amplitude": 0.003454268329445996
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.11111068725747625,
+      "rms_amplitude": 0.0016762030789406641
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.11666622162035006,
+      "rms_amplitude": 0.0010634445326878326
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.12222175598322388,
+      "rms_amplitude": 0.0007165272295454882
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1277772903460977,
+      "rms_amplitude": 0.00047583185068349773
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1333328247089715,
+      "rms_amplitude": 0.00030666901347616444
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.13888835907184532,
+      "rms_amplitude": 0.00020167985212011128
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.14444389343471914,
+      "rms_amplitude": 0.00014095870652517493
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.14999942779759293,
+      "rms_amplitude": 9.737979951342517e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.15555496216046674,
+      "rms_amplitude": 6.159049442565172e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.16111049652334056,
+      "rms_amplitude": 3.8811003938597554e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.16666603088621437,
+      "rms_amplitude": 2.973889452737801e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1722215652490882,
+      "rms_amplitude": 2.612373912598646e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.177777099611962,
+      "rms_amplitude": 2.5023373697854366e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.18333263397483582,
+      "rms_amplitude": 2.4480596756142026e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.18888816833770963,
+      "rms_amplitude": 2.1188647244059334e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.19444370270058345,
+      "rms_amplitude": 1.622566039348789e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.19999923706345726,
+      "rms_amplitude": 1.3864928600715458e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.20555477142633108,
+      "rms_amplitude": 1.3328860747770595e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.21111030578920487,
+      "rms_amplitude": 1.0877637130580895e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.21666584015207868,
+      "rms_amplitude": 8.018396535687944e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2222213745149525,
+      "rms_amplitude": 8.811849120418361e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2277769088778263,
+      "rms_amplitude": 9.960825123275183e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.23333244324070013,
+      "rms_amplitude": 8.423425892700174e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.23888797760357394,
+      "rms_amplitude": 6.018281213771779e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.24444351196644776,
+      "rms_amplitude": 6.26042208024995e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.24999904632932157,
+      "rms_amplitude": 6.8764239661905255e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2555545806921954,
+      "rms_amplitude": 5.419508880362131e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2611101150550692,
+      "rms_amplitude": 3.619888935084709e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.266665649417943,
+      "rms_amplitude": 4.652900059142274e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.27222118378081683,
+      "rms_amplitude": 5.523668891449108e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.27777671814369065,
+      "rms_amplitude": 4.458364732639441e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.28333225250656446,
+      "rms_amplitude": 2.9969605694920883e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2888877868694383,
+      "rms_amplitude": 3.6697825950836717e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2944433212323121,
+      "rms_amplitude": 4.233238947012403e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.29999885559518585,
+      "rms_amplitude": 3.2199873102459517e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.30555438995805967,
+      "rms_amplitude": 2.029285594012813e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3111099243209335,
+      "rms_amplitude": 2.978773801515374e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3166654586838073,
+      "rms_amplitude": 3.603123515458909e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3222209930466811,
+      "rms_amplitude": 2.8045287130134224e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.32777652740955493,
+      "rms_amplitude": 1.7969730614026963e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.33333206177242874,
+      "rms_amplitude": 2.515503308204454e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.33888759613530256,
+      "rms_amplitude": 2.9926615295815413e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3444431304981764,
+      "rms_amplitude": 2.2395539427578494e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3499986648610502,
+      "rms_amplitude": 1.3479238146008128e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.355554199223924,
+      "rms_amplitude": 2.185325385972595e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3611097335867978,
+      "rms_amplitude": 2.7022248762385823e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.36666526794967164,
+      "rms_amplitude": 2.077688471495808e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.37222080231254545,
+      "rms_amplitude": 1.2787892212410939e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.37777633667541927,
+      "rms_amplitude": 1.985772160740792e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3833318710382931,
+      "rms_amplitude": 2.449468584800501e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3888874054011669,
+      "rms_amplitude": 1.8524657165316163e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3944429397640407,
+      "rms_amplitude": 1.07367111782403e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3999984741269145,
+      "rms_amplitude": 1.847322184360268e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.40555400848978834,
+      "rms_amplitude": 2.3634743824839353e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.41110954285266216,
+      "rms_amplitude": 1.8481586268630986e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "sinc",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.4166650772155359,
+      "rms_amplitude": 1.1279152182582275e-06
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.0,
+      "rms_amplitude": 0.30031734469356525
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.005555534362873813,
+      "rms_amplitude": 0.12602203326858996
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.011111068725747625,
+      "rms_amplitude": 0.0662966641205829
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.01666660308862144,
+      "rms_amplitude": 0.03929425026785838
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.02222213745149525,
+      "rms_amplitude": 0.038384435018282564
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.027777671814369062,
+      "rms_amplitude": 0.03265981681309908
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.03333320617724288,
+      "rms_amplitude": 0.031157752230356755
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.038888740540116686,
+      "rms_amplitude": 0.027440797067000842
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.0444442749029905,
+      "rms_amplitude": 0.02731503450533228
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.049999809265864316,
+      "rms_amplitude": 0.0257979812751646
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.055555343628738124,
+      "rms_amplitude": 0.023709523719746113
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.06111087799161194,
+      "rms_amplitude": 0.022238569196526264
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.06666641235448575,
+      "rms_amplitude": 0.021022805895184123
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.07222194671735957,
+      "rms_amplitude": 0.020128161231325985
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.07777748108023337,
+      "rms_amplitude": 0.020215332316897268
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.08333301544310719,
+      "rms_amplitude": 0.018407972167487775
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.088888549805981,
+      "rms_amplitude": 0.017232678295130872
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.09444408416885482,
+      "rms_amplitude": 0.01692144661769406
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.09999961853172863,
+      "rms_amplitude": 0.016149971751544562
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.10555515289460243,
+      "rms_amplitude": 0.006494849152922564
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.11111068725747625,
+      "rms_amplitude": 0.003389260149480668
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.11666622162035006,
+      "rms_amplitude": 0.002315792449447841
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.12222175598322388,
+      "rms_amplitude": 0.0019612258998340155
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1277772903460977,
+      "rms_amplitude": 0.0017207377871760543
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1333328247089715,
+      "rms_amplitude": 0.001505262033033583
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.13888835907184532,
+      "rms_amplitude": 0.001410607937535213
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.14444389343471914,
+      "rms_amplitude": 0.001323458288609905
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.14999942779759293,
+      "rms_amplitude": 0.0012097866969338314
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.15555496216046674,
+      "rms_amplitude": 0.0011126619461812061
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.16111049652334056,
+      "rms_amplitude": 0.00103441269530712
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.16666603088621437,
+      "rms_amplitude": 0.0009457238500273731
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1722215652490882,
+      "rms_amplitude": 0.0008856501704251029
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.177777099611962,
+      "rms_amplitude": 0.0008426196106040859
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.18333263397483582,
+      "rms_amplitude": 0.000813403044428712
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.18888816833770963,
+      "rms_amplitude": 0.0007562755021079759
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.19444370270058345,
+      "rms_amplitude": 0.0006989830555021206
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.19999923706345726,
+      "rms_amplitude": 0.0006447616991851494
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.20555477142633108,
+      "rms_amplitude": 0.00060430805872384
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.21111030578920487,
+      "rms_amplitude": 0.0005965402229615979
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.21666584015207868,
+      "rms_amplitude": 0.0005227386990516804
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2222213745149525,
+      "rms_amplitude": 0.00047215946071325877
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2277769088778263,
+      "rms_amplitude": 0.00040615190214165814
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.23333244324070013,
+      "rms_amplitude": 0.0003457467566089835
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.23888797760357394,
+      "rms_amplitude": 0.0002949694807306619
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.24444351196644776,
+      "rms_amplitude": 0.0002487159882923656
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.24999904632932157,
+      "rms_amplitude": 0.0002107258768429054
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2555545806921954,
+      "rms_amplitude": 0.00018100148280855043
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2611101150550692,
+      "rms_amplitude": 0.00014594845643369167
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.266665649417943,
+      "rms_amplitude": 0.00012605489108316
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.27222118378081683,
+      "rms_amplitude": 0.0001115900116660451
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.27777671814369065,
+      "rms_amplitude": 9.618202407647455e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.28333225250656446,
+      "rms_amplitude": 8.170518785792547e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2888877868694383,
+      "rms_amplitude": 7.152513720729504e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2944433212323121,
+      "rms_amplitude": 6.380419147818867e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.29999885559518585,
+      "rms_amplitude": 5.78069299906655e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.30555438995805967,
+      "rms_amplitude": 5.1489887681357566e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3111099243209335,
+      "rms_amplitude": 4.687308586696881e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3166654586838073,
+      "rms_amplitude": 4.454779252328511e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3222209930466811,
+      "rms_amplitude": 4.134083834139939e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.32777652740955493,
+      "rms_amplitude": 3.639128035233068e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.33333206177242874,
+      "rms_amplitude": 3.399879560728872e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.33888759613530256,
+      "rms_amplitude": 3.148547477968375e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3444431304981764,
+      "rms_amplitude": 2.9126030543156632e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3499986648610502,
+      "rms_amplitude": 2.6955264248117303e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.355554199223924,
+      "rms_amplitude": 2.5051151264821928e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3611097335867978,
+      "rms_amplitude": 2.283442571965289e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.36666526794967164,
+      "rms_amplitude": 2.1035515075891018e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.37222080231254545,
+      "rms_amplitude": 1.9843196532559036e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.37777633667541927,
+      "rms_amplitude": 1.8332316509904186e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3833318710382931,
+      "rms_amplitude": 1.6843655156988053e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3888874054011669,
+      "rms_amplitude": 1.5596086676256312e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3944429397640407,
+      "rms_amplitude": 1.5094544595181707e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3999984741269145,
+      "rms_amplitude": 1.4406741118546777e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.40555400848978834,
+      "rms_amplitude": 1.3862368784955168e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.41110954285266216,
+      "rms_amplitude": 1.3963942642218888e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "legacy",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.4166650772155359,
+      "rms_amplitude": 1.4057209783483226e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.0,
+      "rms_amplitude": 0.286849731887192
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.005555534362873813,
+      "rms_amplitude": 0.12058307401777575
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.011111068725747625,
+      "rms_amplitude": 0.0633285763047687
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.01666660308862144,
+      "rms_amplitude": 0.03757175104647009
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.02222213745149525,
+      "rms_amplitude": 0.03664426148169467
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.027777671814369062,
+      "rms_amplitude": 0.03122286682556342
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.03333320617724288,
+      "rms_amplitude": 0.02978257089437111
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.038888740540116686,
+      "rms_amplitude": 0.026141986188233234
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.0444442749029905,
+      "rms_amplitude": 0.02597827693253884
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.049999809265864316,
+      "rms_amplitude": 0.024458116840966833
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.055555343628738124,
+      "rms_amplitude": 0.022363367300131165
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.06111087799161194,
+      "rms_amplitude": 0.020852645108178178
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.06666641235448575,
+      "rms_amplitude": 0.019555870562633585
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.07222194671735957,
+      "rms_amplitude": 0.018556850105939614
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.07777748108023337,
+      "rms_amplitude": 0.018414205287826373
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.08333301544310719,
+      "rms_amplitude": 0.016462957179854083
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.088888549805981,
+      "rms_amplitude": 0.015010909116739345
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.09444408416885482,
+      "rms_amplitude": 0.014334692503846712
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.09999961853172863,
+      "rms_amplitude": 0.013488488162783767
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.10555515289460243,
+      "rms_amplitude": 0.006883487597973808
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.11111068725747625,
+      "rms_amplitude": 0.004021919624180584
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.11666622162035006,
+      "rms_amplitude": 0.003059588384467691
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.12222175598322388,
+      "rms_amplitude": 0.0026210881249292047
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1277772903460977,
+      "rms_amplitude": 0.0022016744854712095
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1333328247089715,
+      "rms_amplitude": 0.0018059588973090607
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.13888835907184532,
+      "rms_amplitude": 0.001640528292031725
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.14444389343471914,
+      "rms_amplitude": 0.001473355248648033
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.14999942779759293,
+      "rms_amplitude": 0.0012950470678432908
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.15555496216046674,
+      "rms_amplitude": 0.001134489800580948
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.16111049652334056,
+      "rms_amplitude": 0.001021718685511868
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.16666603088621437,
+      "rms_amplitude": 0.000908998581884679
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.1722215652490882,
+      "rms_amplitude": 0.0008202084351271245
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.177777099611962,
+      "rms_amplitude": 0.0007467526624263916
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.18333263397483582,
+      "rms_amplitude": 0.0006942263454033905
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.18888816833770963,
+      "rms_amplitude": 0.0006198277372077415
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.19444370270058345,
+      "rms_amplitude": 0.0005475673635062145
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.19999923706345726,
+      "rms_amplitude": 0.00047528835783300317
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.20555477142633108,
+      "rms_amplitude": 0.00042473827596319996
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.21111030578920487,
+      "rms_amplitude": 0.0004024535216572537
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.21666584015207868,
+      "rms_amplitude": 0.0003373386854295425
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2222213745149525,
+      "rms_amplitude": 0.0002916799739393687
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2277769088778263,
+      "rms_amplitude": 0.0002367855755589034
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.23333244324070013,
+      "rms_amplitude": 0.00019848030090401176
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.23888797760357394,
+      "rms_amplitude": 0.00017360793557712366
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.24444351196644776,
+      "rms_amplitude": 0.00014995519489325045
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.24999904632932157,
+      "rms_amplitude": 0.00012864823442129602
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2555545806921954,
+      "rms_amplitude": 0.00010776296066542383
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2611101150550692,
+      "rms_amplitude": 9.092053755589341e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.266665649417943,
+      "rms_amplitude": 8.056592234889802e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.27222118378081683,
+      "rms_amplitude": 7.141415939079481e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.27777671814369065,
+      "rms_amplitude": 6.189319556833156e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.28333225250656446,
+      "rms_amplitude": 5.436229316466777e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2888877868694383,
+      "rms_amplitude": 5.069875989032373e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.2944433212323121,
+      "rms_amplitude": 4.716433303984928e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.29999885559518585,
+      "rms_amplitude": 4.371941738650734e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.30555438995805967,
+      "rms_amplitude": 4.029423763933453e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3111099243209335,
+      "rms_amplitude": 3.7874841417702376e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3166654586838073,
+      "rms_amplitude": 3.593136946256427e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3222209930466811,
+      "rms_amplitude": 3.269999808758275e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.32777652740955493,
+      "rms_amplitude": 2.8613177460383186e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.33333206177242874,
+      "rms_amplitude": 2.720926324431289e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.33888759613530256,
+      "rms_amplitude": 2.6002039919952167e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3444431304981764,
+      "rms_amplitude": 2.4377597198074084e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3499986648610502,
+      "rms_amplitude": 2.2675886256503073e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.355554199223924,
+      "rms_amplitude": 2.1874490548231356e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3611097335867978,
+      "rms_amplitude": 2.0855434176767306e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.36666526794967164,
+      "rms_amplitude": 2.016804396579533e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.37222080231254545,
+      "rms_amplitude": 1.9448278653494828e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.37777633667541927,
+      "rms_amplitude": 1.871873475023624e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3833318710382931,
+      "rms_amplitude": 1.7959408773042584e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3888874054011669,
+      "rms_amplitude": 1.7185133886751748e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3944429397640407,
+      "rms_amplitude": 1.5947482773266037e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.3999984741269145,
+      "rms_amplitude": 1.5764366795809478e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.40555400848978834,
+      "rms_amplitude": 1.5563602860551678e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.41110954285266216,
+      "rms_amplitude": 1.5376139205644827e-05
+    },
+    {
+      "subject_id": "IXI030-Guys-0708-T1",
+      "condition": "with_gap",
+      "method": "matched",
+      "nyquist_cycles_mm": 0.10416626930388398,
+      "frequency_cycles_mm": 0.4166650772155359,
+      "rms_amplitude": 1.575586574319665e-05
+    }
+  ]
+}

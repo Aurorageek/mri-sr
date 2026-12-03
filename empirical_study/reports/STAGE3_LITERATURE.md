@@ -22,8 +22,15 @@ estimated using ESPRESO and resample at the separate slice spacing.
 Their experiments use SLR simulation and a WDSR-B residual backbone with
 pixel shuffle, followed by two-plane inference and averaging. The
 SMORE4 release notes document the switch to scratch training and WDSR.
+The v4.0.1 training entry imports WDSR, receives the slice separation from
+the parsed acquisition and defaults to the RF-pulse SLR kernel. Its
+package metadata pins separate resize and degrade repositories. The
+local Gaussian and coordinate-Sinc simulator is independently
+implemented with the existing SciPy environment.
 [Slice Gap paper, §2](https://pmc.ncbi.nlm.nih.gov/articles/PMC11613142/) ·
-[SMORE4 release and source](https://gitlab.com/iacl/smore/-/tags/v4.0.1)
+[SMORE4 release](https://gitlab.com/iacl/smore/-/tags/v4.0.1) ·
+[Pinned training source](https://gitlab.com/iacl/smore/-/blob/v4.0.1/smore/train.py) ·
+[Pinned dependencies](https://gitlab.com/iacl/smore/-/blob/v4.0.1/setup.py)
 
 ## Pushing the Limits · 2024
 
@@ -41,13 +48,18 @@ anisotropic input. FOV-aware resampling models the physical sampling
 geometry and allows the final grid to honor fractional scale.
 The WDSR path first uses pixel shuffle by the ceiling of the requested
 factor, then reduces to the fractional factor with a second resampler.
+The released WDSR source uses 4× expansion, a linear bottleneck of
+0.8× the base width and an interpolated skip. The WDSR-B author source
+uses 6× expansion. Stage 3 follows the latter block width to match
+EDSR's convolution budget with eight 64-channel blocks, while holding
+the local Sinc grid and image skip constant.
 The paper's ablations found interactions between components and weak
 single-component gains in some settings. Its public README also describes
 using a Gaussian when a relative slice thickness is supplied. [ECLARE
 paper, §3.2–3.4 and §4.2](https://pmc.ncbi.nlm.nih.gov/articles/PMC12959970/) ·
 [ECLARE workflow](https://github.com/sremedios/ECLARE/blob/main/eclare/eclare.py) ·
 [ESPRESO source](https://github.com/sremedios/ECLARE/blob/main/eclare/espreso.py) ·
-[Model sources](https://github.com/sremedios/ECLARE/tree/main/eclare/models)
+[Released WDSR model](https://github.com/sremedios/ECLARE/blob/main/eclare/models/wdsr.py)
 
 ## Local comparison
 

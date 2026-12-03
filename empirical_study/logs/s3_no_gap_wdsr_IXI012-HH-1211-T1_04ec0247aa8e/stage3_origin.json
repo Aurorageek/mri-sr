@@ -1,0 +1,14 @@
+{
+  "run_id": "s3_no_gap_wdsr_IXI012-HH-1211-T1_04ec0247aa8e",
+  "subject_id": "IXI012-HH-1211-T1",
+  "condition": "no_gap",
+  "method": "wdsr",
+  "config_id": "rq1_04ec0247aa8e",
+  "g_sha256": "e96a0ff8c0da018ca380467a06dda3cd422763b6a6475902ada570e319910a02",
+  "lr_sha256": "53cff7352f4f97feb362a31804bd681c2bf74e515fdf32dd1611bc57cdd52a55",
+  "seed": 81535,
+  "steps": 2000,
+  "code_commit": "fcb9ae1f068712b7af9616ec2b0da8a8fd7aa0f8",
+  "parameter_count": 593497,
+  "conv_macs_per_pixel": 589440
+}
