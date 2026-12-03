@@ -80,7 +80,7 @@ def assert_g_path(path: str | Path) -> Path:
     or of an old Gaussian/Box Sinc image.
     """
     p = Path(path)
-    if not p.name.endswith((LR_GLOB_SUFFIX, "_sinc_r4_paper.nii.gz")):
+    if not p.name.endswith((LR_GLOB_SUFFIX, "_sinc_r4_paper.nii.gz", "_sinc_psf.nii.gz")):
         raise ValueError(
             f"Refusing to use non-RQ1 input {p.name!r}; expected *{LR_GLOB_SUFFIX}"
         )
@@ -239,23 +239,19 @@ def prepare_lr(subject: str, r: float = 2.0, overwrite: bool = False) -> dict:
 # ---------------------------------------------------------------------------
 def build_model(cfg: dict, device: torch.device) -> EDSR:
     m = cfg["model"]
-    return EDSR(
-        n_resblocks=int(m["n_resblocks"]),
-        n_feats=int(m["n_feats"]),
-        res_scale=float(m["res_scale"]),
-        n_channels=int(m["n_channels"]),
-    ).to(device)
+    options = dict(n_resblocks=int(m.get("n_resblocks", 8)), n_feats=int(m.get("n_feats", 64)),
+                   res_scale=float(m.get("res_scale", 0.1)), n_channels=int(m.get("n_channels", 1)))
+    if m.get("name") == "WDSR-B-inspired":
+        from src.wdsr import build_wdsr
+
+        return build_wdsr(**options, expansion=m["expansion"], bottleneck=m["bottleneck"]).to(device)
+    return EDSR(**options).to(device)
 
 
 def load_checkpoint(path: str | Path, device: torch.device) -> tuple[EDSR, dict]:
     ck = torch.load(path, map_location="cpu", weights_only=True)
     m = ck.get("config", {}).get("model", {})
-    model = EDSR(
-        n_resblocks=int(m.get("n_resblocks", 8)),
-        n_feats=int(m.get("n_feats", 64)),
-        res_scale=float(m.get("res_scale", 0.1)),
-        n_channels=int(m.get("n_channels", 1)),
-    ).to(device)
+    model = build_model({"model": m}, device)
     model.load_state_dict(ck["model_state_dict"])
     model.eval()
     return model, ck
@@ -282,9 +278,10 @@ def infer_volume(model: EDSR, g: np.ndarray, device: torch.device,
     return out
 
 
-def load_and_normalize_g(subject: str, scale: int = 2) -> tuple[np.ndarray, float, np.ndarray]:
+def load_and_normalize_g(subject: str, scale: int = 2, input_path: Path | None = None
+                         ) -> tuple[np.ndarray, float, np.ndarray]:
     """Return (raw g, scale, affine). Uses the LR image only."""
-    p = assert_g_path(g_path_for(subject, scale))
+    p = assert_g_path(input_path if input_path is not None else g_path_for(subject, scale))
     vol = load_mri(p, canonical=True)
     g = vol.data.astype(np.float64)
     scale = _foreground_scale(g)
@@ -294,7 +291,7 @@ def load_and_normalize_g(subject: str, scale: int = 2) -> tuple[np.ndarray, floa
 # ---------------------------------------------------------------------------
 # Training
 # ---------------------------------------------------------------------------
-def _make_datasets(cfg: dict, g_path: Path, seed: int):
+def _make_datasets(cfg: dict, g_path: Path, seed: int, *, degrade_slice=None):
     t = cfg["training"]
     d = cfg["data"]
     g_path = assert_g_path(g_path)
@@ -309,6 +306,7 @@ def _make_datasets(cfg: dict, g_path: Path, seed: int):
         seed=seed,
         scale=scale,
         noise_sigma=0.0,
+        degrade_slice=degrade_slice,
     )
     train_ds = SMOREDataset(g_path, mode="train", **common)
     val_ds = SMOREDataset(g_path, mode="val", **common)
@@ -375,13 +373,15 @@ def train_self_supervised(
     auxiliary_loss=None,
     auxiliary_weight: float = 0.0,
     resumable: bool = False,
+    input_path: Path | None = None,
+    degrade_slice=None,
 ) -> dict:
     """Self-supervised training on the target/source g; never reads HR.
 
     ``init_checkpoint=None`` means random initialisation (source / scratch).
     ``init_checkpoint=path`` means fine-tuning from theta_A (adapted).
     """
-    g_path = assert_g_path(g_path_for(subject, int(cfg["data"]["r"])))
+    g_path = assert_g_path(input_path if input_path is not None else g_path_for(subject, int(cfg["data"]["r"])))
     splits = split_lists(cfg)
     if max_steps < 1 or role not in ("source", "adapted", "scratch"):
         raise ValueError("A valid training role and a positive step budget are required")
@@ -418,7 +418,8 @@ def train_self_supervised(
         "fingerprint": fingerprint,
     })
 
-    train_ds, val_ds, scale = _make_datasets(cfg, g_path, seed)
+    data_options = {"degrade_slice": degrade_slice} if degrade_slice is not None else {}
+    train_ds, val_ds, scale = _make_datasets(cfg, g_path, seed, **data_options)
     train_loader = torch.utils.data.DataLoader(
         train_ds, batch_size=int(t["batch_size"]), shuffle=True,
         num_workers=int(t["num_workers"]), drop_last=True,
@@ -643,12 +644,13 @@ def reconstruction_path(subject: str, method: str, run_id: str) -> Path:
 
 
 def measured_inference(*, run_id: str, method: str, subject: str, checkpoint: Path,
-                       device: torch.device, cfg: dict, checkpoint_role: str | None = None) -> dict:
+                       device: torch.device, cfg: dict, checkpoint_role: str | None = None,
+                       input_path: Path | None = None) -> dict:
     """Reconstruct from g alone and record the exact checkpoint and weights."""
     import nibabel as nib
 
     scale_factor = int(cfg["data"]["r"])
-    g_path = assert_g_path(g_path_for(subject, scale_factor))
+    g_path = assert_g_path(input_path if input_path is not None else g_path_for(subject, scale_factor))
     model, ck = load_checkpoint(checkpoint, device)
     if method == "frozen":
         if ck["role"] != "source" or ck["subject"] != split_lists(cfg)["source"][0]:
@@ -661,7 +663,7 @@ def measured_inference(*, run_id: str, method: str, subject: str, checkpoint: Pa
     before = model_sha256(model)
     if before != state_dict_sha256(ck["model_state_dict"]):
         raise RuntimeError("Loaded weights differ from checkpoint weights")
-    g, scale, affine = load_and_normalize_g(subject, scale_factor)
+    g, scale, affine = load_and_normalize_g(subject, scale_factor, input_path=input_path)
     g_norm = (g / scale).astype(np.float32)
     if device.type == "cuda":
         torch.cuda.synchronize(device)

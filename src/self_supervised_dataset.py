@@ -71,6 +71,7 @@ class SMOREDataset(Dataset):
         seed: int = 0,
         scale: float | None = None,
         noise_sigma: float = 0.0,
+        degrade_slice=None,
     ):
         if patch_size <= 0 or patch_size % 2 != 0:
             raise ValueError(f"patch_size 必须是正偶数，得到 {patch_size}")
@@ -87,6 +88,8 @@ class SMOREDataset(Dataset):
         # 支持单一滤波器（str）或多退化（list），训练样本在多个退化间随机采样
         self.filter_names = [filter_name] if isinstance(filter_name, str) else list(filter_name)
         self.multi = len(self.filter_names) > 1
+        if degrade_slice is not None and self.multi:
+            raise ValueError("A physical slice operator requires a single training recipe")
         self.patch_size = patch_size
         self.patches_per_slice = patches_per_slice
         self.scale = scale if scale is not None else _foreground_scale(g)
@@ -113,7 +116,10 @@ class SMOREDataset(Dataset):
             slc = g_norm[i, :, :]  # (A, S)
             self.targets.append(slc.astype(np.float32))
             for f in self.filter_names:
-                blurred = lowpass_along_axis(slc, axis=0, r=self.r, filter_name=f)
+                blurred = (lowpass_along_axis(slc, axis=0, r=self.r, filter_name=f)
+                           if degrade_slice is None else degrade_slice(slc))
+                if blurred.shape != slc.shape:
+                    raise ValueError("Self-supervised input and target grids differ")
                 self.inputs_by_filter[f].append(blurred.astype(np.float32))
 
         self._rng = np.random.default_rng(seed)

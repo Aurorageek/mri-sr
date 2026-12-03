@@ -1,0 +1,24 @@
+spacing_factor: 4
+conditions:
+  no_gap: 1.0
+  with_gap: 0.75
+acquisition:
+  psf: gaussian
+  filtering_boundary: reflect
+  sampling: centered_natural_cubic
+  interpolation: mirror_extended_coordinate_sinc
+networks:
+  wdsr:
+    name: WDSR-B-inspired
+    n_resblocks: 8
+    n_feats: 64
+    expansion: 6
+    bottleneck: 51
+    res_scale: 0.1
+    n_channels: 1
+pilot_subjects: [IXI012-HH-1211-T1]
+max_gpu_fits: 60
+spectral:
+  axis: 0
+  reference_band: frequencies_above_observation_nyquist
+  tukey_alpha: 0.25

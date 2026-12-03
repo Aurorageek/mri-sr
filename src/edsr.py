@@ -44,12 +44,14 @@ class EDSR(nn.Module):
         n_feats: int = 64,
         res_scale: float = 0.1,
         n_channels: int = 1,
+        *,
+        block_factory=ResBlock,
     ):
         super().__init__()
         self.n_feats = n_feats
         self.head = nn.Conv2d(n_channels, n_feats, 3, padding=1, bias=True)
         self.body = nn.Sequential(
-            *[ResBlock(n_feats, res_scale) for _ in range(n_resblocks)]
+            *[block_factory(n_feats, res_scale) for _ in range(n_resblocks)]
         )
         self.tail = nn.Conv2d(n_feats, n_channels, 3, padding=1, bias=True)
 
