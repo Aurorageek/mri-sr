@@ -1,0 +1,554 @@
+{
+  "baseline_commit": "484bb723803166364942b0f922d9a004dbbee10c",
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261205,
+  "cohort_private_sha256": "2a0735ed5344902d0c505ae8577d52b0f8fbe3b61e954cdb911ce0117823f64d",
+  "conditions": {
+    "no_gap/legacy": {
+      "config": "rq1_fd08ddcf8039",
+      "questions": [
+        "RQ4"
+      ]
+    },
+    "no_gap/matched": {
+      "config": "rq1_e1443c376dcf",
+      "questions": [
+        "RQ4",
+        "RQ5"
+      ]
+    },
+    "no_gap/sinc": {
+      "config": "rq1_2450dfadb5a3",
+      "questions": [
+        "RQ4",
+        "RQ5"
+      ]
+    },
+    "no_gap/wdsr": {
+      "config": "rq1_04ec0247aa8e",
+      "questions": [
+        "RQ5"
+      ]
+    },
+    "r2/adapted": {
+      "config": "rq1_6c0e71d80105",
+      "questions": [
+        "RQ1",
+        "RQ2",
+        "RQ3"
+      ]
+    },
+    "r2/fourier": {
+      "config": "rq1_e9aba006af2a",
+      "questions": [
+        "RQ3"
+      ]
+    },
+    "r2/frozen": {
+      "config": "rq1_6c0e71d80105",
+      "questions": [
+        "RQ1",
+        "RQ2"
+      ]
+    },
+    "r2/scratch": {
+      "config": "rq1_6c0e71d80105",
+      "questions": [
+        "RQ1",
+        "RQ2"
+      ]
+    },
+    "r2/sinc": {
+      "config": "rq1_6c0e71d80105",
+      "questions": [
+        "RQ1",
+        "RQ2"
+      ]
+    },
+    "r2/wavelet": {
+      "config": "rq1_e9aba006af2a",
+      "questions": [
+        "RQ3"
+      ]
+    },
+    "r4/adapted": {
+      "config": "rq1_2eb59e4cf012",
+      "questions": [
+        "RQ2"
+      ]
+    },
+    "r4/frozen": {
+      "config": "rq1_2eb59e4cf012",
+      "questions": [
+        "RQ2"
+      ]
+    },
+    "r4/scratch": {
+      "config": "rq1_2eb59e4cf012",
+      "questions": [
+        "RQ2"
+      ]
+    },
+    "r4/sinc": {
+      "config": "rq1_2eb59e4cf012",
+      "questions": [
+        "RQ2"
+      ]
+    },
+    "with_gap/legacy": {
+      "config": "rq1_8061f850b5c1",
+      "questions": [
+        "RQ4"
+      ]
+    },
+    "with_gap/matched": {
+      "config": "rq1_8b395647be7e",
+      "questions": [
+        "RQ4",
+        "RQ5"
+      ]
+    },
+    "with_gap/sinc": {
+      "config": "rq1_e4b83f0e1e73",
+      "questions": [
+        "RQ4",
+        "RQ5"
+      ]
+    },
+    "with_gap/wdsr": {
+      "config": "rq1_673282bcca85",
+      "questions": [
+        "RQ5"
+      ]
+    }
+  },
+  "configuration_sha256": {
+    "rq1.yaml": "6fa1299a9663b73781a6d68448c01b41d9f4f194d6e20ffbba215444a39e99ea",
+    "rq1_frozen.json": "fe338452f6548c70d2063a068e1b5a16efb00c7b79008e23b3aebb159855ad8e",
+    "rq2.yaml": "a1652fa64f7e0e4048621fee458ce8a2f15c49e076b1156cebf8e971d1115031",
+    "rq2_frozen.json": "be12d0a674817a45c809ec020d1698abe3dd49ab9478ba46bf403eab745bb7d3",
+    "rq3.yaml": "11b4e17d61ee608fa20ad58063cc5a8d6a2b94ecb7490a68f0b40485d9c1565a",
+    "rq3_frozen.json": "b6f88f32a2a8648156ddbf327882f9e4330bdec553029855f4a9b14f30f42880",
+    "stage3.yaml": "603fce02af480ce457392c2f9141201dc541174d6ba299cf428f6d1b4ec9ece4",
+    "stage3_frozen.json": "388bd99a6314673312cc359aad156fe0e97e8d642f82c71b0bee4b6de50db9d9",
+    "subject_split.yaml": "26b2999ecc3b2a80bc8b442518bc00a2df8d82b8da76a62d221679693a6bf201"
+  },
+  "contrasts": [
+    [
+      "RQ1",
+      "r2_adapted_frozen",
+      [
+        [
+          "r2",
+          "adapted",
+          1
+        ],
+        [
+          "r2",
+          "frozen",
+          -1
+        ]
+      ],
+      true
+    ],
+    [
+      "RQ1",
+      "r2_adapted_scratch",
+      [
+        [
+          "r2",
+          "adapted",
+          1
+        ],
+        [
+          "r2",
+          "scratch",
+          -1
+        ]
+      ],
+      true
+    ],
+    [
+      "RQ1",
+      "r2_scratch_sinc",
+      [
+        [
+          "r2",
+          "scratch",
+          1
+        ],
+        [
+          "r2",
+          "sinc",
+          -1
+        ]
+      ],
+      false
+    ],
+    [
+      "RQ1",
+      "r2_frozen_sinc",
+      [
+        [
+          "r2",
+          "frozen",
+          1
+        ],
+        [
+          "r2",
+          "sinc",
+          -1
+        ]
+      ],
+      false
+    ],
+    [
+      "RQ2",
+      "scale_interaction",
+      [
+        [
+          "r4",
+          "adapted",
+          1
+        ],
+        [
+          "r4",
+          "frozen",
+          -1
+        ],
+        [
+          "r2",
+          "adapted",
+          -1
+        ],
+        [
+          "r2",
+          "frozen",
+          1
+        ]
+      ],
+      true
+    ],
+    [
+      "RQ2",
+      "r4_adapted_frozen",
+      [
+        [
+          "r4",
+          "adapted",
+          1
+        ],
+        [
+          "r4",
+          "frozen",
+          -1
+        ]
+      ],
+      false
+    ],
+    [
+      "RQ2",
+      "r4_adapted_scratch",
+      [
+        [
+          "r4",
+          "adapted",
+          1
+        ],
+        [
+          "r4",
+          "scratch",
+          -1
+        ]
+      ],
+      false
+    ],
+    [
+      "RQ2",
+      "r4_scratch_sinc",
+      [
+        [
+          "r4",
+          "scratch",
+          1
+        ],
+        [
+          "r4",
+          "sinc",
+          -1
+        ]
+      ],
+      false
+    ],
+    [
+      "RQ2",
+      "r4_frozen_sinc",
+      [
+        [
+          "r4",
+          "frozen",
+          1
+        ],
+        [
+          "r4",
+          "sinc",
+          -1
+        ]
+      ],
+      false
+    ],
+    [
+      "RQ3",
+      "haar_l1",
+      [
+        [
+          "r2",
+          "wavelet",
+          1
+        ],
+        [
+          "r2",
+          "adapted",
+          -1
+        ]
+      ],
+      true
+    ],
+    [
+      "RQ3",
+      "fourier_l1",
+      [
+        [
+          "r2",
+          "fourier",
+          1
+        ],
+        [
+          "r2",
+          "adapted",
+          -1
+        ]
+      ],
+      true
+    ],
+    [
+      "RQ4",
+      "no_gap_matched_legacy",
+      [
+        [
+          "no_gap",
+          "matched",
+          1
+        ],
+        [
+          "no_gap",
+          "legacy",
+          -1
+        ]
+      ],
+      true
+    ],
+    [
+      "RQ4",
+      "with_gap_matched_legacy",
+      [
+        [
+          "with_gap",
+          "matched",
+          1
+        ],
+        [
+          "with_gap",
+          "legacy",
+          -1
+        ]
+      ],
+      true
+    ],
+    [
+      "RQ4",
+      "gap_interaction",
+      [
+        [
+          "with_gap",
+          "matched",
+          1
+        ],
+        [
+          "with_gap",
+          "legacy",
+          -1
+        ],
+        [
+          "no_gap",
+          "matched",
+          -1
+        ],
+        [
+          "no_gap",
+          "legacy",
+          1
+        ]
+      ],
+      true
+    ],
+    [
+      "RQ4",
+      "no_gap_matched_sinc",
+      [
+        [
+          "no_gap",
+          "matched",
+          1
+        ],
+        [
+          "no_gap",
+          "sinc",
+          -1
+        ]
+      ],
+      false
+    ],
+    [
+      "RQ4",
+      "no_gap_legacy_sinc",
+      [
+        [
+          "no_gap",
+          "legacy",
+          1
+        ],
+        [
+          "no_gap",
+          "sinc",
+          -1
+        ]
+      ],
+      false
+    ],
+    [
+      "RQ4",
+      "with_gap_matched_sinc",
+      [
+        [
+          "with_gap",
+          "matched",
+          1
+        ],
+        [
+          "with_gap",
+          "sinc",
+          -1
+        ]
+      ],
+      false
+    ],
+    [
+      "RQ4",
+      "with_gap_legacy_sinc",
+      [
+        [
+          "with_gap",
+          "legacy",
+          1
+        ],
+        [
+          "with_gap",
+          "sinc",
+          -1
+        ]
+      ],
+      false
+    ],
+    [
+      "RQ5",
+      "no_gap_wdsr_edsr",
+      [
+        [
+          "no_gap",
+          "wdsr",
+          1
+        ],
+        [
+          "no_gap",
+          "matched",
+          -1
+        ]
+      ],
+      true
+    ],
+    [
+      "RQ5",
+      "with_gap_wdsr_edsr",
+      [
+        [
+          "with_gap",
+          "wdsr",
+          1
+        ],
+        [
+          "with_gap",
+          "matched",
+          -1
+        ]
+      ],
+      true
+    ]
+  ],
+  "historical_results_sha256": {
+    "RQ1_experiment_registry.csv": "f87e81a109a3210761f24f378f5a4c80eebc3539ca0d85ad2561acf4d3066caf",
+    "RQ1_per_subject.csv": "8d152afddc67cb44d97f8c58fdf627e02d34f267a91046c63e4dd75ae9a25ee6",
+    "RQ2_per_subject.csv": "ccbe085e094e4c92cae7f26833579cad61c36975cf580e3f93d50ec23129f1d2",
+    "RQ3_per_subject.csv": "83bc59fe92700353cc97e3b9b798963e8498ded7ab8f5d9ef68057f4c6886a29",
+    "RQ4_per_subject.csv": "5a811b602f663198172fb2e8fdae6cce63aef85098da9ae22f6d4ae697dd4934",
+    "RQ5_per_subject.csv": "ec156ec010b3857aceb37cf9982f04646f8a242511195df6ebb3803be0bca368",
+    "frequency_metrics.csv": "dce550f2fe63dc40caa104d72fed15f5d04c99698256b5b976a7dce54335872b",
+    "stage2_experiment_registry.csv": "c21ce1b27ebcadb1510e0df51b5ff1099af3c241fda892b5921ea09c60d6420e",
+    "stage3_experiment_registry.csv": "ced731ddec59e25f0834c59e50a230877ea706669bc935de9b0ba57bf1c62e76"
+  },
+  "manifest_sha256": "673f5ac85477eb1e843757eb2dec086c3246113403dc7da5fb9e4ce7aefe20c3",
+  "multiplicity": "Holm across the ten new-cohort primary PSNR contrasts",
+  "report_metrics": [
+    "psnr",
+    "ssim",
+    "hfen",
+    "hf_complex_error",
+    "hf_energy_relative_error"
+  ],
+  "selection_seed": 20261203,
+  "source_checkpoint_sha256": {
+    "r2": "4be5fd42c2315ea40c0271d54bdfdf6481b68986ebf794a70f4eb79839cc1105",
+    "r4": "860fd4a75b03a7893e4dabe95d16f5e8701a42681eabd49cddab79f47ad630c4"
+  },
+  "stage_code_sha256": {
+    "empirical_study/scripts/analyze_frequency.py": "08eadc0ba5c82e5d5b57f15e0bbe3d76ca84fb1cf89bd2e901d1b816891142bb",
+    "empirical_study/scripts/eval_rq1.py": "5a511c19296436e04cd71ecf0d743df3be135feee87369889f8074500219f905",
+    "empirical_study/scripts/frequency_losses.py": "5d382a42b548f2d3fe4c4938aaca07b4c7abf6ac3e5d7a1e52c28f7e45df9461",
+    "empirical_study/scripts/prepare_stage2.py": "9468688f74cd1dc621d2477d7e73b38f15163a6084b7a084e95f7e4948226f8b",
+    "empirical_study/scripts/prepare_stage3.py": "0dda082296a308235ade8466cb8f93881a4b223f0ce8a571b15054ba2ddb0cb4",
+    "empirical_study/scripts/prepare_stage4.py": "7c89d7e923f003af0fdae7da9867fe45bad7ba5bb8771fb0b5b30b012b9067b7",
+    "empirical_study/scripts/rq1_common.py": "789e3307c21bf03f787f2945d77de436f4eca83e7d7a5d8ddbadae4fdf8041ba",
+    "empirical_study/scripts/run_stage3.py": "c93d64100bf9654a2323eb433e9ace6e0a2b7f265531f912efc48a9e68b35a8b",
+    "empirical_study/scripts/run_stage4.py": "3a9f91b933af30ba8c53d5eb954ba5f7def9e5a3e62369077a005fa76d79bd0b",
+    "empirical_study/scripts/stage2_common.py": "5ac645ae8be93618cab6fbdce8e2b111d2914858cb1f1850419d360c6d33d412",
+    "empirical_study/scripts/stage4_plan.py": "c94b0aaa94f11a34baecc449d578f15fb60dcf1eab4a2e29370e249c8d84d9a8",
+    "src/acquisition.py": "77a51a888e0441b861c663d0ba52e28a90525cd246bf3e346ab78fe40d02d315",
+    "src/dataset.py": "78f8cfe478feffb20cc83a59237fa4759851aee6569d90cfa03b3842f73b8210",
+    "src/degradation.py": "1d380735dd110f4414b08596a871cc6b4be679271a39400c3abe9948a3af1ce1",
+    "src/edsr.py": "b4ccc05b183ab9786a94047d730d2ac3d4974406de08317b13ee62388a1ed7f4",
+    "src/metrics.py": "7e17560b4ba1b5dad672335117cf95b0afa6c654cbdd4bc6d7038ce9bf8cc84f",
+    "src/self_supervised_dataset.py": "4d3c7dbeff34f8927020ab97c96f1cc78c2b6e5bb64ed7630167ad790bfae067",
+    "src/wdsr.py": "a7916c7759d84136e4319988d12609997dce1d5c218dcea283051f3a34c53cc4"
+  },
+  "ties": {
+    "hf_complex_error": 1e-08,
+    "hf_energy_relative_error": 1e-08,
+    "hfen": 1e-08,
+    "psnr": 1e-06,
+    "ssim": 1e-08
+  },
+  "weights": {
+    "fourier": 2.0,
+    "wavelet": 0.05
+  }
+}

@@ -1,0 +1,5 @@
+matrix_id,metric,reason
+new/N14/with_gap/matched/-,target_training_time,System resume event after a prolonged suspension during the fit
+new/N14/with_gap/wdsr/-,target_training_time,Exclude the same participant from both arms of the fit-time comparison
+new/N20/no_gap/wdsr/-,target_training_time,Checkpoint replacement failed and required resuming from the last durable boundary
+new/N20/no_gap/matched/-,target_training_time,Exclude the same participant from both arms of the fit-time comparison

@@ -1,5 +1,23 @@
 # Empirical study status
 
+## Stage 4
+
+Complete. All 432 new validation evaluations and 48 additional source
+evaluations passed the final lineage audit. Stage 4 ran 288 main fits
+and 26 supplemental fits, including two source pretrains. The 24 shared
+Source A evaluations reuse the main validation runs. The development
+smoke checked all 18 method cells on an existing development subject.
+Two fit-time pairs are excluded because of workstation sleep and a
+recovered checkpoint I/O error. The accuracy comparisons use all 24
+new subjects.
+
+- [Stage 4 report](reports/STAGE4_REPORT.md)
+- [Source sensitivity report](reports/SOURCE_SENSITIVITY_REPORT.md)
+- [Final manuscript report](reports/EMPIRICAL_STUDY_FINAL_REPORT.md)
+- [Paired statistics](results/stage4_paired_statistics.csv)
+- [Run matrix](results/stage4_run_matrix.csv)
+- [Reproduction protocol](reports/STAGE4_PROTOCOL.md)
+
 ## Stage 3
 
 Stage 3 completed 54 GPU fits (six development, 48 formal) and 64
@@ -10,7 +28,7 @@ PSNR was +0.030 and −0.011 dB, respectively. WDSR used more fit time
 and GPU memory in both conditions.
 
 - [Stage 3 report](reports/STAGE3_REPORT.md)
-- [Final five-question report](reports/EMPIRICAL_STUDY_FINAL_REPORT.md)
+- [Archived Stage 1–3 report](reports/EMPIRICAL_STUDY_STAGE3_REPORT.md)
 - [Figure index](reports/STAGE3_FIGURES.md)
 - [Run registry](results/stage3_experiment_registry.csv)
 

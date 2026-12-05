@@ -1,5 +1,43 @@
 # MRI-SR empirical study
 
+## Stage 4
+
+Twenty-four new IXI-T1 participants independently validate the frozen
+Stage 1–3 settings. Compare their paired effects with the eight original
+participants and the combined description. A 12-target supplement
+changes the single-subject pretraining source and reuses the main
+validation controls.
+
+- [Frozen protocol and run commands](reports/STAGE4_PROTOCOL.md)
+- [Stage 4 report](reports/STAGE4_REPORT.md)
+- [Source sensitivity report](reports/SOURCE_SENSITIVITY_REPORT.md)
+- [Final manuscript report](reports/EMPIRICAL_STUDY_FINAL_REPORT.md)
+- [Subject manifest](results/stage4_subject_manifest.csv)
+- [Run matrix and status](results/stage4_run_matrix.csv)
+- [Per-subject metrics](results/stage4_subject_metrics.csv)
+- [Paired statistics](results/stage4_paired_statistics.csv)
+- [Figure index](reports/STAGE4_FIGURES.md)
+
+Use the `mri` Conda environment with the versions in
+[environment.json](results/environment.json). Keep the full IXI-T1
+archive and private filename map in `data/stage4/`. For a fresh rerun,
+provide both historical source checkpoints, their fit metadata and
+the prior acquisition manifests. Extract the 24 historical IXI-T1
+files into `data/raw/ixi/` before running cohort selection. Their
+numeric IDs are exactly the unique matches of `IXI[0-9]{3}` in the
+Markdown, YAML, JSON, CSV and Python patches through commit `484bb72`.
+This recreates the archived exclusion set and mirror-overlap check.
+Verify the selected hashes against the manifest and retain the private
+mapping locally. The supplement trains its additional sources locally.
+
+Reissue the same `run_stage4 --phase validation` or `--phase supplement`
+command after a recoverable failure. One process owns the matrix at a
+time. The `--subjects` option selects a sequential batch of aliases.
+Run `analyze_stage4`, `figures_stage4` and `report_stage4` in that order
+after execution. The `--partial` flag writes clearly labeled local
+interim results. Only the full report generator updates the manuscript
+and archives the Stage 3 version.
+
 ## Stage 3
 
 Stage 3 tests acquisition-model matching (RQ4) and a same-grid
@@ -8,7 +46,7 @@ WDSR-B-inspired backbone (RQ5) using the same IXI-T1 subjects.
 - [Literature audit](reports/STAGE3_LITERATURE.md)
 - [Stage 3 protocol](reports/STAGE3_PROTOCOL.md)
 - [Stage 3 report](reports/STAGE3_REPORT.md)
-- [Final RQ1–RQ5 report](reports/EMPIRICAL_STUDY_FINAL_REPORT.md)
+- [Archived Stage 1–3 report](reports/EMPIRICAL_STUDY_STAGE3_REPORT.md)
 - [Figure index](reports/STAGE3_FIGURES.md)
 - [Registry](results/stage3_experiment_registry.csv)
 

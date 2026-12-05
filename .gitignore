@@ -15,6 +15,13 @@ results/tensorboard/
 /empirical_study/logs/*/tensorboard/
 /empirical_study/figures/stage2/qualitative/
 /empirical_study/figures/stage3/qualitative/
+/empirical_study/figures/stage4/qualitative/
+/empirical_study/figures/stage4/partial/
+/empirical_study/logs/s4_*/
+/empirical_study/logs/stage3_evaluations/stage4_*.json
+/empirical_study/results/stage4_*_partial.csv
+/empirical_study/reports/STAGE4_REPORT_partial.md
+/empirical_study/reports/SOURCE_SENSITIVITY_REPORT_partial.md
 
 # 编辑器
 .vscode/

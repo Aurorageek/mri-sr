@@ -21,6 +21,14 @@ WDSR-B 组件对照。见 [Stage 3 报告](empirical_study/reports/STAGE3_REPORT
 [五个研究问题的英文总报告](empirical_study/reports/EMPIRICAL_STUDY_FINAL_REPORT.md)
 及 [复现命令](empirical_study/README.md)。
 
+Stage 4 将 RQ1–RQ5 的原配置扩展到三个 IXI 中心各 8 例独立样本，
+保留原始 8 例用于探索性对照，并检验 RQ1 对三个预训练来源的敏感性。
+新增队列的 432 项正式评价与三源实验均已完成。采集模型匹配在有、
+无层间隙两组分别将平均 PSNR 提高 0.494 和 0.250 dB，每组均为
+24/24 人改善。见 [Stage 4 报告](empirical_study/reports/STAGE4_REPORT.md)、
+[三源敏感性](empirical_study/reports/SOURCE_SENSITIVITY_REPORT.md)及
+[英文总报告](empirical_study/reports/EMPIRICAL_STUDY_FINAL_REPORT.md)。
+
 ## 历史实验
 
 本项目为医学大数据与人工智能课程项目，研究方向是 MRI 超分辨率重建，
